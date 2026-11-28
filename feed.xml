@@ -3,12 +3,158 @@
     <title>Tech-Terrain</title>
     <link href="https://terrain.co.ke/feed.xml" rel="self" />
     <link href="https://terrain.co.ke" />
-    <updated>2026-11-25T19:06:09+03:00</updated>
+    <updated>2026-11-29T02:16:30+03:00</updated>
     <author>
         <name>00 - Editorial</name>
     </author>
     <id>https://terrain.co.ke</id>
 
+    <entry>
+        <title>eCitizen 600GB Leak Claim: Fact-Check &amp; Impact</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/ecitizen-600gb-leak-claim-fact-check-and-impact/"/>
+        <id>https://terrain.co.ke/ecitizen-600gb-leak-claim-fact-check-and-impact/</id>
+        <media:content url="https://terrain.co.ke/media/posts/38/e-citizen.webp" medium="image" />
+
+        <updated>2026-11-29T01:05:25+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/38/e-citizen.webp" alt="" />
+                    TL;DR: A hacker (ByteToBreach) claims to have stolen ~740GB from Kenya's eCitizen platform (600GB KYC docs, 100GB databases, 40GB source code) via a file-upload flaw and web shell, with screenshots allegedly showing ~32M identity records. The government is still investigating as of Nov 28, 2026&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://terrain.co.ke/media/posts/38/e-citizen.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> A hacker (ByteToBreach) claims to have stolen ~740GB from Kenya's eCitizen platform (600GB KYC docs, 100GB databases, 40GB source code) via a file-upload flaw and web shell, with screenshots allegedly showing ~32M identity records. The government is still investigating as of Nov 28, 2026 — nothing is verified yet, and the screenshots aren't independently confirmed. Main risks if real: identity theft, phishing, and account takeover (SIM-swap links are unconfirmed). Bottom line: serious claim, but treat the 740GB figure as unverified until investigators confirm it.</p>
+<p class="dropcap">Kenya’s digital government services are facing fresh cybersecurity concerns. This is after a hacker claimed to have stolen hundreds of gigabytes of sensitive information from the eCitizen platform. Notably, this claim is linked to a threat actor operating under the name ByteToBreach. Ever since that claim was made, questions have been raised about the safety of personal records submitted by millions of Kenyans anytime they access government services.</p>
+<p>Since this is a serious matter, it is important to distinguish between what the hacker claims to have stolen and what the investigators have actually confirmed. As of November 28,2026,the government is still investigating that breach. However, the full extent of any unauthorized access is yet to be verified.</p>
+<p>This incident cannot be swept under the carpet, as eCitizen is not just any other government website. In recent times, that platform has become a gateway for accessing public services. As a result, the security of that platform matters a lot to anyone who uses it to access government services.</p>
+<h3>What Does the Hacker Claim to Have Stolen?</h3>
+<p>The hacker’s original claim was reported on November 24, 2026. It is said that approximately 740GB of data was stolen, not 600GB. According to cybersecurity monitoring firm VECERT, the claimed data consists of the following</p>
+<ul>
+<li> 600GB of Know Your Customer (KYC) documents</li>
+<li> 100GB of database content</li>
+<li> 40GB of software source code</li>
+</ul>
+<p>KYC documents include identity verification records, potentially containing national ID copies, passport details, photographs and other personal information. That said, database files contain additional government records. On the other hand, source code refers to the programming instructions used to build and operate software.</p>
+<p>Besides the files mentioned above, ByteToBreach is said to have exploited a weakness in eCitizen’s file-upload system. Here, the hacker used a web shell, which normally gives attackers remote control over a compromised server.</p>
+<p>Notably, on November 25, screenshots attributed to the hacker appeared to show a database containing nearly 32 million identity records. Nevertheless, it has not been independently established whether these images were genuine. As such, they should not be treated as proof that 32 million Kenyans have had their personal information exposed.</p>
+<p>On November 24, the Ministry of Interior confirmed that technical teams were investigating the matter. As of November 27, international cybersecurity reporting indicated that the investigation was also examining claims involving eCitizen’s authentication infrastructure.</p>
+<h3>Should Kenyans Worry About Identity Theft and SIM Swaps?</h3>
+<p>One of the biggest concerns at the moment is what the criminals can do if the allegedly stolen documents are genuine. If anything, documents like national IDs, phone numbers, passport details and date of birth can help fraudsters impersonate different people. They can also use those details to create convincing phishing messages or even try to register new accounts online.</p>
+<p>Sim-swap is another concern. However, at the moment, there is no confirmed evidence linking successful SIM swaps to the alleged breach. In most cases, criminals use stolen identity documents to register new mobile numbers or recover different accounts. Nevertheless, the process is not as easy as it looks. As such, obtaining someone’s identity details does not automatically give an attacker control of the phone number.</p>
+<p>The hacker is also said to have accessed eCitizen’s OAuth and single sign-in (SSO) systems. In simple terms, these technologies allow connected services to verify users across different sites. Some of the institutions that were mentioned include the Directorate of Criminal Investigations (DCI), Social Health Authority (SHA), and National Police Service. Thankfully, no separate compromise of the above-mentioned organizations has been confirmed as of today.</p>
+<h3>What the Alleged Breach Means for Kenya's Digital Future</h3>
+<p>Even as the Kenyan government tries to digitalize its services, the recent eCitizen incident raises critical questions. After all, eCitizen provides access to thousands of public services, including driving licenses, passport applications, business registration and so on. Once these services became centralized, Kenyans have enjoyed more convenience whenever they want to access them. However, with that centralization, the importance of strong cybersecurity controls cannot be ignored.</p>
+<p>Therefore, the eCitizen incident should remind Kenyans that digital convenience comes with accountability. Until investigators establish what actually happened, the 740GB figure still remains a hacker’s claim and not a verified measure of stolen government data.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Refurbished Laptops Are Everywhere in Kenya. But Are You Getting a Good Deal or Buying Someone&#x27;s Problem?</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/"/>
+        <id>https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/</id>
+        <media:content url="https://terrain.co.ke/media/posts/37/Refurbished.webp" medium="image" />
+
+        <updated>2026-11-29T00:58:04+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/37/Refurbished.webp" alt="" />
+                    TL;DR: Refurbished laptops are a growing, affordable option in Kenya (Jiji saw 70% more used-goods searches; prices range from ~KSh 6,553 to KSh 52,000 median). But cheap doesn't mean good value — check processor generation (not just "i5/i7"), Windows 11 compatibility, battery health (via powercfg&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://terrain.co.ke/media/posts/37/Refurbished.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Refurbished laptops are a growing, affordable option in Kenya (Jiji saw 70% more used-goods searches; prices range from ~KSh 6,553 to KSh 52,000 median). But cheap doesn't mean good value — check processor generation (not just "i5/i7"), Windows 11 compatibility, battery health (via <code>powercfg /batteryreport</code>), test all hardware, confirm no BIOS/org locks, and insist on a written warranty and clear repair history. Bottom line: the best deal is a tested laptop with a written warranty, not the lowest price.</p>
+<p>For students, freelancers, and small businesses, buying a refurbished laptop in Kenya offers an opportunity to own a capable computer without paying the price of a new model. Nairobi shops and online marketplaces advertise used HP EliteBooks, Dell Latitudes, and Lenovo ThinkPads at attractive prices. Nevertheless, a low price does not always mean value. Some laptops have weak batteries, hidden faults, outdated hardware, or limited software support.</p>
+<p>That said, the demand for second-hand products is growing. In August 2026, The Star reported that Jiji searches for used goods increased by 70% in the first quarter compared with the same period in 2025. The platform recorded more than 14.7 million searches for pre-owned products - with electronics among the most popular categories. Although these figures are not specific to laptops, they demonstrate growing interest in affordable technology</p>
+<h3>Why Refurbished Laptops Are Attracting Kenyan Buyers</h3>
+<p>When it comes to refurbished laptops, price is one major attraction. A November 2026 snapshot of Jumia Kenya’s computing listings showed that refurbished laptops were advertised from approximately KSh 6,553 to KSh 32,000.</p>
+<p>Meanwhile, ECB Technologies analyzed 348 laptop listings and found a median price of KSh 52,000, with 21% costing below KSh 30,000. It is crucial to note that these figures represent different retailers and product selections. However, they demonstrate the variety of prices available in the market.</p>
+<p>Most refurbished laptops in Kenya originally belonged to businesses that upgraded their equipment. Models such as Dell Latitude, HP, and Lenovo are popular because of their</p>
+<ul>
+<li>Business-oriented designs</li>
+<li>Comfortable keyboards</li>
+<li>Useful connectivity options</li>
+</ul>
+<p>If you go for a properly inspected model, be assured that it can handle assignments, office applications, calls, and even normal browsing. Nevertheless, refurbished models are not always professionally repaired. For this reason, some sellers normally clean second-hand computers before reselling them. To be on the safe side, if you want to purchase such a model, always ask what repairs were done. Also, seek to know which components were replaced and whether the sellers offer a written warranty.</p>
+<h3>What to Check Before Buying a Used Laptop</h3>
+<p>If you want to purchase a used laptop, there are a number of features that you need to keep an eye on. First, start by checking the processor, RAM, and storage capacity. Avoid purchasing a model simply because it has an Intel Core i5 or i7 processor. Its generation and exact model matter. For optimal results, ensure that the model’s processor generation is recent.</p>
+<p>If you are a Windows user, confirm that the processor is supported by Windows 11. Also, check whether the model of choice meets Microsoft’s other system requirements. The other property you need to check is the battery condition of the refurbished laptop. To check this feature on the Windows platform, open Command Prompt and type powercfg /batteryreport to generate a battery report. Compare the full-charge capacity with the original design capacity. A significantly reduced capacity may indicate that the battery needs replacement.</p>
+<p>Go ahead and test the screen, keyboard, touchpad, speakers, webcam, USB ports, and Wi-Fi connectivity. Check that the BIOS is accessible and does not have an unknown administrator password. Additionally, confirm that the refurbished model is not locked to a previous organization.</p>
+<p>If possible, ask the technician to inspect the hard disk or SSD as well as internal components before purchasing. These checks can help distinguish a reliable used laptop in Kenya from one that could require expensive repairs shortly after purchase.</p>
+<h3>The Hidden Cost of Cheap Refurbished Laptops</h3>
+<p>While refurbished laptops can come at a budget-friendly price, some of them might end up frustrating you. Such is the case when its battery, keyboard, screen, or storage drive needs to be replaced. Therefore, before you go ahead to purchase a refurbished laptop in Kenya, compare the following</p>
+<ul>
+<li> Warranty periods</li>
+<li> Return policies</li>
+<li> Potential repair costs</li>
+</ul>
+<p>If possible, request a written confirmation of the specifications and warranty instead of merely relying on verbal assurances from the seller.</p>
+<p>All in all, a refurbished laptop in Kenya can be an excellent investment when its specifications, condition, and remaining useful life match your needs. For this reason, a laptop’s brand and advertised price are not enough to tell whether the model is good enough or not. Before settling on a certain model, test its performance, check battery health, verify software compatibility, and insist on a written warranty. The best deal is not necessarily the cheapest laptop but one that continues working reliably long after you take it home.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>5 Jobs AI and Technology Is Taking From Kenyans in 2027</title>
+        <author>
+            <name>Ben Owino</name>
+        </author>
+        <link href="https://terrain.co.ke/5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027/"/>
+        <id>https://terrain.co.ke/5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027/</id>
+        <media:content url="https://terrain.co.ke/media/posts/36/AI-replacing-jobs.webp" medium="image" />
+
+        <updated>2026-11-29T00:50:42+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/36/AI-replacing-jobs.webp" alt="" />
+                    TL;DR: AI is already displacing repetitive jobs in Kenya — the article names five: cyber cafe workers, junior accountants/bookkeepers, level-1 customer care, M-Pesa/bank clerks, and basic graphic designers. The core argument: any job that's repetitive, predictable, and text-based is vulnerable, since AI is faster, cheaper,&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://terrain.co.ke/media/posts/36/AI-replacing-jobs.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> AI is already displacing repetitive jobs in Kenya — the article names five: cyber cafe workers, junior accountants/bookkeepers, level-1 customer care, M-Pesa/bank clerks, and basic graphic designers. The core argument: any job that's repetitive, predictable, and text-based is vulnerable, since AI is faster, cheaper, and tireless. The takeaway isn't "panic" but adapt — the old "learn one skill forever" rule is dead; work <em>with</em> AI rather than compete against it.</p>
+<p class="dropcap">Not in some Silicon Valley lab in the United States but in the cyber cafe in Kakamega, in the accounting office down in Westlands, in the M-Pesa shop at Kondele in Kisumu, and on Upwork where a Kenyan freelancer just lost a gig to a prompt.</p>
+<p>If your job involves doing the same thing every day, the same way, AI can now do it faster, cheaper, and without asking for a salary increase. </p>
+<h3>Here are the 5 jobs disappearing fastest in Kenya right now.</h3>
+<h4><strong>1. Cyber Cafe Worker</strong></h4>
+<p>For years, the cyber cafe was the bridge between Kenyans and the internet. You went there to type a CV, print your KRA returns, apply for a HELB loan, do your passport application, and even print exam results.</p>
+<p>Now the bridge is in your pocket. Everyone has a smartphone and if they don’t, their uncle or aunty does. </p>
+<p>AI tools type the CV for you in perfect English. The eCitizen portal walks you through the application step by step. Self-service printing is the new norm in modern  supermarkets and petrol stations.</p>
+<p>A handful of cyber cafes are still open but the queues are shrinking daily.</p>
+<h4><strong>2. Junior Accountant / Bookkeeper</strong></h4>
+<p>The junior accountant used to spend the better part of the day entering receipts, reconciling financial statements, and making invoices in Excel.</p>
+<p>QuickBooks, Wave, and now AI invoicing tools can do that in seconds. You snap a photo of a receipt, it reads it and categorizes it. You type or tell it “invoice Kamau Ksh 12,000,” it creates it and sends it in seconds.</p>
+<p>A small business owner in Nairobi no longer needs to hire a junior bookkeeper for Ksh 35,000 a month to do data entry. The software costs Ksh 2,000 a month and never sleeps, never gets sick, and never makes a typing error.</p>
+<h4><strong>3. Level 1 Customer Care </strong></h4>
+<p>“Hello, how can I help you today?” was the entry job for thousands of young Kenyans.</p>
+<p>Now it is a chatbot’s job. Safaricom, Airtel, banks, Jumia, and even small online shops use WhatsApp and other social media bots that answer in Kiswahili, English, and Sheng, 24 hours a day, 7 days a week. Soon they’ll be answering in every mama mboga’s local language.</p>
+<p>The bot answers “Where is my parcel?” in one second. It answers “How do I reset my PIN?” in one second. It never gets tired, never gets rude, and never asks for a lunch break. </p>
+<p>Companies are not hiring 50 agents to sit in a call centre anymore. They’re hiring one bot and five supervisors.</p>
+<h4><strong>4. M-Pesa / Bank Clerk</strong></h4>
+<p class="ds-markdown-paragraph">You used to sit behind a counter, take cash, and send it or deposit it for customers. That was the job.</p>
+<p class="ds-markdown-paragraph">Now the customer does it themselves, and AI is the one behind the screen. The M-Pesa App, PesaLink, and bank apps have replaced the teller, but it's not just self-service anymore. AI is the one flagging suspicious transactions, approving loans in seconds, answering "why is my balance wrong?" on chat, and deciding which customers get a call back and which don't. The human behind the glass isn't just competing with a menu. They're competing with a system that learns from every transaction it processes.</p>
+<p class="ds-markdown-paragraph">You've probably noticed bank branches closing at an alarming rate. M-Pesa shops that only do deposits and withdrawals are seeing fewer and fewer walk-ins, because the phone in the customer's hand is the bank now, and the intelligence running that bank is not a person. The country is going cashless, and cashless means clerkless.</p>
+<h4><strong>5. Basic Graphic Designer</strong></h4>
+<p>“Make a poster for our church event for Ksh 500” used to feed a lot of designers on WhatsApp, Instagram, and Fiverr.</p>
+<p>But now, Canva AI, Adobe Firefly, and Midjourney make that poster in 10 seconds. The client types “church crusade poster, yellow and red, pastor smiling” and gets 20 options instantly, for free.</p>
+<p>The client doesn’t need to wait two days anymore. They don’t need to pay Ksh 500 and negotiate. They just need a written or spoken prompt.</p>
+<h3>So, Is This The End?</h3>
+<p>Not really, but the old rule is dead: “Learn one skill and do it forever.”</p>
+<p>The new rule is simple and brutal: If your job is repetitive, predictable, and text-based, AI will take it.</p>
+<p>So what do we do? Do we panic? Do we protest? Do we learn to work with AI instead of competing against it?</p>
+<p>In the next article, we show you the other side: 5 Areas AI Cannot Replace Human Skill, where being human is still your biggest unfair advantage and how to get ready now.</p>
+            ]]>
+        </content>
+    </entry>
     <entry>
         <title>TikTok Has Removed Hundreds of Thousands of Kenyan Videos. What Is Happening to Content on the Platform?</title>
         <author>
@@ -95,192 +241,6 @@
 </ul>
 <p class="ds-markdown-paragraph">But beneath the surface, the deal reveals how large multinationals can rearrange their African assets with minimal external cash outflow. Vodafone did not need to find a buyer for its Safaricom slice; it simply directed its own subsidiary to buy it, using funds that ultimately belonged to the group anyway. The Sh68 billion never left the family.</p>
 <div id="manual-stats" style="display: none;" data-views="2109" data-shares="11" data-thumbs="33" data-love="5" data-fire="9"></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>The 30-Day Rule: What Kenya Power Left Out of Its Shock Bill Defense</title>
-        <author>
-            <name>Ben Owino</name>
-        </author>
-        <link href="https://terrain.co.ke/the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense/"/>
-        <id>https://terrain.co.ke/the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense/</id>
-        <media:content url="https://terrain.co.ke/media/posts/31/Kenya-Power-.png" medium="image" />
-            <category term="News &amp; Blog"/>
-
-        <updated>2026-11-20T12:00:00+03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://terrain.co.ke/media/posts/31/Kenya-Power-.png" alt="" />
-                    TL;DR: Kenya Power's "as required by law" defense omits Section 159(1) of the Energy Act, 2019: if a faulty meter is reported and not inspected within 30 days, the utility can only back-bill 30 days of estimated use — not years. Keep written proof of&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/31/Kenya-Power-.png" class="type:primaryImage" alt="" /></p>
-                <p class="msg msg--info"><strong>TL;DR:</strong> Kenya Power's "as required by law" defense omits Section 159(1) of the Energy Act, 2019: if a faulty meter is reported and not inspected within 30 days, the utility can only back-bill 30 days of estimated use — not years. Keep written proof of your report and cite this section if needed.</p>
-<p><span style="float: left; font-size: 3.5em; line-height: 0.9; margin-right: 0.1em; font-weight: bold;">O</span>n the 11th of  November 2026, angry customers protested outside Kenya Power offices located in Naivasha and Roysambu over bills they said made no sense.</p>
-<p>Of note was a Roysambu customer who became the face of the protest. She said her normal bill was approximately 300 Kshs per month. But then, out of the blue she received a bill of about 200,000 Kshs. </p>
-<p>She went on to lament that she had reported a faulty meter about two years earlier but nothing was done. She was therefore livid at the cost she is expected to bear.</p>
-<p>In a bid to defend itself, Kenya Power responded on the 12th of November, saying  the Roysambu meter had an “anomaly” and that back-billing was done using the new meter’s average, “as required by law.”</p>
-<p>But that phrase,  “as required by law”  is where the story gets complicated. Kenya Power didn't quote the law that actually protects customers who find themselves in this exact situation.</p>
-<h2>What’s the 30-day rule?</h2>
-<p>Section 159(1) of the Energy Act, 2019 states:</p>
-<p>If a customer reports a faulty meter, The Kenya Power and Lighting Company must inspect it within 30 days.</p>
-<p>If it fails to do so within the stipulated period, it is not allowed to come back later and charge for months or  years of estimated use. It can only recover 30 days of estimated consumption.</p>
-<p>That is the limit. Thirty days. Not two years. Not 200,000 Kshs.</p>
-<p>The law is designed for exactly this problem: a customer reports a fault, the utility delays, and the bill keeps increasing in the dark. In such a case, the customer should not be required to pay for the utility’s negligence.<br>What does this mean for the Roysambu customer?</p>
-<p>If her claim is true and she reported the faulty meter two years ago,  then under Section 159(1), Kenya Power should only be able to recover 30 days of estimated consumption from her, not a two-year back-bill.</p>
-<p>At her normal usage of about 300 Kshs a month, 30 days would be roughly 300 Kshs. Not 200,000 Kshs. That does not mean she owes nothing. Instead, it means what she owes is limited by law.</p>
-<h2>Kenya Power’s defense</h2>
-<p>Kenya Power is not wrong in stating that the law allows back-billing over faulty meters and using a new meter’s average to estimate past use is indeed a standard practice.</p>
-<p>But by citing “the law” without mentioning Section 159(1), the company left out the part of the law that limits its own power.</p>
-<p>Kenya Power argues the law justifies its shock bills but the law it is not quoting caps those bills at 30 days.</p>
-<p>For customers, the lesson is simple: report a faulty meter in writing, be sure to keep proof of the date, and if 30 days pass without inspection, quote Section 159(1) in your defense.<br><br><br></p>
-<div id="manual-stats" style="display: none;" data-views="2878" data-shares="9" data-thumbs="54" data-love="5" data-fire="7"></div>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Infinix Hot 60i Review: The NFC Budget Phone That Actually Makes Sense</title>
-        <author>
-            <name>00 - Editorial</name>
-        </author>
-        <link href="https://terrain.co.ke/infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense/"/>
-        <id>https://terrain.co.ke/infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense/</id>
-        <media:content url="https://terrain.co.ke/media/posts/8/Infinix-60i-2.jpg" medium="image" />
-            <category term="Reviews"/>
-
-        <updated>2026-10-10T15:37:00+03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://terrain.co.ke/media/posts/8/Infinix-60i-2.jpg" alt="" />
-                    NFC is one of those features that budget phones usually skip. It is expensive to licence, rarely advertised in this price bracket, and most buyers do not know they want it until they try to use it. The Infinix Hot 60i includes it anyway, and&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/8/Infinix-60i-2.jpg" class="type:primaryImage" alt="" /></p>
-                <p><span style="float: left; font-size: 3.5em; line-height: 0.9; margin-right: 0.1em; font-weight: bold;">N</span>FC is one of those features that budget phones usually skip. It is expensive to licence, rarely advertised in this price bracket, and most buyers do not know they want it until they try to use it. The Infinix Hot 60i includes it anyway, and in Kenya in 2026, that decision looks smarter than Infinix probably intended.</p>
-<p class="ds-markdown-paragraph">Safaricom and Pesapal have been rolling out Tap-to-Pay across merchant outlets in Kenya, allowing customers with NFC-enabled phones to tap on a POS terminal and complete an M-Pesa payment without entering a Till number . This is not a future concept. It is live at Java House, Artcaffé, and thousands of other retail outlets already using Pesapal terminals . A budget phone with NFC is no longer a novelty. It is a practical advantage.<a href="https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-tap-to-pay" target="_blank" rel="noopener noreferrer" aria-label="4"></a><a href="https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-and-pesapal-roll-out-next-generation-m-pesa-payment-experience?utm_campaign=guess-who-s-investing-twif-africa&amp;utm_medium=referral&amp;utm_source=www.thisweekinfintech.com" target="_blank" rel="noopener noreferrer" aria-label="8"></a></p>
-<p class="ds-markdown-paragraph">But NFC alone does not make a phone worth buying. The Hot 60i has real strengths and real compromises. Here is what you actually get.</p>
-<h2>What the KES 14,899 Configuration Offers</h2>
-<p class="ds-markdown-paragraph">The Hot 60i is sold in several configurations in Kenya, and the pricing is inconsistent. Jumia lists a 6GB/128GB model at <strong>KES 14,899</strong> , while another listing shows an 8GB/256GB variant at <strong>KES 19,750</strong> . A separate seller lists a 6GB/128GB unit at <strong>KES 23,500</strong>, which is clearly overpriced for this bracket . For the sub-15K buyer, the Jumia 6GB/128GB listing is the relevant model.<a href="https://www.jumia.co.ke/infinix-hot-60i6.7-inches8gb-ram256gb-rom-50-mp-dual-sim5160-mah-battery.-cly-319392137.html#1" target="_blank" rel="noopener noreferrer" aria-label="1"></a><a href="https://www.jumia.co.ke/infinix-hot-60i-6gb-ram-128gb-storage-6.7-display-dual-sim-5000mah-battery-infinix-mpg10344706.html#1" target="_blank" rel="noopener noreferrer" aria-label="5"></a><a href="https://www.jumia.co.ke/infinixhot-60i-4g-6.7-6gb-ram-128gb-5160mah-dual-sim-sleek-black-1yr-wrty-infinix-mpg10300358.html#1" target="_blank" rel="noopener noreferrer" aria-label="9"></a></p>
-<p class="ds-markdown-paragraph">The processor is a MediaTek Helio G81 Ultimate, paired with Android 15 and Infinix's XOS 15.1 skin . The battery is 5,160mAh, and some listings claim 45W fast charging, though this figure varies by region and seller . The display is a 6.7-inch panel, and here the listings disagree sharply. Some sources list it as 720p , while one Jumia listing claims 1080x2460 FHD+ . You should confirm the resolution with the seller before paying, because the difference is significant.<a href="https://www.jumia.co.ke/infinix-hot-60i-6gb-ram-128gb-storage-6.7-display-dual-sim-5000mah-battery-infinix-mpg10344706.html#1" target="_blank" rel="noopener noreferrer" aria-label="5"></a><a href="https://benchmarks.ul.com/en-de/hardware/phone/Infinix+Hot+60i+review#1" target="_blank" rel="noopener noreferrer" aria-label="6"></a><a href="https://www.jumia.co.ke/infinixhot-60i-4g-6.7-6gb-ram-128gb-5160mah-dual-sim-sleek-black-1yr-wrty-infinix-mpg10300358.html#1" target="_blank" rel="noopener noreferrer" aria-label="9"></a></p>
-<p class="ds-markdown-paragraph">The camera setup is a 50MP main sensor paired with a 2MP secondary lens, and an 8MP selfie camera . There is a side-mounted fingerprint sensor, a 3.5mm headphone jack, and stereo speakers . The microSD situation is also unclear across listings, so verify expandability if you need it.<a href="https://us.smartprix.com/bytes/infinix-hot-60i-quick-review/#1" target="_blank" rel="noopener noreferrer" aria-label="2"></a><a href="https://www.jumia.co.ke/infinixhot-60i-4g-6.7-6gb-ram-128gb-5160mah-dual-sim-sleek-black-1yr-wrty-infinix-mpg10300358.html#1" target="_blank" rel="noopener noreferrer" aria-label="9"></a></p>
-<h2>The NFC Advantage in Kenya</h2>
-<p class="ds-markdown-paragraph">This is the headline feature, and it deserves proper context.</p>
-<p class="ds-markdown-paragraph">M-Pesa Tap-to-Pay works by tapping an NFC-enabled phone on an NFC-enabled POS terminal, verifying the transaction details, and entering your M-Pesa PIN . It reduces queues, cuts down on wrong Till number entries, and speeds up checkout. For a Kenyan buyer who frequents supermarkets, coffee shops, or any merchant with a Pesapal terminal, this is a genuinely useful feature that most sub-15K phones do not offer.<a href="https://www.safaricom.co.ke/media-center-landing/frequently-asked-questions/m-pesa-tap-to-pay" target="_blank" rel="noopener noreferrer" aria-label="4"></a></p>
-<p class="ds-markdown-paragraph">The catch is that Tap-to-Pay is not universal yet. It works only at merchants with enabled POS devices, and the rollout is expanding but not complete . If you shop mostly at informal traders, kiosks, or matatu stages, you will not use NFC often. But if you live in Nairobi and pay at established retailers, the convenience is real.<a href="https://www.safaricom.co.ke/media-center-landing/press-releases/safaricom-and-pesapal-roll-out-next-generation-m-pesa-payment-experience?utm_campaign=guess-who-s-investing-twif-africa&amp;utm_medium=referral&amp;utm_source=www.thisweekinfintech.com" target="_blank" rel="noopener noreferrer" aria-label="8"></a></p>
-<h2>The Compromises You Will Feel</h2>
-<p class="ds-markdown-paragraph">The display is the biggest concern. If the Kenyan units are indeed 720p, text and images will look soft on a 6.7-inch screen. This is the standard trade-off in this bracket, but it is worth confirming before purchase because the listing information is contradictory.</p>
-<p class="ds-markdown-paragraph">The second compromise is storage speed. The Hot 60i uses eMMC 5.1 storage, which is slower than the UFS technology found in slightly more expensive phones . App launches and file transfers will feel slower than they should, especially if you are used to a faster device.<a href="https://us.smartprix.com/bytes/infinix-hot-60i-quick-review/#1" target="_blank" rel="noopener noreferrer" aria-label="2"></a></p>
-<p class="ds-markdown-paragraph">The third compromise is performance. The Helio G81 Ultimate is an entry-level chip. Benchmark results show a 3DMark Wild Life score of 648, with graphics tests running at roughly 4 frames per second . WhatsApp, M-Pesa, and browsing will work. Gaming and heavy multitasking will not. This is a phone for the basics.<a href="https://benchmarks.ul.com/en-de/hardware/phone/Infinix+Hot+60i+review#1" target="_blank" rel="noopener noreferrer" aria-label="6"></a></p>
-<h2>The Verdict</h2>
-<p class="ds-markdown-paragraph"><strong>Buy the Infinix Hot 60i if:</strong> you want NFC for M-Pesa Tap-to-Pay at a budget price, you need a large screen and a reliable battery for daily use, and you accept that this is a device for communication and light browsing rather than performance. The 6GB/128GB model at KES 14,899 is the version to target.</p>
-<p class="ds-markdown-paragraph"><strong>Skip it if:</strong> you can stretch to the Samsung Galaxy A07 for its six-year update promise, you need a confirmed sharp display and cannot verify the resolution before buying, or you rarely shop at merchants with NFC terminals. In those cases, the NFC advantage disappears, and the Hot 60i becomes an ordinary budget phone with an uncertain spec sheet.</p>
-<p class="ds-markdown-paragraph">The Infinix Hot 60i is not the best phone under KES 15,000 on raw performance. But it is the only one that anticipates how Kenyans will pay for things in the next few years. That makes it worth considering, provided you confirm exactly what you are buying.</p>
-<hr>
-<p class="ds-markdown-paragraph"><strong>Quick Verdict Card</strong></p>
-<div class="ds-scroll-area ds-scroll-area--show-on-focus-within ds-scroll-area--enabled _1210dd7 c03cafe9">
-<table>
-<thead>
-<tr>
-<th><strong>Buy it if</strong></th>
-<th><strong>Skip it if</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>You want NFC for M-Pesa Tap-to-Pay at a budget price</td>
-<td>You cannot confirm the display resolution before buying</td>
-</tr>
-<tr>
-<td>You need 6GB RAM and 128GB storage under KES 15,000</td>
-<td>You want guaranteed long-term software updates (Samsung wins)</td>
-</tr>
-<tr>
-<td>You shop regularly at Pesapal-enabled retailers</td>
-<td>You mostly buy from informal traders without NFC terminals</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p class="ds-markdown-paragraph"><strong>Value Score: 3 / 5</strong> — The NFC feature is genuinely useful for urban Kenyan buyers, but the inconsistent spec listings and slow storage keep it from a higher score.<br><br><br></p>
-<p> </p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>The Real Cost of &quot;Cheap&quot; Data: How Safaricom&#x27;s B-Live Changes Are Hurting Small Buyers</title>
-        <author>
-            <name>00 - Editorial</name>
-        </author>
-        <link href="https://terrain.co.ke/the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers/"/>
-        <id>https://terrain.co.ke/the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers/</id>
-        <media:content url="https://terrain.co.ke/media/posts/10/Spiked-rubber-ball-Safaricom.jpg" medium="image" />
-            <category term="Opinion"/>
-
-        <updated>2026-10-07T15:41:00+03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://terrain.co.ke/media/posts/10/Spiked-rubber-ball-Safaricom.jpg" alt="" />
-                    Samuel Waititu posted a complaint on Safaricom's social feed on 10 August 2026. The one-hour bundle was gone. B-Live was unavailable. Safaricom replied the same day that it was sorry and had taken his feedback. It did not say whether the product had been withdrawn,&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/10/Spiked-rubber-ball-Safaricom.jpg" class="type:primaryImage" alt="" /></p>
-                <p><span style="float: left; font-size: 3.5em; line-height: 0.9; margin-right: 0.1em; font-weight: bold;">S</span>amuel Waititu posted a complaint on Safaricom's social feed on 10 August 2026. The one-hour bundle was gone. B-Live was unavailable. Safaricom replied the same day that it was sorry and had taken his feedback. It did not say whether the product had been withdrawn, restricted, or repriced .<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<p class="ds-markdown-paragraph">The silence was the answer. Within days, Safaricom confirmed the new reality. Only one B-Live offering would remain: KES 25, available daily between 23:00 and 16:00 . The hours between 16:00 and 23:00, the exact window when a boda rider finishes a shift, a student opens a laptop, and a trader posts stock to WhatsApp Status, were no longer covered.<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a><a href="https://uzalendonews.co.ke/safaricom-drops-popular-3-hour-b-live-bundle-announces-new-offer" target="_blank" rel="noopener noreferrer" aria-label="5"></a></p>
-<p class="ds-markdown-paragraph">No price was raised. The shilling figure on the menu did not change. But the product that made data affordable for millions of Kenyans was quietly removed, and the effective cost of getting online for an afternoon rose by half.</p>
-<h2>What B-Live Was, and What It Became</h2>
-<p class="ds-markdown-paragraph">B-Live was built for people who could not pre-commit KES 1,000 for a monthly bundle. It sold time instead of volume. KES 20 bought an hour. KES 50 bought three hours. KES 150 bought six . For a trader with KES 50 in M-Pesa and an uncertain day ahead, that was the only way to get online at all.<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<p class="ds-markdown-paragraph">The new structure is different. The KES 20 hourly option is gone. What remains is KES 25 for one hour, plus ten voice minutes, available only outside the evening peak . The hourly price rose 25 per cent. The multi-hour blocks that let someone plan an afternoon online disappeared. The effective cost of that afternoon rose from KES 16.67 an hour to KES 25, an increase of 50 per cent .<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a><a href="https://www.safaricom.co.ke/media-center-landing/terms-and-conditions/terms-and-conditions-for-the-safaricom-b-live-extra-2-0-service" target="_blank" rel="noopener noreferrer" aria-label="4"></a></p>
-<p class="ds-markdown-paragraph">And the seven hours between 16:00 and 23:00? No B-Live access at all.</p>
-<h2>Who This Hurts, and Why the Numbers Prove It</h2>
-<p class="ds-markdown-paragraph">The Kenya National Bureau of Statistics recorded 18.1 million people in informal employment in 2025, against 3.31 million in formal wage employment. That is 83.8 per cent of all jobs . These workers are paid when a fare is completed or a harvest sells. They do not have a salary date. They cannot pre-commit KES 1,000 for thirty days, no matter how good the per-gigabyte price looks on paper.<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<p class="ds-markdown-paragraph">The Communications Authority estimates average data use at about 5GB a month per subscription. Safaricom's own audited figure is 4.92GB. But the average hides a split. Roughly half of Safaricom's mobile data subscribers use less than 1GB in a month . For that half, the hourly bundle was not a marginal product. It was the entire product. Safaricom's chief financial officer described these customers as a "large opportunity" .<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<p class="ds-markdown-paragraph">Removing the product they rely on is not a pricing adjustment. It is removing the entry point.</p>
-<h2>The Other Side of the Same Campaign</h2>
-<p class="ds-markdown-paragraph">In the same three weeks that B-Live was gutted, Safaricom launched Pata More. The KES 1,000 monthly bundle went from 10GB to 21.5GB. The implied cost per gigabyte fell from KES 100 to roughly KES 47 . The KES 20 daily bundle rose from 150MB to 250MB. The KES 99 bundle rose from 1GB to 1.5GB .<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a><a href="https://www.kenyanews.go.ke/%e2%80%8e%e2%80%8esafaricom-launches-pata-more-campaign/" target="_blank" rel="noopener noreferrer" aria-label="2"></a><a href="https://www.the-star.co.ke/news/2026-07-31-safaricom-boosts-data-slashes-m-pesa-costs#1" target="_blank" rel="noopener noreferrer" aria-label="9"></a></p>
-<p class="ds-markdown-paragraph">These are real improvements. For anyone who buys monthly, Safaricom is cheaper than it was before. But the campaign was not designed for the buyer who survives on KES 20 at a time. It was designed for the buyer who can pay KES 1,000 upfront. Safaricom protected its high-value customers while stripping value from its smallest ones.</p>
-<p class="ds-markdown-paragraph">Airtel made its own adjustments. Its KES 1,000 bundle now gives 25GB, still more than Safaricom's 21.5GB . But the gap has narrowed dramatically. Before these changes, Airtel's advantage at the monthly tier was enormous. The KES 1,500 Smarta bundle once gave 90GB. It now gives 32GB . Airtel did not cut prices to compete. It cut value while keeping the price the same, then watched Safaricom do the same to its small buyers.<a href="https://streamlinefeed.co.ke/news/airtel-resets-data-bundles-as-kenya-telco-price-war-intensifies#1" target="_blank" rel="noopener noreferrer" aria-label="6"></a></p>
-<h2>What Safaricom Has Not Said</h2>
-<p class="ds-markdown-paragraph">Safaricom has described the B-Live changes as a review of data bundles. A congestion rationale is plausible. On 1 August, the company announced 300 additional masts, which is what a congestion constraint would call for . But Safaricom has not made that argument publicly. It has not explained why the evening hours, the busiest and most valuable window, were the ones removed. It has not said whether the decision will be reversed.<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<p class="ds-markdown-paragraph">The company's financial position does not make the case easier to accept. Safaricom's Kenyan EBITDA margin reached 56.8 per cent in the year to March 2026, while capital expenditure fell 18.4 per cent. The declared dividend rose 66.7 per cent to KES 80 billion. Data revenue of KES 83.4 billion overtook voice for the first time . A company with expanding margins and falling capital intensity is not forced to remove the cheapest way its poorest customers get online.<a href="https://www.itedgenews.africa/kenyas-data-market-is-repricing-against-the-people-who-buy-small/" target="_blank" rel="noopener noreferrer" aria-label="1"></a></p>
-<h2>The Verdict</h2>
-<p class="ds-markdown-paragraph"><strong>If you buy monthly:</strong> you are better off than you were last year. The KES 1,000 bundle gives more than double the data it did before. Stay with Safaricom if coverage matters. Switch to Airtel if you want 25GB instead of 21.5GB at the same price.</p>
-<p class="ds-markdown-paragraph"><strong>If you buy daily or hourly:</strong> you have been hit hardest. The B-Live product you relied on is gone. The replacement covers hours you do not need and excludes the hours you do. Your options are to buy volume-based daily bundles that cost more per megabyte, or to stretch to a weekly or monthly bundle you may not be able to afford.</p>
-<p class="ds-markdown-paragraph"><strong>The truth nobody says out loud:</strong> Safaricom did not raise the price of cheap data. It removed the definition of cheap data that millions of Kenyans depended on. The price tag stayed the same. The door closed anyway.</p>
-<hr>
-<p class="ds-markdown-paragraph"><strong>Quick Verdict Card</strong></p>
-<div class="ds-scroll-area ds-scroll-area--show-on-focus-within ds-scroll-area--enabled _1210dd7 c03cafe9">
-<table>
-<thead>
-<tr>
-<th><strong>If you buy monthly</strong></th>
-<th><strong>If you buy daily or hourly</strong></th>
-</tr>
-</thead>
-<tbody>
-<tr>
-<td>You are better off: KES 1,000 now gives 21.5GB</td>
-<td>You are worse off: the hourly B-Live options are gone</td>
-</tr>
-<tr>
-<td>Stay with Safaricom for coverage, or Airtel for 25GB</td>
-<td>The KES 25 replacement excludes 16:00–23:00</td>
-</tr>
-<tr>
-<td>The per-GB cost has fallen to roughly KES 47</td>
-<td>Your effective hourly cost rose from KES 16.67 to KES 25</td>
-</tr>
-</tbody>
-</table>
-</div>
-<p class="ds-markdown-paragraph"><strong>Value Score: 2 / 5 for small buyers</strong> — The monthly tier improved, but the removal of affordable hourly access is a direct cost to the Kenyans who can least absorb it.</p>
-<p> </p>
             ]]>
         </content>
     </entry>

@@ -7,12 +7,22 @@
     {
         "path": "/123/index.html",
         "type": "file",
-        "md5": "4ad68e20015438e020673cfcc221f02c"
+        "md5": "522a6e37fe1cece6ee2374c5705828f2"
     },
     {
         "path": "404.html",
         "type": "file",
-        "md5": "35a9d4e8b7b346a88916a0d2ccedffba"
+        "md5": "c2a543296df4573ba36366996e4f1898"
+    },
+    {
+        "path": "5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027/index.html",
+        "type": "file",
+        "md5": "7062027cf5a29fd4db01637d6d343ed2"
     },
     {
         "path": "admin-access",
@@ -22,7 +32,7 @@
     {
         "path": "/admin-access/index.html",
         "type": "file",
-        "md5": "f44149ccd237093591f68c0b38e5cc05"
+        "md5": "216b50a22beb49fac8126b9c077fd23d"
     },
     {
         "path": "assets",
@@ -107,7 +117,7 @@
     {
         "path": "/authors/ben-awino/index.html",
         "type": "file",
-        "md5": "637113dfe9baa843052b678dcb8e0192"
+        "md5": "3d86493653beff259aa46fd5c78b9658"
     },
     {
         "path": "authors/dennis-n",
@@ -117,7 +127,7 @@
     {
         "path": "/authors/dennis-n/index.html",
         "type": "file",
-        "md5": "f43d10b6cbac3790c7163042fe9f7e81"
+        "md5": "15aecc18f61ec5989328efa610f9036d"
     },
     {
         "path": "authors/dennis-n/page",
@@ -132,7 +142,7 @@
     {
         "path": "/authors/dennis-n/page/2/index.html",
         "type": "file",
-        "md5": "2ec45cd503f65c296c442f313fb3c947"
+        "md5": "b56e08b431aab32f649d25638c47e842"
     },
     {
         "path": "authors/dennis-n/page/3",
@@ -142,7 +152,7 @@
     {
         "path": "/authors/dennis-n/page/3/index.html",
         "type": "file",
-        "md5": "27fb79a517891d5f8f5e6c4ec8f56f1d"
+        "md5": "b844e7783841cb3ddcf8aeb1bc383891"
     },
     {
         "path": "authors/fred-hill",
@@ -152,7 +162,7 @@
     {
         "path": "/authors/fred-hill/index.html",
         "type": "file",
-        "md5": "00de0bc28f2cbce30dcb4d36df294027"
+        "md5": "64d12b68dadc3ab7d4742e0a955e3171"
     },
     {
         "path": "authors/lawrence-wanderi",
@@ -162,7 +172,7 @@
     {
         "path": "/authors/lawrence-wanderi/index.html",
         "type": "file",
-        "md5": "bd401adb23ce50cbdc579316fdff6a03"
+        "md5": "c6f9271380812b7d0711b34a9058f8b3"
     },
     {
         "path": "authors/lina-maya",
@@ -172,7 +182,7 @@
     {
         "path": "/authors/lina-maya/index.html",
         "type": "file",
-        "md5": "5af47e5ee6e110ee7a2eb66b9fadf74e"
+        "md5": "3b879b6f6a0c0c9d6956de6b0afc24f9"
     },
     {
         "path": "best-laptops-for-kenyan-university-students-under-kes-50000",
@@ -182,7 +192,7 @@
     {
         "path": "/best-laptops-for-kenyan-university-students-under-kes-50000/index.html",
         "type": "file",
-        "md5": "51ab9fa32576f524a0198c3c8c5350d0"
+        "md5": "40ecba7fbfe4c37e2a59a1a44348a17a"
     },
     {
         "path": "best-laptops-for-kenyan-university-students-under-kes-50000-updated-2026",
@@ -192,7 +202,7 @@
     {
         "path": "/best-laptops-for-kenyan-university-students-under-kes-50000-updated-2026/index.html",
         "type": "file",
-        "md5": "c935f93bd12e4a13821911caf33887e9"
+        "md5": "dbf18f89ed1986d7f06f6b6d96d30ea9"
     },
     {
         "path": "contact",
@@ -202,7 +212,7 @@
     {
         "path": "/contact/index.html",
         "type": "file",
-        "md5": "3efe482a835376e2b84d3df753b9dc38"
+        "md5": "cabcff7f4264aa4a6cbd5384da6fcdd4"
     },
     {
         "path": "do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now",
@@ -212,7 +222,17 @@
     {
         "path": "/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/index.html",
         "type": "file",
-        "md5": "c20d796865431f32e738bc3f69a2fc59"
+        "md5": "b4e06f20f3808ca3533677665a653722"
+    },
+    {
+        "path": "ecitizen-600gb-leak-claim-fact-check-and-impact",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/ecitizen-600gb-leak-claim-fact-check-and-impact/index.html",
+        "type": "file",
+        "md5": "19d78f26f4c3fdb746b717e77b9f9d7e"
     },
     {
         "path": "fayaweb-2",
@@ -222,17 +242,17 @@
     {
         "path": "/fayaweb-2/index.html",
         "type": "file",
-        "md5": "bcdcea0824e044a14017928ad82f9da4"
+        "md5": "91bd686b91c3a5149d6c3c0af0c00538"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "4c214907eed45bc19abdbfd4a9076055"
+        "md5": "a5b005027a8df99791f346a8c9a2a0c9"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "7b0fd6130c471f26201c56cf1882460a"
+        "md5": "832afb363f0e59572ab2e25320d4bf5a"
     },
     {
         "path": "honor-play-10-review-what-do-you-actually-get-for-kes-11599-and-what-do-you-sacrifice",
@@ -242,7 +262,7 @@
     {
         "path": "/honor-play-10-review-what-do-you-actually-get-for-kes-11599-and-what-do-you-sacrifice/index.html",
         "type": "file",
-        "md5": "5b07462e630aacbbee0c928a5e6543db"
+        "md5": "f5a9e15631b8fbccae29c34a413cb1b0"
     },
     {
         "path": "how-to-check-a-refurbished-laptop-before-paying-without-getting-scammed-in-nairobi",
@@ -252,7 +272,7 @@
     {
         "path": "/how-to-check-a-refurbished-laptop-before-paying-without-getting-scammed-in-nairobi/index.html",
         "type": "file",
-        "md5": "98253e1658d10a55a21cc1e0b1189e6d"
+        "md5": "7ca6b2cfbcbed2b4f197612798485728"
     },
     {
         "path": "hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000",
@@ -262,7 +282,7 @@
     {
         "path": "/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/index.html",
         "type": "file",
-        "md5": "d8060e3aba5ff0123fb05afe3ffab648"
+        "md5": "cd9dffcdd892992c1734f2198411a705"
     },
     {
         "path": "i-tested-the-cheapest-phones-under-kes-10000-here-is-the-only-one-i-would-buy",
@@ -272,7 +292,7 @@
     {
         "path": "/i-tested-the-cheapest-phones-under-kes-10000-here-is-the-only-one-i-would-buy/index.html",
         "type": "file",
-        "md5": "9e3baaa3d5c00fe09786887568f0a0e6"
+        "md5": "4e113647091fa22a68494d048731691c"
     },
     {
         "path": "i-used-a-kes-35000-laptop-for-a-month-here-is-what-broke-and-what-survived",
@@ -282,12 +302,12 @@
     {
         "path": "/i-used-a-kes-35000-laptop-for-a-month-here-is-what-broke-and-what-survived/index.html",
         "type": "file",
-        "md5": "6d4e847e0af697699628f82f0f42de93"
+        "md5": "2ccb0d24a0ff7b3de4e98c1385aac974"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "49455004bd4156b69866c448c2916193"
+        "md5": "645f8e5322e4db0778bbd6ddac077873"
     },
     {
         "path": "infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense",
@@ -297,7 +317,7 @@
     {
         "path": "/infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense/index.html",
         "type": "file",
-        "md5": "beafec33cb74b895d67e16df40be3544"
+        "md5": "7bfbb8fcc0d0c2fbe6770105e7348ce4"
     },
     {
         "path": "is-the-samsung-galaxy-a06-still-worth-buying-in-2026-an-honest-buyer-take",
@@ -307,7 +327,7 @@
     {
         "path": "/is-the-samsung-galaxy-a06-still-worth-buying-in-2026-an-honest-buyer-take/index.html",
         "type": "file",
-        "md5": "77064b9996af44d44bd449e10f0ef119"
+        "md5": "bfde217220e131627e43f8cfd313e7f3"
     },
     {
         "path": "kenyas-ai-scam-problem-is-getting-more-sophisticated-can-you-still-trust-what-you-see-online",
@@ -317,7 +337,7 @@
     {
         "path": "/kenyas-ai-scam-problem-is-getting-more-sophisticated-can-you-still-trust-what-you-see-online/index.html",
         "type": "file",
-        "md5": "79cf43d49c075e17accf61e144bf5188"
+        "md5": "5290548c6772fb84a833167cf155e2aa"
     },
     {
         "path": "kenyas-cyber-threats-surge-29-as-mobile-money-hits-54-million",
@@ -327,7 +347,7 @@
     {
         "path": "/kenyas-cyber-threats-surge-29-as-mobile-money-hits-54-million/index.html",
         "type": "file",
-        "md5": "eb3b82ff96ab795bf67ed2e3cdc2478c"
+        "md5": "7af27a4c19b930cde894bf94e2b4f5e8"
     },
     {
         "path": "local-ai-just-got-real-for-kenyan-businesses-heres-why-it-matters",
@@ -337,7 +357,7 @@
     {
         "path": "/local-ai-just-got-real-for-kenyan-businesses-heres-why-it-matters/index.html",
         "type": "file",
-        "md5": "24e78184ec900ef0fcdcfd8492f6d5b9"
+        "md5": "3c593a273d9d677dbaca43d02ff49c8b"
     },
     {
         "path": "media",
@@ -1855,6 +1875,141 @@
         "md5": "f723d94ef254f392c966d3daf778a9bc"
     },
     {
+        "path": "media/posts/36",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/36/AI-replacing-jobs.webp",
+        "type": "file",
+        "md5": "37d77899e1e4241662461bf556d586f4"
+    },
+    {
+        "path": "media/posts/36/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-2xl.webp",
+        "type": "file",
+        "md5": "cf089bce2f270100c485e0953541e6de"
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-lg.webp",
+        "type": "file",
+        "md5": "cf089bce2f270100c485e0953541e6de"
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-md.webp",
+        "type": "file",
+        "md5": "cf089bce2f270100c485e0953541e6de"
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-sm.webp",
+        "type": "file",
+        "md5": "febb6fac6f26fbbc28faaa78f4f74fd3"
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-xl.webp",
+        "type": "file",
+        "md5": "cf089bce2f270100c485e0953541e6de"
+    },
+    {
+        "path": "/media/posts/36/responsive/AI-replacing-jobs-xs.webp",
+        "type": "file",
+        "md5": "d076a944494d15c154e1c9bb023ca943"
+    },
+    {
+        "path": "media/posts/37",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/Refurbished.webp",
+        "type": "file",
+        "md5": "0a3af49920c53dd013139a27e685395e"
+    },
+    {
+        "path": "media/posts/37/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-2xl.webp",
+        "type": "file",
+        "md5": "92034539e10d06a73afb1a99da71f893"
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-lg.webp",
+        "type": "file",
+        "md5": "92034539e10d06a73afb1a99da71f893"
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-md.webp",
+        "type": "file",
+        "md5": "92034539e10d06a73afb1a99da71f893"
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-sm.webp",
+        "type": "file",
+        "md5": "b8927282051d7f783f1870c439a1395f"
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-xl.webp",
+        "type": "file",
+        "md5": "92034539e10d06a73afb1a99da71f893"
+    },
+    {
+        "path": "/media/posts/37/responsive/Refurbished-xs.webp",
+        "type": "file",
+        "md5": "88809a8a119598f3529913fb092ddac1"
+    },
+    {
+        "path": "media/posts/38",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/38/e-citizen.webp",
+        "type": "file",
+        "md5": "1b2e73669377544c1dd956a364f6f149"
+    },
+    {
+        "path": "media/posts/38/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-2xl.webp",
+        "type": "file",
+        "md5": "816ee58d4e5b95aaa23f692869aaca63"
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-lg.webp",
+        "type": "file",
+        "md5": "816ee58d4e5b95aaa23f692869aaca63"
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-md.webp",
+        "type": "file",
+        "md5": "816ee58d4e5b95aaa23f692869aaca63"
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-sm.webp",
+        "type": "file",
+        "md5": "2095383e93eddde459dd6bb7181c0832"
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-xl.webp",
+        "type": "file",
+        "md5": "816ee58d4e5b95aaa23f692869aaca63"
+    },
+    {
+        "path": "/media/posts/38/responsive/e-citizen-xs.webp",
+        "type": "file",
+        "md5": "3928280d6735a5a5b4064bdd150dd061"
+    },
+    {
         "path": "media/posts/4",
         "type": "directory",
         "md5": false
@@ -2185,6 +2340,36 @@
         "md5": "43d940826df800ab64369c6f04af4fd0"
     },
     {
+        "path": "/media/website/responsive/Wanderi-2-xs.webp",
+        "type": "file",
+        "md5": "26ed9f560fc0b98761134934cd6fb256"
+    },
+    {
+        "path": "/media/website/responsive/Wanderi-3-xs.webp",
+        "type": "file",
+        "md5": "26ed9f560fc0b98761134934cd6fb256"
+    },
+    {
+        "path": "/media/website/responsive/Wanderi-xs.webp",
+        "type": "file",
+        "md5": "e8d14c337bc3f49b7e3c8baabd9e6e44"
+    },
+    {
+        "path": "/media/website/Wanderi-2.jpg",
+        "type": "file",
+        "md5": "9f87199948aeadfc25ae218402dcb7a6"
+    },
+    {
+        "path": "/media/website/Wanderi-3.jpg",
+        "type": "file",
+        "md5": "9f87199948aeadfc25ae218402dcb7a6"
+    },
+    {
+        "path": "/media/website/Wanderi.jpg",
+        "type": "file",
+        "md5": "586e678df88620c675afb9ba0322a8d8"
+    },
+    {
         "path": "page",
         "type": "directory",
         "md5": false
@@ -2197,7 +2382,17 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "c718cbc4a33c14a8efc403d96050b6d2"
+        "md5": "77d4a520d9aff4aa4be85ed47c5a0e3f"
+    },
+    {
+        "path": "refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/index.html",
+        "type": "file",
+        "md5": "aaaddf8093cde7a3faf1e8c674fa08dd"
     },
     {
         "path": "robots.txt",
@@ -2212,7 +2407,7 @@
     {
         "path": "/safaricom-vs-airtel-the-data-bundle-truth-nobody-tells-you-2026-price-breakdown/index.html",
         "type": "file",
-        "md5": "847662059791e205a0c975e2b7398d82"
+        "md5": "7f0ab4036902d0bb70e913da1772296c"
     },
     {
         "path": "safaricoms-new-m-pesa-wallet-sharing-feature-is-catching-on-but-is-it-really-worth-using",
@@ -2222,7 +2417,7 @@
     {
         "path": "/safaricoms-new-m-pesa-wallet-sharing-feature-is-catching-on-but-is-it-really-worth-using/index.html",
         "type": "file",
-        "md5": "dd9a4d5bfd30b0b2b053127bfd5a8752"
+        "md5": "f4157b4dc49c3ac43a3c67738366c6e2"
     },
     {
         "path": "samsung-a07-vs-infinix-hot-60i-which-sub-kes-15000-phone-should-you-buy",
@@ -2232,12 +2427,12 @@
     {
         "path": "/samsung-a07-vs-infinix-hot-60i-which-sub-kes-15000-phone-should-you-buy/index.html",
         "type": "file",
-        "md5": "11669dd8e5a19c49300b30ad09c93a35"
+        "md5": "c8c0bd29388bc229d342f6fff92c7562"
     },
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "92acec09434cb1b434a54bad36e17cf1"
+        "md5": "926c53320830bd13348289cde1808f9b"
     },
     {
         "path": "sitemap.xsl",
@@ -2252,7 +2447,7 @@
     {
         "path": "/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/index.html",
         "type": "file",
-        "md5": "ec48a52684e30b3a67d63c07c6e2cd63"
+        "md5": "92d5b287c3a9105b7c09a3934f2616f0"
     },
     {
         "path": "stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today",
@@ -2262,7 +2457,7 @@
     {
         "path": "/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/index.html",
         "type": "file",
-        "md5": "c50e9b1493c7249c42ce7ad2a331811e"
+        "md5": "ad599e1eb93fae5f6f971c82bb81a23d"
     },
     {
         "path": "stop-wasting-money-on-cheap-phones-5-things-to-check-before-you-buy-under-kes-15000",
@@ -2272,7 +2467,7 @@
     {
         "path": "/stop-wasting-money-on-cheap-phones-5-things-to-check-before-you-buy-under-kes-15000/index.html",
         "type": "file",
-        "md5": "90e6e650fcf87f68d3c54e5ee660fbf5"
+        "md5": "1d9c5aa2684576c4d79f04b276f2bf57"
     },
     {
         "path": "tags",
@@ -2287,7 +2482,7 @@
     {
         "path": "/tags/buying-guides/index.html",
         "type": "file",
-        "md5": "2b38afd258c0dbd18e70c65cec606295"
+        "md5": "a9d97637a12c7b9c03f68a5cfd0c5626"
     },
     {
         "path": "tags/comparisons",
@@ -2297,12 +2492,12 @@
     {
         "path": "/tags/comparisons/index.html",
         "type": "file",
-        "md5": "fdc84e28fe5827d16140cb1bba279a28"
+        "md5": "33bbb05e622b5aeafd8ca152438eaf4f"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "ea048e08ee814451f572b26e89db2623"
+        "md5": "34fb16d0e6e48db72b3247ed982b8344"
     },
     {
         "path": "tags/news",
@@ -2312,7 +2507,7 @@
     {
         "path": "/tags/news/index.html",
         "type": "file",
-        "md5": "d4cd4bfb2642de0c6344f7837a01b345"
+        "md5": "380e36059f612be8ce67f66f2efbde40"
     },
     {
         "path": "tags/opinion",
@@ -2322,7 +2517,7 @@
     {
         "path": "/tags/opinion/index.html",
         "type": "file",
-        "md5": "df277d5f9a031ca09051cdcfbd942195"
+        "md5": "f6087adb7359020201294932ec755a28"
     },
     {
         "path": "tags/phones",
@@ -2332,7 +2527,7 @@
     {
         "path": "/tags/phones/index.html",
         "type": "file",
-        "md5": "45e846265875a4ea55f5f32f27247a74"
+        "md5": "69242ffba3d570fe8d858affdd10052b"
     },
     {
         "path": "the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense",
@@ -2342,7 +2537,7 @@
     {
         "path": "/the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense/index.html",
         "type": "file",
-        "md5": "acd597ebcf71c18a60c0693ae9c32371"
+        "md5": "791d7803db3d1d220e81c92c13630069"
     },
     {
         "path": "the-binance-hack-just-hit-close-to-home-heres-what-it-means-for-kenyan-crypto-traders",
@@ -2352,7 +2547,7 @@
     {
         "path": "/the-binance-hack-just-hit-close-to-home-heres-what-it-means-for-kenyan-crypto-traders/index.html",
         "type": "file",
-        "md5": "d2006be17c76ba6bdc83cd87c65f76b9"
+        "md5": "2f6f98dd1c09d46f494ae568872b7d1a"
     },
     {
         "path": "the-celeron-trap-why-that-brand-new-kes-28000-laptop-will-ruin-your-campus-life",
@@ -2362,7 +2557,7 @@
     {
         "path": "/the-celeron-trap-why-that-brand-new-kes-28000-laptop-will-ruin-your-campus-life/index.html",
         "type": "file",
-        "md5": "27f7d5dad861261817348ec65c35d461"
+        "md5": "98839ab76ffe205a5ea60f7afaeb7cce"
     },
     {
         "path": "the-kes-13000-question-is-the-redmi-15c-kenyas-best-budget-phone-right-now",
@@ -2372,7 +2567,7 @@
     {
         "path": "/the-kes-13000-question-is-the-redmi-15c-kenyas-best-budget-phone-right-now/index.html",
         "type": "file",
-        "md5": "a309f45547310dd324f3847aa9b008bb"
+        "md5": "a8939247fa90ea2b341e8f15e326a6b9"
     },
     {
         "path": "the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one",
@@ -2382,7 +2577,7 @@
     {
         "path": "/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/index.html",
         "type": "file",
-        "md5": "e65d8e3097a11c9bcd2c350ec9d8f30f"
+        "md5": "6e41251ab669cc57d914efa5f3163b61"
     },
     {
         "path": "the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers",
@@ -2392,7 +2587,7 @@
     {
         "path": "/the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers/index.html",
         "type": "file",
-        "md5": "eb9ac9418a8880a4a0323a03410969b0"
+        "md5": "73dde1e1fbd4cd33c85a581ddf21f7a6"
     },
     {
         "path": "the-real-reason-half-of-kenya-is-still-offline-isnt-the-network",
@@ -2402,7 +2597,7 @@
     {
         "path": "/the-real-reason-half-of-kenya-is-still-offline-isnt-the-network/index.html",
         "type": "file",
-        "md5": "0f4d824a11f92c32bf778bdd8e9b6377"
+        "md5": "5c597b23ce4c6278a3cd868c086b2dc9"
     },
     {
         "path": "tiktok-has-removed-hundreds-of-thousands-of-kenyan-videos-what-is-happening-to-content-on-the-platform",
@@ -2412,7 +2607,7 @@
     {
         "path": "/tiktok-has-removed-hundreds-of-thousands-of-kenyan-videos-what-is-happening-to-content-on-the-platform/index.html",
         "type": "file",
-        "md5": "bddb585d94f5c5ab0106646be169e03e"
+        "md5": "8b36dcb8807651cf46873d88c0566288"
     },
     {
         "path": "vodafone-safaricom-sh68-billion-buyout",
@@ -2422,7 +2617,7 @@
     {
         "path": "/vodafone-safaricom-sh68-billion-buyout/index.html",
         "type": "file",
-        "md5": "2c03612f07941b947199d0317ec87d25"
+        "md5": "f127a326802b5844cb9f9d1a017fbc20"
     },
     {
         "path": "why-your-kes-100000-gaming-laptop-overheats-and-how-to-fix-it",
@@ -2432,6 +2627,6 @@
     {
         "path": "/why-your-kes-100000-gaming-laptop-overheats-and-how-to-fix-it/index.html",
         "type": "file",
-        "md5": "57ca3a63b7a1a1a237411b3d211fac64"
+        "md5": "9d91057dde05ae757745dcbe4b341a79"
     }
 ]
