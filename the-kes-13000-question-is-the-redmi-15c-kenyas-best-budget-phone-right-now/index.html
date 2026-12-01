@@ -2788,7 +2788,7 @@
     }
   };
 
-})();</script></head><body class="post-template"><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-01T11:48">December 1, 2026</time></div></div><main class="main post"><div class="banner banner--before-content"><style>/* 1. The entire body starts slightly transparent */
+})();</script></head><body class="post-template"><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-01T12:01">December 1, 2026</time></div></div><main class="main post"><div class="banner banner--before-content"><style>/* 1. The entire body starts slightly transparent */
   body {
     opacity: 0;
     transition: opacity 0.4s ease-in-out;
@@ -4134,13 +4134,9 @@
                }, false);
          }
       }</script><script>(function () {
-  // 🛡️ 1. ONLY RUN ON THE HOMEPAGE
-  // This saves loading the form on every single article page.
-  // It checks if the URL has "contact=true" OR if we are on the homepage.
-  const isHomepage = window.location.pathname === '/' || window.location.pathname === '/index.html';
-  const isTriggered = window.location.search.includes('contact=true');
-
-  if (!isHomepage && !isTriggered) return;
+  // 🛡️ 1. RUN ON EVERY PAGE (prevent double-loading)
+  if (document.getElementById('contact-modal-overlay')) return;
+  const isTriggered = window.location.search.includes('contact=true') || window.location.hash === '#contact';
 
   // 🛡️ 2. INJECT THE CSS
   const style = document.createElement('style');
@@ -4269,6 +4265,30 @@
   if (isTriggered) {
     setTimeout(openModal, 300);
   }
+
+  // 🟢 TRIGGER ON CLICK: works for any of these buttons/links:
+  //    href contains "contact=true", href contains "#contact",
+  //    class "contact-trigger", or attribute data-contact
+  document.addEventListener('click', function (e) {
+    var el = e.target.closest ? e.target.closest('a, button, [data-contact]') : null;
+    if (!el) return;
+    var href = el.getAttribute('href') || '';
+    var isContactBtn =
+      el.hasAttribute('data-contact') ||
+      el.classList.contains('contact-trigger') ||
+      href.indexOf('contact=true') !== -1 ||
+      href.indexOf('#contact') !== -1;
+    if (!isContactBtn) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openModal();
+  }, true);
+
+  // Also open if the address changes to #contact, and expose a manual opener
+  window.addEventListener('hashchange', function () {
+    if (window.location.hash === '#contact') openModal();
+  });
+  window.openContactModal = openModal;
 
   // 🟢 FORM SUBMISSION
   form.addEventListener('submit', function(e) {
