@@ -7,12 +7,12 @@
     {
         "path": "/123/index.html",
         "type": "file",
-        "md5": "0191d20b95b773a58abda31a37af52e2"
+        "md5": "f9abd3526629bde325053205b9dd7e11"
     },
     {
         "path": "404.html",
         "type": "file",
-        "md5": "3d78d122cd3aa92a952b3ca0e04fd501"
+        "md5": "149c61c7479aebef7a6f7096d7d5598e"
     },
     {
         "path": "5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027",
@@ -22,7 +22,7 @@
     {
         "path": "/5-jobs-ai-and-technology-is-taking-from-kenyans-in-2027/index.html",
         "type": "file",
-        "md5": "7a898e407761b8c07e6c963d37a5e5d4"
+        "md5": "c63e56c2fa576493b272bd89e6954164"
     },
     {
         "path": "admin-access",
@@ -32,7 +32,7 @@
     {
         "path": "/admin-access/index.html",
         "type": "file",
-        "md5": "aec380118b5601870cf3205b2659c7d8"
+        "md5": "9369f17d92fb343809b2512a0912cad7"
     },
     {
         "path": "are-budget-smartphones-becoming-too-expensive-for-kenyans-what-buyers-should-expect-in-2027",
@@ -42,7 +42,7 @@
     {
         "path": "/are-budget-smartphones-becoming-too-expensive-for-kenyans-what-buyers-should-expect-in-2027/index.html",
         "type": "file",
-        "md5": "a9bbe22b9247b87d0b6c0602d156d314"
+        "md5": "fd72609b893e893354c3b2412c1915a2"
     },
     {
         "path": "assets",
@@ -127,7 +127,7 @@
     {
         "path": "/authors/ben-awino/index.html",
         "type": "file",
-        "md5": "2c219efc94e202c12fc244fe64e91507"
+        "md5": "e57b1f7849576fc7bc427831f8890bb9"
     },
     {
         "path": "authors/dennis-n",
@@ -137,7 +137,7 @@
     {
         "path": "/authors/dennis-n/index.html",
         "type": "file",
-        "md5": "88fdcccea7bba28ad075d6aaa9aa822f"
+        "md5": "87e025fac589a9bf6906e80c40b1857f"
     },
     {
         "path": "authors/dennis-n/page",
@@ -152,7 +152,7 @@
     {
         "path": "/authors/dennis-n/page/2/index.html",
         "type": "file",
-        "md5": "d8e6c7469682f6a328601159295fa0ae"
+        "md5": "b28c1d8bd41894c65a956c7a8f5bba1b"
     },
     {
         "path": "authors/dennis-n/page/3",
@@ -162,7 +162,7 @@
     {
         "path": "/authors/dennis-n/page/3/index.html",
         "type": "file",
-        "md5": "feda16616919a6f23fc9df1436dccf7c"
+        "md5": "06888c10f7f9d1330e569b8c8e986922"
     },
     {
         "path": "authors/fred-hill",
@@ -172,7 +172,7 @@
     {
         "path": "/authors/fred-hill/index.html",
         "type": "file",
-        "md5": "98a6560a9faf09ed9e70897ccee3a557"
+        "md5": "97443f060c3848922d908973a0227622"
     },
     {
         "path": "authors/lawrence-wanderi",
@@ -182,7 +182,22 @@
     {
         "path": "/authors/lawrence-wanderi/index.html",
         "type": "file",
-        "md5": "fb8d3ef75ab17781a20cf2580cc260de"
+        "md5": "825de96e89114886055015930e91a5e6"
+    },
+    {
+        "path": "authors/lawrence-wanderi/page",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "authors/lawrence-wanderi/page/2",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/authors/lawrence-wanderi/page/2/index.html",
+        "type": "file",
+        "md5": "05150cbdb91606dd9ad062fb81e02c1f"
     },
     {
         "path": "authors/lina-maya",
@@ -192,7 +207,7 @@
     {
         "path": "/authors/lina-maya/index.html",
         "type": "file",
-        "md5": "9704942ff9cf36011983fdef41a9d412"
+        "md5": "7ff8cb8e07621966df5c374d5c80bcb0"
     },
     {
         "path": "best-laptops-for-kenyan-university-students-under-kes-50000",
@@ -202,7 +217,7 @@
     {
         "path": "/best-laptops-for-kenyan-university-students-under-kes-50000/index.html",
         "type": "file",
-        "md5": "c3e53d4f29e23e4817c9bd49fcee6f4a"
+        "md5": "d85cfaddbf81a2c825a803d9f9c3996c"
     },
     {
         "path": "best-laptops-for-kenyan-university-students-under-kes-50000-updated-2026",
@@ -212,7 +227,7 @@
     {
         "path": "/best-laptops-for-kenyan-university-students-under-kes-50000-updated-2026/index.html",
         "type": "file",
-        "md5": "575ebc23e28842e056bf18273c959d51"
+        "md5": "5af225921bc0c5973f8046de71096438"
     },
     {
         "path": "contact",
@@ -222,7 +237,7 @@
     {
         "path": "/contact/index.html",
         "type": "file",
-        "md5": "d948a69e9f66a8c8deade56b0b3dcab1"
+        "md5": "38f1c5f26e04551db34a583c20ac59a1"
     },
     {
         "path": "do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now",
@@ -232,7 +247,7 @@
     {
         "path": "/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/index.html",
         "type": "file",
-        "md5": "1f62a44aa513f80bbb4c37321f60e337"
+        "md5": "95fa7185086e5e6b6090ed36a4aebe82"
     },
     {
         "path": "ecitizen-600gb-leak-claim-fact-check-and-impact",
@@ -242,7 +257,7 @@
     {
         "path": "/ecitizen-600gb-leak-claim-fact-check-and-impact/index.html",
         "type": "file",
-        "md5": "81ee25fe6d4d8212746219c1f46ad110"
+        "md5": "139968dcffeab3ed6cede630f4b3266f"
     },
     {
         "path": "fayaweb-2",
@@ -252,17 +267,17 @@
     {
         "path": "/fayaweb-2/index.html",
         "type": "file",
-        "md5": "68848f7cf9f6a93a7fbea85f223be727"
+        "md5": "7a0a42c956390ee970155a1f608a1725"
     },
     {
         "path": "feed.json",
         "type": "file",
-        "md5": "2f1c130ea2c4e9e4209d44f3837a64ef"
+        "md5": "a0d76c547931809ac0f2a3966c77fb36"
     },
     {
         "path": "feed.xml",
         "type": "file",
-        "md5": "2095012b8b2ea8961e0b9ecfbe9d86ef"
+        "md5": "1c7982cce4b15f85be470fcae9975941"
     },
     {
         "path": "honor-play-10-review-what-do-you-actually-get-for-kes-11599-and-what-do-you-sacrifice",
@@ -272,7 +287,7 @@
     {
         "path": "/honor-play-10-review-what-do-you-actually-get-for-kes-11599-and-what-do-you-sacrifice/index.html",
         "type": "file",
-        "md5": "c69a89190d62a9b9ce35c5dbf679c3fa"
+        "md5": "0af5f01fa18f922d4a5d3d5a094cf37c"
     },
     {
         "path": "how-to-check-a-refurbished-laptop-before-paying-without-getting-scammed-in-nairobi",
@@ -282,7 +297,7 @@
     {
         "path": "/how-to-check-a-refurbished-laptop-before-paying-without-getting-scammed-in-nairobi/index.html",
         "type": "file",
-        "md5": "124f50c4f212802d47c2a6e760dc8a65"
+        "md5": "aaa46b41be1ba686b7231710f1877040"
     },
     {
         "path": "hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000",
@@ -292,7 +307,7 @@
     {
         "path": "/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/index.html",
         "type": "file",
-        "md5": "53628b966106b467f9a7151e5d56fd20"
+        "md5": "ed4e413449ddbb2fbebbb056fdae669e"
     },
     {
         "path": "i-tested-the-cheapest-phones-under-kes-10000-here-is-the-only-one-i-would-buy",
@@ -302,7 +317,7 @@
     {
         "path": "/i-tested-the-cheapest-phones-under-kes-10000-here-is-the-only-one-i-would-buy/index.html",
         "type": "file",
-        "md5": "8c0077e5697af42eeab50ae49a85ee26"
+        "md5": "b5199514a5dc8d993485021e1b093d80"
     },
     {
         "path": "i-used-a-kes-35000-laptop-for-a-month-here-is-what-broke-and-what-survived",
@@ -312,12 +327,12 @@
     {
         "path": "/i-used-a-kes-35000-laptop-for-a-month-here-is-what-broke-and-what-survived/index.html",
         "type": "file",
-        "md5": "8652685d475b1682479c1d999f45f3b1"
+        "md5": "ecf18c4a2d208e16ed8cab9726d005bc"
     },
     {
         "path": "index.html",
         "type": "file",
-        "md5": "69c69dea80a812ca894e4bc8c5e20371"
+        "md5": "e07cbef451e0c1b4cd95c7d55b652648"
     },
     {
         "path": "infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense",
@@ -327,7 +342,7 @@
     {
         "path": "/infinix-hot-60i-review-the-nfc-budget-phone-that-actually-makes-sense/index.html",
         "type": "file",
-        "md5": "c124152a4c5816f6f7045f8a0e96f9f3"
+        "md5": "324aed6f2ecb8df9a6fe6ff66effa9cf"
     },
     {
         "path": "is-the-samsung-galaxy-a06-still-worth-buying-in-2026-an-honest-buyer-take",
@@ -337,7 +352,17 @@
     {
         "path": "/is-the-samsung-galaxy-a06-still-worth-buying-in-2026-an-honest-buyer-take/index.html",
         "type": "file",
-        "md5": "de51ea70b489f6f5a9e2f07bcd541efe"
+        "md5": "6a05e5de0e64f7d272010f3ef6520b3a"
+    },
+    {
+        "path": "kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence/index.html",
+        "type": "file",
+        "md5": "fa2e6f00ccd9c27974562b7d98214409"
     },
     {
         "path": "kenyan-businesses-are-embracing-ai-faster-than-expected-but-are-employees-ready-for-the-change",
@@ -347,7 +372,7 @@
     {
         "path": "/kenyan-businesses-are-embracing-ai-faster-than-expected-but-are-employees-ready-for-the-change/index.html",
         "type": "file",
-        "md5": "b5e523a1072ef134dea84a00e550768c"
+        "md5": "88a9f9d50fcd23e377481e4e03b657cc"
     },
     {
         "path": "kenyas-ai-scam-problem-is-getting-more-sophisticated-can-you-still-trust-what-you-see-online",
@@ -357,7 +382,7 @@
     {
         "path": "/kenyas-ai-scam-problem-is-getting-more-sophisticated-can-you-still-trust-what-you-see-online/index.html",
         "type": "file",
-        "md5": "51d968b455d65004a6a4049f7c90cc06"
+        "md5": "95241224a40ee04bb36ffa10f93b12bb"
     },
     {
         "path": "kenyas-cyber-threats-surge-29-as-mobile-money-hits-54-million",
@@ -367,7 +392,17 @@
     {
         "path": "/kenyas-cyber-threats-surge-29-as-mobile-money-hits-54-million/index.html",
         "type": "file",
-        "md5": "20d61720190f160e1cd9339e8c00925d"
+        "md5": "a01085306d70187f9d0781ba166db251"
+    },
+    {
+        "path": "kenyas-deepfake-problem-is-getting-harder-to-ignore-how-can-you-tell-whats-real-online",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/kenyas-deepfake-problem-is-getting-harder-to-ignore-how-can-you-tell-whats-real-online/index.html",
+        "type": "file",
+        "md5": "011f7171d6d2a54ad8893632c92c07aa"
     },
     {
         "path": "local-ai-just-got-real-for-kenyan-businesses-heres-why-it-matters",
@@ -377,7 +412,27 @@
     {
         "path": "/local-ai-just-got-real-for-kenyan-businesses-heres-why-it-matters/index.html",
         "type": "file",
-        "md5": "b479814aeee8380dd77424a2a26957a3"
+        "md5": "1b969e93319a0a7cddd0924a7224e46f"
+    },
+    {
+        "path": "m-kopa-wants-to-sell-5-million-smartphones-in-2027-could-phone-financing-become-the-new-normal-in-kenya",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/m-kopa-wants-to-sell-5-million-smartphones-in-2027-could-phone-financing-become-the-new-normal-in-kenya/index.html",
+        "type": "file",
+        "md5": "c4479b5708863241213b6e9cde821ee4"
+    },
+    {
+        "path": "m-pesas-new-platform-can-handle-6000-transactions-per-second-what-changes-for-customers",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/m-pesas-new-platform-can-handle-6000-transactions-per-second-what-changes-for-customers/index.html",
+        "type": "file",
+        "md5": "b89ddc6827980beaea526a99e9c6ceee"
     },
     {
         "path": "media",
@@ -990,6 +1045,11 @@
         "md5": "da97a762f20ce5f970c861556e9a99b8"
     },
     {
+        "path": "/media/posts/22/Airtel-Ad.jpg",
+        "type": "file",
+        "md5": "3dd3a17d06754b2d6254fcc5f0319e43"
+    },
+    {
         "path": "/media/posts/22/Airtel-Ad.png",
         "type": "file",
         "md5": "4f68a174667fd9b46658d9679e745afe"
@@ -998,6 +1058,11 @@
         "path": "/media/posts/22/Amina.jpg",
         "type": "file",
         "md5": "55a36227043d417887f3f472787cb9e7"
+    },
+    {
+        "path": "/media/posts/22/IandM-Bank.jpg",
+        "type": "file",
+        "md5": "b55fc767e78ab79852e3c53e6b9a82b5"
     },
     {
         "path": "/media/posts/22/IBM-Bank-AD.jpg",
@@ -1018,6 +1083,16 @@
         "path": "/media/posts/22/logo.jpg",
         "type": "file",
         "md5": "d9c8dfed71055f295deda260fe4de157"
+    },
+    {
+        "path": "/media/posts/22/Regent-Ad.jpg",
+        "type": "file",
+        "md5": "99edd96502e7b5c793e449c61b4d5a8e"
+    },
+    {
+        "path": "/media/posts/22/Regent-Ad2.jpg",
+        "type": "file",
+        "md5": "0938fc68092cef6068db9b34e2143f8c"
     },
     {
         "path": "media/posts/22/responsive",
@@ -1087,32 +1162,32 @@
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-2xl.webp",
         "type": "file",
-        "md5": "e734590e2968731cc403dcbd92a89d79"
+        "md5": "14173f27d933b213f06656f6b5ebf747"
     },
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-lg.webp",
         "type": "file",
-        "md5": "e734590e2968731cc403dcbd92a89d79"
+        "md5": "14173f27d933b213f06656f6b5ebf747"
     },
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-md.webp",
         "type": "file",
-        "md5": "e734590e2968731cc403dcbd92a89d79"
+        "md5": "14173f27d933b213f06656f6b5ebf747"
     },
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-sm.webp",
         "type": "file",
-        "md5": "e734590e2968731cc403dcbd92a89d79"
+        "md5": "8daf005e21d0771a3e1ab7f64b60544f"
     },
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-xl.webp",
         "type": "file",
-        "md5": "e734590e2968731cc403dcbd92a89d79"
+        "md5": "14173f27d933b213f06656f6b5ebf747"
     },
     {
         "path": "/media/posts/22/responsive/Airtel-Ad-xs.webp",
         "type": "file",
-        "md5": "3adf48c9b8ac852f990151810f9eb8c2"
+        "md5": "968eb732d69afe339995aeb323548b31"
     },
     {
         "path": "/media/posts/22/responsive/Amina-2xl.webp",
@@ -1143,6 +1218,36 @@
         "path": "/media/posts/22/responsive/Amina-xs.webp",
         "type": "file",
         "md5": "f3323f2fc222e7c4262af476e0ec43ae"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-2xl.webp",
+        "type": "file",
+        "md5": "f2baf6ec3295847b9659546152004843"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-lg.webp",
+        "type": "file",
+        "md5": "f2baf6ec3295847b9659546152004843"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-md.webp",
+        "type": "file",
+        "md5": "f2baf6ec3295847b9659546152004843"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-sm.webp",
+        "type": "file",
+        "md5": "2ef8a0b90b350bd4f9697311192b3338"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-xl.webp",
+        "type": "file",
+        "md5": "f2baf6ec3295847b9659546152004843"
+    },
+    {
+        "path": "/media/posts/22/responsive/IandM-Bank-xs.webp",
+        "type": "file",
+        "md5": "9f069144d11080b33c903d67d781dc0d"
     },
     {
         "path": "/media/posts/22/responsive/IBM-Bank-AD-2xl.webp",
@@ -1263,6 +1368,66 @@
         "path": "/media/posts/22/responsive/logo-xs.webp",
         "type": "file",
         "md5": "00d0c92dc05464bc9a66bc2d032713f7"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-2xl.webp",
+        "type": "file",
+        "md5": "afc30ee1cb872216778764f81a2491e2"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-lg.webp",
+        "type": "file",
+        "md5": "afc30ee1cb872216778764f81a2491e2"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-md.webp",
+        "type": "file",
+        "md5": "afc30ee1cb872216778764f81a2491e2"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-sm.webp",
+        "type": "file",
+        "md5": "fd80b7a8faaa7d6a6d8402b615a9e9c0"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-xl.webp",
+        "type": "file",
+        "md5": "afc30ee1cb872216778764f81a2491e2"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad-xs.webp",
+        "type": "file",
+        "md5": "0d42e2b01146cc134a2c0a07b6efbfd5"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-2xl.webp",
+        "type": "file",
+        "md5": "5e89b0ba21ca8b99357d571417f5183a"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-lg.webp",
+        "type": "file",
+        "md5": "5e89b0ba21ca8b99357d571417f5183a"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-md.webp",
+        "type": "file",
+        "md5": "5e89b0ba21ca8b99357d571417f5183a"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-sm.webp",
+        "type": "file",
+        "md5": "46239a0424b102d265cb8a969e6be7bc"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-xl.webp",
+        "type": "file",
+        "md5": "5e89b0ba21ca8b99357d571417f5183a"
+    },
+    {
+        "path": "/media/posts/22/responsive/Regent-Ad2-xs.webp",
+        "type": "file",
+        "md5": "a8c46ce27d2a6bddf50dfbe622da3734"
     },
     {
         "path": "/media/posts/22/responsive/Safaricom-Ad-2xl.webp",
@@ -2210,6 +2375,186 @@
         "md5": "46f35b5954c554dfb4578d2b48cbdf6d"
     },
     {
+        "path": "media/posts/42",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/42/AI-Legislation.jpg",
+        "type": "file",
+        "md5": "9496051b7f8b1fd1aac383274abbbea6"
+    },
+    {
+        "path": "media/posts/42/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-2xl.webp",
+        "type": "file",
+        "md5": "19b774747029e5a67c575b7a17b70f96"
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-lg.webp",
+        "type": "file",
+        "md5": "20f3e0d5ea2521533adfd82b10622078"
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-md.webp",
+        "type": "file",
+        "md5": "d420a01e5c4b3346029dfe6e285c7a72"
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-sm.webp",
+        "type": "file",
+        "md5": "ab7bdaf1a29bae2a739c6a6f96a9c149"
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-xl.webp",
+        "type": "file",
+        "md5": "19b774747029e5a67c575b7a17b70f96"
+    },
+    {
+        "path": "/media/posts/42/responsive/AI-Legislation-xs.webp",
+        "type": "file",
+        "md5": "741c784d4bc7f967e84f53864b04cdf6"
+    },
+    {
+        "path": "media/posts/43",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/43/Deepfake-Fraud.jpg",
+        "type": "file",
+        "md5": "b4de5f6e07f2dce787d99b504ff8fe65"
+    },
+    {
+        "path": "media/posts/43/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-2xl.webp",
+        "type": "file",
+        "md5": "50398b7d4f4b94458e21ef44befcd975"
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-lg.webp",
+        "type": "file",
+        "md5": "8ff2ab63d70e46e91fd2c8576817b2ac"
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-md.webp",
+        "type": "file",
+        "md5": "0649a263d19e2fe06fdbefec3cd7c604"
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-sm.webp",
+        "type": "file",
+        "md5": "7a3563ff54db878aad7ad9c3ae2d35d3"
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-xl.webp",
+        "type": "file",
+        "md5": "50398b7d4f4b94458e21ef44befcd975"
+    },
+    {
+        "path": "/media/posts/43/responsive/Deepfake-Fraud-xs.webp",
+        "type": "file",
+        "md5": "e5ca732d49454acba525e76fb818787d"
+    },
+    {
+        "path": "media/posts/44",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/44/Mpesa.jpg",
+        "type": "file",
+        "md5": "b3fc4c319b2cb5e6eb3616a14ffa15e2"
+    },
+    {
+        "path": "media/posts/44/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-2xl.webp",
+        "type": "file",
+        "md5": "ef1210b3f69e49f80252378392651101"
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-lg.webp",
+        "type": "file",
+        "md5": "f01e8cdfa3974d44cc15613bb0192482"
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-md.webp",
+        "type": "file",
+        "md5": "47b78f4b4c49e118d0c147135df9c95c"
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-sm.webp",
+        "type": "file",
+        "md5": "2010db42b317e176e4a2fa3d25631666"
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-xl.webp",
+        "type": "file",
+        "md5": "ef1210b3f69e49f80252378392651101"
+    },
+    {
+        "path": "/media/posts/44/responsive/Mpesa-xs.webp",
+        "type": "file",
+        "md5": "60097bcf6a0cb7d33d63f5d502772356"
+    },
+    {
+        "path": "media/posts/45",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/45/mkopa-sales-lady.jpg",
+        "type": "file",
+        "md5": "c1284df3a1f17925bdae3b802cfab316"
+    },
+    {
+        "path": "media/posts/45/responsive",
+        "type": "directory",
+        "md5": false
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-2xl.webp",
+        "type": "file",
+        "md5": "8a408558585cfdafe247876c121d7048"
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-lg.webp",
+        "type": "file",
+        "md5": "eb893c84cea66cd7659489cb965beb04"
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-md.webp",
+        "type": "file",
+        "md5": "445b0d38946eb86e6785618046fbd31d"
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-sm.webp",
+        "type": "file",
+        "md5": "c418827bfbb1102681c7b54c46a7ded3"
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-xl.webp",
+        "type": "file",
+        "md5": "8a408558585cfdafe247876c121d7048"
+    },
+    {
+        "path": "/media/posts/45/responsive/mkopa-sales-lady-xs.webp",
+        "type": "file",
+        "md5": "8dd76f6bf03dedef8b38372733c6a34e"
+    },
+    {
         "path": "media/posts/5",
         "type": "directory",
         "md5": false
@@ -2517,7 +2862,7 @@
     {
         "path": "/page/2/index.html",
         "type": "file",
-        "md5": "77e5f0457850fed13237ccebea2f78f0"
+        "md5": "1ec0aac086259ecaaf806fb587f74373"
     },
     {
         "path": "page/3",
@@ -2527,7 +2872,7 @@
     {
         "path": "/page/3/index.html",
         "type": "file",
-        "md5": "61652d949ea733399c5fe87dd5f4445f"
+        "md5": "442efe1fbc038a0b562437b99ca237c2"
     },
     {
         "path": "refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem",
@@ -2537,7 +2882,7 @@
     {
         "path": "/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/index.html",
         "type": "file",
-        "md5": "1c46116df01955f4a10d5f01512fcafc"
+        "md5": "72e2b837d5db8d674f1ed81d576e9547"
     },
     {
         "path": "robots.txt",
@@ -2552,7 +2897,7 @@
     {
         "path": "/safaricom-is-expanding-home-fibre-sharing-could-more-kenyan-families-finally-afford-home-internet/index.html",
         "type": "file",
-        "md5": "163ba9fe888bf21b60badd045a044cce"
+        "md5": "38c828e4e9322b7d014ea6314e397f6d"
     },
     {
         "path": "safaricom-vs-airtel-the-data-bundle-truth-nobody-tells-you-2026-price-breakdown",
@@ -2562,7 +2907,7 @@
     {
         "path": "/safaricom-vs-airtel-the-data-bundle-truth-nobody-tells-you-2026-price-breakdown/index.html",
         "type": "file",
-        "md5": "b736d89082e16aa2898f5e96e7c01485"
+        "md5": "92ea15bd4a3e856568cc79af267cbd56"
     },
     {
         "path": "safaricoms-new-m-pesa-wallet-sharing-feature-is-catching-on-but-is-it-really-worth-using",
@@ -2572,7 +2917,7 @@
     {
         "path": "/safaricoms-new-m-pesa-wallet-sharing-feature-is-catching-on-but-is-it-really-worth-using/index.html",
         "type": "file",
-        "md5": "6161a1009aabba4cdb4b398c8787dc73"
+        "md5": "e231e9d8598838d05a305a76e20201f0"
     },
     {
         "path": "samsung-a07-vs-infinix-hot-60i-which-sub-kes-15000-phone-should-you-buy",
@@ -2582,12 +2927,12 @@
     {
         "path": "/samsung-a07-vs-infinix-hot-60i-which-sub-kes-15000-phone-should-you-buy/index.html",
         "type": "file",
-        "md5": "3d0106a1f570d2b24429ba84af9472e1"
+        "md5": "20b4e3304f4a2745e8b2a2cd0c354614"
     },
     {
         "path": "sitemap.xml",
         "type": "file",
-        "md5": "94319d893afa54b6cde698b36f001e6a"
+        "md5": "9a533403fc95eadf6e672f76181cdb4e"
     },
     {
         "path": "sitemap.xsl",
@@ -2602,7 +2947,7 @@
     {
         "path": "/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/index.html",
         "type": "file",
-        "md5": "3ad45d3fe45e9ce4e6b076d19fd081f3"
+        "md5": "33fd65343ae7680147cf18dcd927a68f"
     },
     {
         "path": "stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today",
@@ -2612,7 +2957,7 @@
     {
         "path": "/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/index.html",
         "type": "file",
-        "md5": "43c3e5da5fb62d06741fc86b6a45c391"
+        "md5": "30c26b8f89485c875e4ab28ddf891719"
     },
     {
         "path": "stop-wasting-money-on-cheap-phones-5-things-to-check-before-you-buy-under-kes-15000",
@@ -2622,7 +2967,7 @@
     {
         "path": "/stop-wasting-money-on-cheap-phones-5-things-to-check-before-you-buy-under-kes-15000/index.html",
         "type": "file",
-        "md5": "d697a02c214261b6452ad3ed494ed972"
+        "md5": "29437e73bb8a92ce5ea74a094529d3c4"
     },
     {
         "path": "tags",
@@ -2637,7 +2982,7 @@
     {
         "path": "/tags/buying-guides/index.html",
         "type": "file",
-        "md5": "c027f07f2e1884190f1b1b95a7a69e02"
+        "md5": "b0b91e68e98e54a03d8b9fc210ffd85f"
     },
     {
         "path": "tags/comparisons",
@@ -2647,12 +2992,12 @@
     {
         "path": "/tags/comparisons/index.html",
         "type": "file",
-        "md5": "cc5bdce82f8fcfbf283db429fbcc6a2a"
+        "md5": "5df5a394ca5f54ea15cbd8fbd0c9390c"
     },
     {
         "path": "/tags/index.html",
         "type": "file",
-        "md5": "1c94124463f6420f445e3e9a27aea931"
+        "md5": "f51a0102e034ff12546a3912c574fa1f"
     },
     {
         "path": "tags/news",
@@ -2662,7 +3007,7 @@
     {
         "path": "/tags/news/index.html",
         "type": "file",
-        "md5": "a8fcb1d4d4c9fb2ea90d76c7c3ed6113"
+        "md5": "20ea68e05824d00e0a3d498d064f7638"
     },
     {
         "path": "tags/news/page",
@@ -2677,7 +3022,7 @@
     {
         "path": "/tags/news/page/2/index.html",
         "type": "file",
-        "md5": "97ce9ebe41d052a6485d6ffb49c8c8ad"
+        "md5": "c890896103ec30b205aafddefac69e07"
     },
     {
         "path": "tags/opinion",
@@ -2687,7 +3032,7 @@
     {
         "path": "/tags/opinion/index.html",
         "type": "file",
-        "md5": "8f32729e7cf1b6564034cb584527615b"
+        "md5": "8b95e67c9b6860933abdf5814aea6e85"
     },
     {
         "path": "tags/phones",
@@ -2697,7 +3042,7 @@
     {
         "path": "/tags/phones/index.html",
         "type": "file",
-        "md5": "5fae583f55da689566e7803e1a065ba3"
+        "md5": "22cb14512103a2659710bd6b07034205"
     },
     {
         "path": "the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense",
@@ -2707,7 +3052,7 @@
     {
         "path": "/the-30-day-rule-what-kenya-power-left-out-of-its-shock-bill-defense/index.html",
         "type": "file",
-        "md5": "ae6b9e6cf7fda4e2136bfb2d32fd0ece"
+        "md5": "8598db96660c750f52f1aedffbf348ab"
     },
     {
         "path": "the-binance-hack-just-hit-close-to-home-heres-what-it-means-for-kenyan-crypto-traders",
@@ -2717,7 +3062,7 @@
     {
         "path": "/the-binance-hack-just-hit-close-to-home-heres-what-it-means-for-kenyan-crypto-traders/index.html",
         "type": "file",
-        "md5": "c65ae107d038d6e6f1ffee86b078f8d0"
+        "md5": "04a2ebbe3e3f4ef73658c7756b0137b5"
     },
     {
         "path": "the-celeron-trap-why-that-brand-new-kes-28000-laptop-will-ruin-your-campus-life",
@@ -2727,7 +3072,7 @@
     {
         "path": "/the-celeron-trap-why-that-brand-new-kes-28000-laptop-will-ruin-your-campus-life/index.html",
         "type": "file",
-        "md5": "f3a8a78dd8562f0590596c6b44cf1804"
+        "md5": "d6464e54ea7b10dfa03e13a3c5a3bc53"
     },
     {
         "path": "the-kes-13000-question-is-the-redmi-15c-kenyas-best-budget-phone-right-now",
@@ -2737,7 +3082,7 @@
     {
         "path": "/the-kes-13000-question-is-the-redmi-15c-kenyas-best-budget-phone-right-now/index.html",
         "type": "file",
-        "md5": "56d846ebbb288c76688eeb2b7c26e14d"
+        "md5": "ecfc311b7b9bfb91314a7782faa6a321"
     },
     {
         "path": "the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one",
@@ -2747,7 +3092,7 @@
     {
         "path": "/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/index.html",
         "type": "file",
-        "md5": "59b8be74d376f3a5af82b088f2d722f5"
+        "md5": "16292b460e8d92fbb7584be28f3716f1"
     },
     {
         "path": "the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers",
@@ -2757,7 +3102,7 @@
     {
         "path": "/the-real-cost-of-cheap-data-how-safaricoms-b-live-changes-are-hurting-small-buyers/index.html",
         "type": "file",
-        "md5": "3d40f30acaf3e7a6b23d0c68b58c6323"
+        "md5": "146aba52e116a4f7e6cafeba17531ac8"
     },
     {
         "path": "the-real-reason-half-of-kenya-is-still-offline-isnt-the-network",
@@ -2767,7 +3112,7 @@
     {
         "path": "/the-real-reason-half-of-kenya-is-still-offline-isnt-the-network/index.html",
         "type": "file",
-        "md5": "1d5f45a55cf092ddd955579e8ef671f3"
+        "md5": "6b2db5479a414d9f9f6fdcded8f6569e"
     },
     {
         "path": "tiktok-has-removed-hundreds-of-thousands-of-kenyan-videos-what-is-happening-to-content-on-the-platform",
@@ -2777,7 +3122,7 @@
     {
         "path": "/tiktok-has-removed-hundreds-of-thousands-of-kenyan-videos-what-is-happening-to-content-on-the-platform/index.html",
         "type": "file",
-        "md5": "c671c542f0600794eae948e4df602df9"
+        "md5": "86cc3a625e0fd7c4c8a2d40a9eea8438"
     },
     {
         "path": "vodafone-safaricom-sh68-billion-buyout",
@@ -2787,7 +3132,7 @@
     {
         "path": "/vodafone-safaricom-sh68-billion-buyout/index.html",
         "type": "file",
-        "md5": "56a58e7303db4806baad5372d74de40b"
+        "md5": "d7762d9c77446adf5a7680c1564174da"
     },
     {
         "path": "why-your-kes-100000-gaming-laptop-overheats-and-how-to-fix-it",
@@ -2797,6 +3142,6 @@
     {
         "path": "/why-your-kes-100000-gaming-laptop-overheats-and-how-to-fix-it/index.html",
         "type": "file",
-        "md5": "f0d307a9d9f4bf3f0dbc1c0cb6d5847a"
+        "md5": "a536bdeceb097eb8285f8c47028b4074"
     }
 ]
