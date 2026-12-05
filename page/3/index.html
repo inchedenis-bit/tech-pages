@@ -2788,61 +2788,481 @@
     }
   };
 
-})();</script></head><body class="pagination-template"><script>(function () {
-    function initAboutOverlay() {
-      var overlay = document.getElementById('tt-about-overlay');
-      var closeBtn = document.getElementById('tt-about-close');
-      if (!overlay || !closeBtn) return;
+})();</script></head><body class="pagination-template"><style>.tt-about {
+    --tt-bg: #ffffff;
+    --tt-text: #101826;
+    --tt-body: #2f3a4c;
+    --tt-muted: #5f6b7e;
+    --tt-border: #e2e7ef;
+    --tt-accent: #3973D4;
+    --tt-accent-soft: rgba(57, 115, 212, 0.10);
+    --tt-side-1: #3973D4;
+    --tt-side-2: #234c97;
+    --tt-overlay: rgba(10, 18, 36, 0.58);
+    --tt-shadow: 0 30px 90px rgba(10, 18, 36, 0.35);
+    --tt-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --tt-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
 
-      function openAbout(e) {
-        if (e) e.preventDefault();
-        overlay.classList.add('tt-open');
-        document.body.classList.add('tt-about-locked');
-      }
-      function closeAbout() {
-        overlay.classList.remove('tt-open');
-        document.body.classList.remove('tt-about-locked');
-      }
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    background: var(--tt-overlay);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
+    transition: opacity .25s ease, visibility .25s ease;
+    font-family: var(--tt-sans);
+  }
+  .tt-about[data-tt-theme="dark"] {
+    --tt-bg: #111926;
+    --tt-text: #f1f5fb;
+    --tt-body: #c9d3e3;
+    --tt-muted: #94a2b8;
+    --tt-border: #243148;
+    --tt-accent: #7aa4ef;
+    --tt-accent-soft: rgba(122, 164, 239, 0.14);
+    --tt-side-1: #2d5bb0;
+    --tt-side-2: #0f1f47;
+    --tt-overlay: rgba(2, 6, 14, 0.74);
+    --tt-shadow: 0 30px 90px rgba(0, 0, 0, 0.65);
+  }
+  .tt-about.tt-open { opacity: 1; visibility: visible; }
+  .tt-about *, .tt-about *::before, .tt-about *::after { box-sizing: border-box; }
 
-      function bindLinks() {
-        document.querySelectorAll('a').forEach(function (link) {
-          if (link.dataset.ttAboutBound) return; // don't double-bind
-          var href = (link.getAttribute('href') || '').toLowerCase();
-          var text = (link.textContent || '').trim().toLowerCase();
-          if (
-            href.indexOf('/about-us/') !== -1 ||
-            href.indexOf('about') !== -1 ||
-            text === 'about us' ||
-            text === 'about' ||
-            link.classList.contains('about-trigger')
-          ) {
-            link.addEventListener('click', openAbout);
-            link.dataset.ttAboutBound = '1';
-          }
-        });
-      }
+  /* ---------- Panel: brand side + reading side ---------- */
+  .tt-about__panel {
+    position: relative;
+    width: 100%;
+    max-width: 980px;
+    max-height: calc(100vh - 56px);
+    max-height: calc(100dvh - 56px);
+    display: grid;
+    grid-template-columns: 330px minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    overflow: hidden;
+    background: var(--tt-bg);
+    color: var(--tt-text);
+    border: 1px solid var(--tt-border);
+    border-radius: 22px;
+    box-shadow: var(--tt-shadow);
+    transform: translateY(20px) scale(.98);
+    transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+  }
+  .tt-about.tt-open .tt-about__panel { transform: none; }
 
-      bindLinks();
+  /* Brand side */
+  .tt-about__side {
+    position: relative;
+    overflow: hidden;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 32px;
+    padding: 40px 34px 38px;
+    color: #fff;
+    background: linear-gradient(165deg, var(--tt-side-1) 0%, var(--tt-side-2) 100%);
+  }
+  .tt-about__rings {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+  }
+  .tt-about__rings path {
+    fill: none;
+    stroke: rgba(255, 255, 255, 0.22);
+    stroke-width: 1.2;
+    stroke-linejoin: round;
+  }
+  .tt-about__rings path:nth-child(5n) { stroke: rgba(255, 255, 255, 0.4); }
+  .tt-about.tt-open .tt-about__rings path {
+    stroke-dasharray: 1;
+    animation: tt-draw 1.6s cubic-bezier(.4, 0, .2, 1) both;
+    animation-delay: calc(var(--i) * 35ms + 120ms);
+  }
+  @keyframes tt-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
 
-      // Re-bind if the menu is injected later
-      var observer = new MutationObserver(bindLinks);
-      observer.observe(document.body, { childList: true, subtree: true });
+  .tt-about__brand { position: relative; display: flex; flex-direction: column; gap: 4px; }
+  .tt-about__brand strong {
+    font-size: 1.35rem;
+    font-weight: 800;
+    letter-spacing: -0.02em;
+    line-height: 1.1;
+  }
+  .tt-about__brand span { font-size: .9rem; opacity: .8; }
 
-      closeBtn.addEventListener('click', closeAbout);
-      document.addEventListener('keydown', function (e) {
-        if (e.key === 'Escape' && overlay.classList.contains('tt-open')) closeAbout();
-      });
-      overlay.addEventListener('click', function (e) {
-        if (e.target === overlay) closeAbout();
-      });
+  .tt-about__quote {
+    position: relative;
+    margin: 0;
+    font-family: var(--tt-serif);
+    font-size: 1.75rem;
+    line-height: 1.25;
+    font-weight: 700;
+    letter-spacing: -0.01em;
+    text-wrap: balance;
+  }
+
+  /* Reading side */
+  .tt-about__main {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 52px 56px 44px;
+  }
+  .tt-about__title {
+    margin: 0 0 26px;
+    padding-right: 40px;
+    font-family: var(--tt-serif);
+    font-size: clamp(2.2rem, 5vw, 3.1rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    color: var(--tt-text);
+  }
+  .tt-about__body p {
+    margin: 0 0 18px;
+    max-width: 62ch;
+    font-family: var(--tt-serif);
+    font-size: 1.06rem;
+    line-height: 1.75;
+    color: var(--tt-body);
+  }
+  .tt-about__body p.tt-lede {
+    font-size: 1.28rem;
+    line-height: 1.55;
+    color: var(--tt-text);
+  }
+
+  .tt-about__contact {
+    margin-top: 30px;
+    padding-top: 24px;
+    border-top: 1px solid var(--tt-border);
+  }
+  .tt-about__contact p {
+    margin: 0 !important;
+    max-width: none !important;
+    font-family: var(--tt-sans) !important;
+    font-size: 1rem !important;
+    line-height: 2.1 !important;
+    color: var(--tt-body) !important;
+  }
+  .tt-about__mail {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 4px 14px 4px 11px;
+    border-radius: 999px;
+    background: var(--tt-accent-soft);
+    color: var(--tt-accent);
+    font-weight: 700;
+    text-decoration: none;
+    word-break: break-all;
+    transition: background .15s ease, color .15s ease;
+  }
+  .tt-about__mail svg { width: 16px; height: 16px; flex: none; }
+  .tt-about__mail:hover { background: var(--tt-accent); color: #fff; }
+  .tt-about[data-tt-theme="dark"] .tt-about__mail:hover { color: #0b1220; }
+
+  /* Grid placement: blue side runs full height, stats sit under the text */
+  .tt-about__side { grid-column: 1; grid-row: 1 / span 2; }
+  .tt-about__main { grid-column: 2; grid-row: 1; }
+
+  /* Stats strip */
+  .tt-about__stats {
+    grid-column: 2;
+    grid-row: 2;
+    display: flex;
+    gap: 48px;
+    padding: 20px 56px 22px;
+    background: var(--tt-accent-soft);
+    border-top: 1px solid var(--tt-border);
+  }
+  .tt-stat { display: flex; flex-direction: column; gap: 2px; }
+  .tt-stat__num {
+    font-family: var(--tt-serif);
+    font-size: 2.1rem;
+    line-height: 1.1;
+    font-weight: 700;
+    letter-spacing: -0.02em;
+    color: var(--tt-accent);
+    font-variant-numeric: tabular-nums;
+  }
+  .tt-stat__label { font-size: .92rem; color: var(--tt-muted); }
+  .tt-sr {
+    position: absolute;
+    width: 1px; height: 1px;
+    margin: -1px; padding: 0;
+    overflow: hidden;
+    clip: rect(0 0 0 0);
+    white-space: nowrap;
+    border: 0;
+  }
+
+  /* Close */
+  .tt-about__close {
+    position: absolute;
+    top: 16px; right: 16px;
+    z-index: 2;
+    width: 42px; height: 42px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--tt-border);
+    border-radius: 50%;
+    background: var(--tt-bg);
+    color: var(--tt-muted);
+    cursor: pointer;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, transform .2s ease;
+  }
+  .tt-about__close:hover { color: var(--tt-text); border-color: var(--tt-accent); transform: rotate(90deg); }
+  .tt-about__close svg { width: 18px; height: 18px; }
+  .tt-about :focus-visible { outline: 2px solid var(--tt-accent); outline-offset: 3px; }
+
+  /* ---------- Tablet ---------- */
+  @media (max-width: 900px) {
+    .tt-about__panel { grid-template-columns: 270px minmax(0, 1fr); }
+    .tt-about__side { padding: 34px 26px; }
+    .tt-about__quote { font-size: 1.45rem; }
+    .tt-about__main { padding: 46px 36px 38px; }
+    .tt-about__stats { padding: 18px 36px 20px; gap: 36px; }
+  }
+
+  /* ---------- Mobile: full-screen sheet with banner on top ---------- */
+  @media (max-width: 700px) {
+    .tt-about { padding: 0; align-items: stretch; }
+    .tt-about__panel {
+      max-width: none;
+      max-height: none;
+      height: 100%;
+      border: 0;
+      border-radius: 0;
+      grid-template-columns: minmax(0, 1fr);
+      grid-template-rows: auto minmax(0, 1fr) auto;
     }
-
-    if (document.readyState === 'loading') {
-      document.addEventListener('DOMContentLoaded', initAboutOverlay);
-    } else {
-      initAboutOverlay();
+    .tt-about__side { grid-column: 1; grid-row: 1; }
+    .tt-about__main { grid-column: 1; grid-row: 2; }
+    .tt-about__stats {
+      grid-column: 1;
+      grid-row: 3;
+      gap: 0;
+      padding: 14px 22px calc(14px + env(safe-area-inset-bottom, 0px));
     }
-  })();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li class="active"><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-05T23:35">December 5, 2026</time></div></div><main class="main l-grid l-grid--2col-1-4"><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/17/Hand-Laptop.jpg" srcset="https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-xs.webp 300w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-sm.webp 480w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-md.webp 768w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h1 class="c-card__title"><a href="https://terrain.co.ke/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/">Do You Really Need an i7? Why an 8th-Gen i5 Is the Smartest Buy in Kenya Right Now</a></h1><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/author-1.jpg" loading="lazy" class="u-header__avatar" alt="Lina Maya" height="1025" width="1024"><div><a href="https://terrain.co.ke/authors/lina-maya/" title="Lina Maya">Lina Maya</a> <time datetime="2026-09-10T01:05">September 10, 2026</time></div><a href="https://terrain.co.ke/tags/buying-guides/" class="c-card__tag u-tag u-tag--buying-guides">Buying Guides</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/11/Laptop-illustration.jpg" srcset="https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-xs.webp 300w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-sm.webp 480w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-md.webp 768w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/">The KES 25,000 Question: Is a Refurbished Laptop Actually Safer Than a Cheap New One?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-07T00:51">September 7, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/14/Hp-vs-Lenovo.jpg" srcset="https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-xs.webp 300w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-sm.webp 480w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-md.webp 768w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/">HP vs. Lenovo: Which Refurbished Laptop Brand Actually Deserves Your KES 30,000?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-04T00:58">September 4, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/13/Snail-slow-laptop.jpg" srcset="https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-xs.webp 300w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-sm.webp 480w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-md.webp 768w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/">Stop Buying 4GB RAM Laptops: The Minimum Specs Your Money Should Buy in Kenya Today</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-01T00:57">September 1, 2026</time></div><a href="https://terrain.co.ke/tags/buying-guides/" class="c-card__tag u-tag u-tag--buying-guides">Buying Guides</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/19/SSD-vs-HDD.jpg" srcset="https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-xs.webp 300w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-sm.webp 480w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-md.webp 768w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/">SSD vs. HDD: The KES 5,000 Upgrade That Will Make Your Old Laptop Feel Brand New</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Author-F..jpg" loading="lazy" class="u-header__avatar" alt="Fred Hill" height="1024" width="1024"><div><a href="https://terrain.co.ke/authors/fred-hill/" title="Fred Hill">Fred Hill</a> <time datetime="2026-08-26T01:09">August 26, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="u-ads"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block; overflow: hidden; border-radius: 6px; position: relative;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.webp" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.9s ease, transform 0.9s ease, filter 0.9s ease;"><div id="terrain-color-wash" style="position: absolute;
+    .tt-stat { flex: 1; }
+    .tt-stat__num { font-size: 1.65rem; }
+    .tt-stat__label { font-size: .85rem; }
+    .tt-about__side {
+      flex-direction: row;
+      align-items: flex-end;
+      min-height: 124px;
+      padding: 26px 22px 22px;
+    }
+    .tt-about__quote { display: none; }
+    .tt-about__brand strong { font-size: 1.25rem; }
+    .tt-about__main { padding: 28px 22px 34px; }
+    .tt-about__title { font-size: 2.2rem; margin-bottom: 20px; }
+    .tt-about__body p { font-size: 1.02rem; line-height: 1.7; }
+    .tt-about__body p.tt-lede { font-size: 1.15rem; }
+    .tt-about__close {
+      top: 12px; right: 12px;
+      background: rgba(255, 255, 255, 0.16);
+      border-color: rgba(255, 255, 255, 0.35);
+      color: #fff;
+      -webkit-backdrop-filter: blur(6px);
+      backdrop-filter: blur(6px);
+    }
+    .tt-about__close:hover { color: #fff; background: rgba(255, 255, 255, 0.28); }
+    .tt-about__close:focus-visible { outline-color: #fff; }
+  }
+
+  @media (prefers-reduced-motion: reduce) {
+    .tt-about, .tt-about__panel, .tt-about__close { transition: none; }
+    .tt-about.tt-open .tt-about__rings path { animation: none; }
+  }
+  body.tt-about-lock { overflow: hidden; }</style><div class="tt-about" id="tt-about" role="dialog" aria-modal="true" aria-labelledby="tt-about-title" aria-hidden="true"><div class="tt-about__panel" id="tt-about-panel"><button type="button" class="tt-about__close" id="tt-about-close" aria-label="Close About Us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><aside class="tt-about__side"><svg class="tt-about__rings" id="tt-about-rings" aria-hidden="true" focusable="false"></svg><div class="tt-about__brand"><strong>Tech-Terrain</strong> <span>Since 2026</span></div><p class="tt-about__quote">We don't write a press release, we write for readers.</p></aside><div class="tt-about__main" id="tt-about-main"><h2 class="tt-about__title" id="tt-about-title">About Us</h2><div class="tt-about__body"><p class="tt-lede">Tech-Terrain is a Kenyan tech news site that covers phones and computers, AI, platforms and policies impacting digital life in Kenya. We don't write a press release, we write for readers.</p><p>We began in 2026 with a private philanthropist who has faith in independent tech journalism in Kenya. They've requested to remain anonymous and we respect that. It doesn't buy seats at the editorial table, it doesn't buy coverage and it doesn't buy positive reviews. The editors determine what is published.</p><p>We report on consumer tech, AI, fintech and the digital economy. We do not accept paid reviews. We are not a paid news publisher. Our paid-for publications will be clearly marked and will be stored separately from editorial work if published, in the future.</p><p>We're a small group and we like it because we're small. It allows us to stay in tune with our readers and answerable to them.</p><div class="tt-about__contact"><p>Have a tip, a correction or a story idea? Contact us at <a class="tt-about__mail" href="mailto:info@terrain.co.ke"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg> info@terrain.co.ke</a></p></div></div></div><div class="tt-about__stats" id="tt-about-stats"><div class="tt-stat"><span class="tt-sr">Over 30,000 monthly readers</span> <span class="tt-stat__num" aria-hidden="true" data-to="30" data-suffix="k+">30k+</span> <span class="tt-stat__label" aria-hidden="true">monthly readers</span></div><div class="tt-stat"><span class="tt-sr">Over 150 phones reviewed</span> <span class="tt-stat__num" aria-hidden="true" data-to="150" data-suffix="+">150+</span> <span class="tt-stat__label" aria-hidden="true">phones reviewed</span></div></div></div></div><script>(function () {
+  var modal = document.getElementById('tt-about');
+  var panel = document.getElementById('tt-about-panel');
+  var main = document.getElementById('tt-about-main');
+  var closeBtn = document.getElementById('tt-about-close');
+  var rings = document.getElementById('tt-about-rings');
+  if (!modal || !panel || !closeBtn) return;
+
+  var lastFocus = null;
+  var themeObserver = null;
+
+  /* ---------- Topographic contour lines (the "terrain") ---------- */
+  (function buildContours() {
+    if (!rings) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    rings.setAttribute('viewBox', '0 0 400 700');
+    rings.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+    var hills = [
+      { cx: 310, cy: 130, rings: 15, step: 17, phase: 0.6 },
+      { cx: 70,  cy: 590, rings: 13, step: 19, phase: 2.1 }
+    ];
+    var i = 0;
+    hills.forEach(function (h) {
+      for (var n = 1; n <= h.rings; n++) {
+        var r = 10 + n * h.step, d = '', steps = 90;
+        for (var k = 0; k <= steps; k++) {
+          var a = (k / steps) * Math.PI * 2;
+          var wob = 1
+            + 0.10 * Math.sin(2 * a + h.phase + n * 0.12)
+            + 0.07 * Math.sin(3 * a + h.phase * 2 - n * 0.09)
+            + 0.035 * Math.sin(5 * a + n * 0.2);
+          var x = h.cx + r * wob * Math.cos(a);
+          var y = h.cy + r * wob * Math.sin(a) * 0.82;
+          d += (k ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        }
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', d + 'Z');
+        p.setAttribute('pathLength', '1');
+        p.style.setProperty('--i', i++);
+        rings.appendChild(p);
+      }
+    });
+  })();
+
+  /* ---------- Theme detection (works with almost any Publii theme toggle) ---------- */
+  function parseRGBA(str) {
+    var m = str && str.match(/rgba?\(([^)]+)\)/);
+    if (!m) return null;
+    var p = m[1].split(',').map(function (s) { return parseFloat(s); });
+    return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
+  }
+  function luminance(c) { return (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255; }
+  function hint(el) {
+    if (!el) return null;
+    var attrs = [
+      el.getAttribute('data-theme'), el.getAttribute('data-mode'),
+      el.getAttribute('data-color-mode'), el.getAttribute('data-bs-theme'),
+      typeof el.className === 'string' ? el.className : ''
+    ].join(' ').toLowerCase();
+    if (/\bdark(-mode|-theme)?\b/.test(attrs)) return 'dark';
+    if (/\blight(-mode|-theme)?\b/.test(attrs)) return 'light';
+    return null;
+  }
+  function detectTheme() {
+    var h = hint(document.documentElement) || hint(document.body);
+    if (h) return h;
+    var els = [document.body, document.documentElement];
+    for (var i = 0; i < els.length; i++) {
+      var c = parseRGBA(getComputedStyle(els[i]).backgroundColor);
+      if (c && c.a > 0.5) return luminance(c) < 0.5 ? 'dark' : 'light';
+    }
+    return window.matchMedia && window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+  }
+  function applyTheme() { modal.setAttribute('data-tt-theme', detectTheme()); }
+
+  /* ---------- Count-up stats ---------- */
+  var statEls = modal.querySelectorAll('.tt-stat__num');
+  var countTimer = null, raf = null;
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function showFinal() {
+    for (var i = 0; i < statEls.length; i++) {
+      statEls[i].textContent = statEls[i].getAttribute('data-to') + statEls[i].getAttribute('data-suffix');
+    }
+  }
+  function stopCount() {
+    if (countTimer) { clearTimeout(countTimer); countTimer = null; }
+    if (raf) { cancelAnimationFrame(raf); raf = null; }
+  }
+  function runCount() {
+    stopCount();
+    if (reduceMotion || !window.requestAnimationFrame) { showFinal(); return; }
+    var dur = 1500;
+    for (var i = 0; i < statEls.length; i++) {
+      statEls[i].textContent = '0' + statEls[i].getAttribute('data-suffix');
+    }
+    countTimer = setTimeout(function () {
+      var start = null;
+      function tick(ts) {
+        if (!start) start = ts;
+        var t = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - t, 3);
+        for (var i = 0; i < statEls.length; i++) {
+          var to = parseFloat(statEls[i].getAttribute('data-to'));
+          statEls[i].textContent = Math.round(to * eased) + statEls[i].getAttribute('data-suffix');
+        }
+        if (t < 1) raf = requestAnimationFrame(tick); else raf = null;
+      }
+      raf = requestAnimationFrame(tick);
+    }, 450);
+  }
+
+  /* ---------- Open / close ---------- */
+  function focusables() { return panel.querySelectorAll('a[href], button:not([disabled])'); }
+  function isOpen() { return modal.classList.contains('tt-open'); }
+
+  function openModal() {
+    lastFocus = document.activeElement;
+    applyTheme();
+    modal.classList.add('tt-open');
+    modal.setAttribute('aria-hidden', 'false');
+    document.body.classList.add('tt-about-lock');
+    if (main) main.scrollTop = 0;
+    runCount();
+    setTimeout(function () { closeBtn.focus(); }, 30);
+
+    if (window.MutationObserver) {
+      themeObserver = new MutationObserver(function () { setTimeout(applyTheme, 60); });
+      var opts = { attributes: true, attributeFilter: ['class', 'data-theme', 'data-mode', 'data-color-mode', 'data-bs-theme', 'style'] };
+      themeObserver.observe(document.documentElement, opts);
+      themeObserver.observe(document.body, opts);
+    }
+  }
+  function closeModal() {
+    modal.classList.remove('tt-open');
+    modal.setAttribute('aria-hidden', 'true');
+    document.body.classList.remove('tt-about-lock');
+    stopCount();
+    showFinal();
+    if (themeObserver) { themeObserver.disconnect(); themeObserver = null; }
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  closeBtn.addEventListener('click', closeModal);
+  modal.addEventListener('click', function (e) { if (e.target === modal) closeModal(); });
+
+  document.addEventListener('keydown', function (e) {
+    if (!isOpen()) return;
+    if (e.key === 'Escape') { closeModal(); return; }
+    if (e.key === 'Tab') {
+      var f = focusables();
+      if (!f.length) return;
+      var first = f[0], last = f[f.length - 1];
+      if (e.shiftKey && document.activeElement === first) { e.preventDefault(); last.focus(); }
+      else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
+    }
+  });
+
+  // Intercept any link to /about-us/ (menu, footer, etc.)
+  document.addEventListener('click', function (e) {
+    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || modal.contains(a)) return;
+    var url;
+    try { url = new URL(a.href, window.location.href); } catch (err) { return; }
+    if (url.origin !== window.location.origin) return;
+    if (/\/about-us(\/(index\.html)?)?$/i.test(url.pathname)) {
+      e.preventDefault();
+      openModal();
+    }
+  });
+
+  if (window.matchMedia) {
+    var mq = window.matchMedia('(prefers-color-scheme: dark)');
+    var onChange = function () { if (isOpen()) applyTheme(); };
+    if (mq.addEventListener) mq.addEventListener('change', onChange);
+    else if (mq.addListener) mq.addListener(onChange);
+  }
+})();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li class="active"><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-06T00:03">December 6, 2026</time></div></div><main class="main l-grid l-grid--2col-1-4"><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/17/Hand-Laptop.jpg" srcset="https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-xs.webp 300w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-sm.webp 480w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-md.webp 768w, https://terrain.co.ke/media/posts/17/responsive/Hand-Laptop-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h1 class="c-card__title"><a href="https://terrain.co.ke/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/">Do You Really Need an i7? Why an 8th-Gen i5 Is the Smartest Buy in Kenya Right Now</a></h1><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/author-1.jpg" loading="lazy" class="u-header__avatar" alt="Lina Maya" height="1025" width="1024"><div><a href="https://terrain.co.ke/authors/lina-maya/" title="Lina Maya">Lina Maya</a> <time datetime="2026-09-10T01:05">September 10, 2026</time></div><a href="https://terrain.co.ke/tags/buying-guides/" class="c-card__tag u-tag u-tag--buying-guides">Buying Guides</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/11/Laptop-illustration.jpg" srcset="https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-xs.webp 300w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-sm.webp 480w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-md.webp 768w, https://terrain.co.ke/media/posts/11/responsive/Laptop-illustration-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/the-kes-25000-question-is-a-refurbished-laptop-actually-safer-than-a-cheap-new-one/">The KES 25,000 Question: Is a Refurbished Laptop Actually Safer Than a Cheap New One?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-07T00:51">September 7, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/14/Hp-vs-Lenovo.jpg" srcset="https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-xs.webp 300w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-sm.webp 480w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-md.webp 768w, https://terrain.co.ke/media/posts/14/responsive/Hp-vs-Lenovo-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/hp-vs-lenovo-which-refurbished-laptop-brand-actually-deserves-your-kes-30000/">HP vs. Lenovo: Which Refurbished Laptop Brand Actually Deserves Your KES 30,000?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-04T00:58">September 4, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/13/Snail-slow-laptop.jpg" srcset="https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-xs.webp 300w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-sm.webp 480w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-md.webp 768w, https://terrain.co.ke/media/posts/13/responsive/Snail-slow-laptop-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/stop-buying-4gb-ram-laptops-the-minimum-specs-your-money-should-buy-in-kenya-today/">Stop Buying 4GB RAM Laptops: The Minimum Specs Your Money Should Buy in Kenya Today</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-09-01T00:57">September 1, 2026</time></div><a href="https://terrain.co.ke/tags/buying-guides/" class="c-card__tag u-tag u-tag--buying-guides">Buying Guides</a></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/19/SSD-vs-HDD.jpg" srcset="https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-xs.webp 300w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-sm.webp 480w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-md.webp 768w, https://terrain.co.ke/media/posts/19/responsive/SSD-vs-HDD-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/ssd-vs-hdd-the-kes-5000-upgrade-that-will-make-your-old-laptop-feel-brand-new/">SSD vs. HDD: The KES 5,000 Upgrade That Will Make Your Old Laptop Feel Brand New</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Author-F..jpg" loading="lazy" class="u-header__avatar" alt="Fred Hill" height="1024" width="1024"><div><a href="https://terrain.co.ke/authors/fred-hill/" title="Fred Hill">Fred Hill</a> <time datetime="2026-08-26T01:09">August 26, 2026</time></div><a href="https://terrain.co.ke/tags/comparisons/" class="c-card__tag u-tag u-tag--comparisons">Comparisons</a></div></header></div></article><article class="c-card"><div class="u-ads"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block; overflow: hidden; border-radius: 6px; position: relative;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.webp" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.9s ease, transform 0.9s ease, filter 0.9s ease;"><div id="terrain-color-wash" style="position: absolute;
         inset: 0;
         border-radius: 6px;
         pointer-events: none;
