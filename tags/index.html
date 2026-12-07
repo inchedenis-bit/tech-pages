@@ -1,4 +1,1166 @@
-<!DOCTYPE html><html lang="en-us"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All tags - Tech-Terrain</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://terrain.co.ke/feed.xml" title="Tech-Terrain - RSS"><link rel="alternate" type="application/json" href="https://terrain.co.ke/feed.json" title="Tech-Terrain - JSON"><meta property="og:title" content="Tech-Terrain"><meta property="og:site_name" content="Tech-Terrain"><meta property="og:description" content=""><meta property="og:url" content="https://terrain.co.ke/tags/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://terrain.co.ke/media/website/logo.jpg" type="image/png"><link rel="stylesheet" href="https://terrain.co.ke/assets/css/style.css?v&#x3D;5c0e29c1ddbc0a7a28b55e1f24fbaeb1"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Tech-Terrain","url":"https://terrain.co.ke/","sameAs":["www.facebook.com","https://x.com/"]}</script><style>.u-tag--buying-guides{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--comparisons{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--news{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--opinion{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--phones{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}</style><noscript><style>img[loading]{opacity:1;}</style></noscript><style>#admin-overlay,.adm-modal,#admin-toast-container{--bg:#0b1220;--s1:#111a2e;--s2:#16213a;--bd:#24304a;--tx:#e6ebf5;--mu:#8b98b3;--ac:#3973D4;--ac2:#2a5cb8;--ok:#10b981;--warn:#f59e0b;--bad:#ef4444;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
+<!DOCTYPE html><html lang="en-us"><head><meta charset="utf-8"><meta http-equiv="X-UA-Compatible" content="IE=edge"><meta name="viewport" content="width=device-width,initial-scale=1"><title>All tags - Tech-Terrain</title><meta name="robots" content="noindex, follow"><meta name="generator" content="Publii Open-Source CMS for Static Site"><link rel="alternate" type="application/atom+xml" href="https://terrain.co.ke/feed.xml" title="Tech-Terrain - RSS"><link rel="alternate" type="application/json" href="https://terrain.co.ke/feed.json" title="Tech-Terrain - JSON"><meta property="og:title" content="Tech-Terrain"><meta property="og:site_name" content="Tech-Terrain"><meta property="og:description" content=""><meta property="og:url" content="https://terrain.co.ke/tags/"><meta property="og:type" content="website"><link rel="shortcut icon" href="https://terrain.co.ke/media/website/logo.jpg" type="image/png"><link rel="stylesheet" href="https://terrain.co.ke/assets/css/style.css?v&#x3D;5c0e29c1ddbc0a7a28b55e1f24fbaeb1"><script type="application/ld+json">{"@context":"http://schema.org","@type":"Organization","name":"Tech-Terrain","url":"https://terrain.co.ke/","sameAs":["www.facebook.com","https://x.com/"]}</script><style>.u-tag--buying-guides{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--comparisons{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--news{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--opinion{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}.u-tag--phones{--badge-bg:#D9219C;--badge-txt:#FFFFFF;}</style><noscript><style>img[loading]{opacity:1;}</style></noscript><script>(function() {
+    // 1. Apply the theme instantly before the browser paints the page
+    if (localStorage.getItem('theme') === 'dark') {
+      document.documentElement.classList.add('dark-mode-active');
+    }
+
+    // 2. Attach the click listener safely
+    function initToggle() {
+      const toggleBtn = document.getElementById('dark-mode-toggle');
+      if (toggleBtn) {
+        toggleBtn.addEventListener('click', () => {
+          document.documentElement.classList.toggle('dark-mode-active');
+          localStorage.setItem(
+            'theme',
+            document.documentElement.classList.contains('dark-mode-active') ? 'dark' : 'light'
+          );
+        });
+      }
+    }
+
+    // If the HTML is already loaded, run immediately. Otherwise wait for DOMContentLoaded.
+    if (document.readyState === 'loading') {
+      document.addEventListener('DOMContentLoaded', initToggle);
+    } else {
+      initToggle();
+    }
+  })();</script><style>/* ─── 1. TOGGLE BUTTON ─────────────────────────────── */
+  #dark-mode-toggle {
+    position: fixed;
+    top: 80px;
+    right: 24px;
+    z-index: 20;
+    isolation: isolate;
+    width: 44px;
+    height: 44px;
+    min-width: 44px;
+    min-height: 44px;
+    border-radius: 50%;
+    border: 1px solid rgba(0, 0, 0, 0.1);
+    cursor: pointer;
+    background: #ffffff;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+    padding: 0 !important;
+    margin: 0 !important;
+    transition: transform 0.25s ease, box-shadow 0.3s ease,
+                background 0.3s ease, border-color 0.3s ease;
+  }
+  #dark-mode-toggle:hover {
+    transform: scale(1.08);
+    box-shadow: 0 6px 16px rgba(0, 0, 0, 0.15);
+  }
+
+  #dark-mode-toggle .css-icon {
+    display: block !important;
+    flex-shrink: 0 !important;
+    box-sizing: border-box !important;
+    transition: all 0.3s ease;
+  }
+  #dark-mode-toggle .css-moon {
+    width: 18px !important;
+    height: 18px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    box-shadow: inset -5px -4px 0 0 #1e293b !important;
+    transform: rotate(-15deg) !important;
+  }
+  #dark-mode-toggle .css-sun {
+    display: none !important;
+    width: 12px !important;
+    height: 12px !important;
+    border-radius: 50% !important;
+    border: none !important;
+    background: #f8fafc !important;
+    box-shadow:
+      0 -14px 0 -4px #f8fafc, 0 14px 0 -4px #f8fafc,
+      14px 0 0 -4px #f8fafc, -14px 0 0 -4px #f8fafc,
+      10px 10px 0 -4px #f8fafc, -10px -10px 0 -4px #f8fafc,
+      10px -10px 0 -4px #f8fafc, -10px 10px 0 -4px #f8fafc !important;
+  }
+
+  /* ─── 2. DARK THEME PALETTE ────────────────────────── */
+  html.dark-mode-active {
+    color-scheme: dark;
+    background-color: #0f1420 !important;
+  }
+
+  html.dark-mode-active body {
+    background-color: #0f1420 !important;
+    color: #d7dde8 !important;
+  }
+
+  /* ─── 3. TEXT & HEADINGS ───────────────────────────── */
+  html.dark-mode-active h1,
+  html.dark-mode-active h2,
+  html.dark-mode-active h3,
+  html.dark-mode-active h4,
+  html.dark-mode-active h5,
+  html.dark-mode-active h6 {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active p,
+  html.dark-mode-active li,
+  html.dark-mode-active td,
+  html.dark-mode-active th,
+  html.dark-mode-active label,
+  html.dark-mode-active small,
+  html.dark-mode-active figcaption,
+  html.dark-mode-active time {
+    color: #d7dde8 !important;
+  }
+  html.dark-mode-active a { color: #60a5fa !important; }
+  html.dark-mode-active a:hover { color: #93c5fd !important; }
+  html.dark-mode-active strong { color: #f1f5fb !important; }
+
+  /* ─── 4. SURFACES: header, footer, article, cards, sidebars ── */
+  html.dark-mode-active header,
+  html.dark-mode-active footer,
+  html.dark-mode-active nav,
+  html.dark-mode-active aside,
+  html.dark-mode-active section,
+  html.dark-mode-active main,
+  html.dark-mode-active article,
+  html.dark-mode-active .post,
+  html.dark-mode-active .post__content,
+  html.dark-mode-active .post__inner,
+  html.dark-mode-active .sidebar,
+  html.dark-mode-active .widget,
+  html.dark-mode-active .card,
+  html.dark-mode-active .post-card,
+  html.dark-mode-active .hero,
+  html.dark-mode-active .header,
+  html.dark-mode-active .footer,
+  html.dark-mode-active .content,
+  html.dark-mode-active .container {
+    background-color: #0f1420 !important;
+    color: #d7dde8 !important;
+    border-color: #253048 !important;
+  }
+
+  /* Give elevated widgets/cards slightly lighter bg */
+  html.dark-mode-active .widget,
+  html.dark-mode-active .card,
+  html.dark-mode-active .post-card,
+  html.dark-mode-active blockquote,
+  html.dark-mode-active pre,
+  html.dark-mode-active code {
+    background-color: #1a2133 !important;
+  }
+
+  /* ─── 5. BORDERS & DIVIDERS ────────────────────────── */
+  html.dark-mode-active hr,
+  html.dark-mode-active input,
+  html.dark-mode-active textarea,
+  html.dark-mode-active select,
+  html.dark-mode-active table,
+  html.dark-mode-active th,
+  html.dark-mode-active td {
+    border-color: #253048 !important;
+  }
+
+  /* ─── 6. FORM FIELDS ───────────────────────────────── */
+  html.dark-mode-active input,
+  html.dark-mode-active textarea,
+  html.dark-mode-active select {
+    background-color: #1a2133 !important;
+    color: #d7dde8 !important;
+  }
+  html.dark-mode-active input::placeholder,
+  html.dark-mode-active textarea::placeholder {
+    color: #6b7a90 !important;
+  }
+
+  /* ─── 7. CODE BLOCKS ───────────────────────────────── */
+  html.dark-mode-active pre,
+  html.dark-mode-active code {
+    background-color: #141a28 !important;
+    color: #e2e8f2 !important;
+    border-color: #253048 !important;
+  }
+
+  /* ─── 8. TABLES ────────────────────────────────────── */
+  html.dark-mode-active table { background-color: #0f1420 !important; }
+  html.dark-mode-active tr:nth-child(even) { background-color: #151b2a !important; }
+
+  /* ─── 9. BLOCKQUOTES ───────────────────────────────── */
+  html.dark-mode-active blockquote {
+    background-color: #1a2133 !important;
+    border-left: 4px solid #60a5fa !important;
+    color: #b9c4d4 !important;
+  }
+
+  /* ─── 10. DROPDOWNS / MENUS ────────────────────────── */
+  html.dark-mode-active .dropdown,
+  html.dark-mode-active .menu,
+  html.dark-mode-active .navigation,
+  html.dark-mode-active .nav {
+    background-color: #1a2133 !important;
+    color: #d7dde8 !important;
+    border-color: #253048 !important;
+  }
+  html.dark-mode-active .dropdown a,
+  html.dark-mode-active .menu a,
+  html.dark-mode-active .navigation a,
+  html.dark-mode-active .nav a {
+    color: #d7dde8 !important;
+  }
+  html.dark-mode-active .dropdown a:hover,
+  html.dark-mode-active .menu a:hover,
+  html.dark-mode-active .navigation a:hover,
+  html.dark-mode-active .nav a:hover {
+    color: #60a5fa !important;
+  }
+
+  /* ─── 11. MEDIA: dim images, don't touch video/iframes ── */
+  html.dark-mode-active img {
+    opacity: 0.92;
+    transition: opacity 0.25s ease;
+  }
+  html.dark-mode-active img:hover { opacity: 1; }
+
+  /* Leave embedded widgets as-is */
+  html.dark-mode-active video,
+  html.dark-mode-active iframe,
+  html.dark-mode-active #terrain-ai-wrapper,
+  html.dark-mode-active #traffic-popup {
+    filter: none;
+  }
+
+  /* ─── 12. SMOOTH TRANSITIONS ───────────────────────── */
+  html, body,
+  header, footer, nav, aside, section, main, article,
+  .post, .post__content, .sidebar, .widget, .card,
+  pre, code, blockquote, input, textarea, select, table {
+    transition: background-color 0.3s ease, color 0.3s ease,
+                border-color 0.3s ease;
+  }
+
+  /* ─── 13. TOGGLE BUTTON IN DARK MODE ───────────────── */
+  html.dark-mode-active #dark-mode-toggle {
+    background: #1a2133;
+    border-color: rgba(255, 255, 255, 0.1);
+  }
+  html.dark-mode-active #dark-mode-toggle .css-moon { display: none !important; }
+  html.dark-mode-active #dark-mode-toggle .css-sun  { display: block !important; }
+
+  /* ═══════════════════════════════════════════════════
+     NEW FIXES — EXACT SELECTORS FROM YOUR ACTUAL MARKUP
+     ═══════════════════════════════════════════════════ */
+
+  /* ─── 14. WHATSAPP CHAT PANEL (#live-chat-panel) ───── */
+  html.dark-mode-active #live-chat-panel {
+    background-color: #0f1420 !important;
+    border-color: #253048 !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6),
+                0 0 0 1px rgba(96, 165, 250, 0.08) !important;
+  }
+
+  /* Header: site navy instead of green, with a subtle divider */
+  html.dark-mode-active #live-chat-panel .lc-header {
+    background-color: #151b2a !important;
+    border-bottom: 1px solid #253048 !important;
+    color: #e2e8f2 !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-avatar-img {
+    border-color: rgba(96, 165, 250, 0.35) !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-header-name   { color: #f1f5fb !important; }
+  html.dark-mode-active #live-chat-panel .lc-header-status { color: #94a3b8 !important; }
+  html.dark-mode-active #live-chat-panel .lc-clear-btn {
+    background: rgba(96, 165, 250, 0.12) !important;
+    border: 1px solid rgba(96, 165, 250, 0.3) !important;
+    color: #93c5fd !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-clear-btn:hover {
+    background: rgba(96, 165, 250, 0.22) !important;
+  }
+
+  /* 🟢 WALLPAPER FIX: near-opaque navy overlay so the pattern is only a faint texture */
+  html.dark-mode-active #live-chat-panel .lc-messages {
+    background-color: #0f1420 !important;
+    background-image:
+      linear-gradient(rgba(15, 20, 32, 0.95), rgba(15, 20, 32, 0.95)),
+      url('https://user-images.githubusercontent.com/15075759/28719144-86dc0f70-73b1-11e7-911d-60d70fcded21.png') !important;
+    background-repeat: repeat !important;
+    background-size: 300px !important;
+    scrollbar-width: thin;
+    scrollbar-color: #253048 transparent;
+  }
+
+  /* Incoming (agent) bubbles: same surface as your cards */
+  html.dark-mode-active #live-chat-panel .lc-msg.bot {
+    background-color: #1a2133 !important;
+    color: #e2e8f2 !important;
+    border: 1px solid #253048 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.3) !important;
+  }
+  /* Outgoing (visitor) bubbles: deep WhatsApp green, slightly muted to sit on navy */
+  html.dark-mode-active #live-chat-panel .lc-msg.user {
+    background-color: #0d5c4d !important;
+    color: #eafaf6 !important;
+    box-shadow: 0 1px 2px rgba(0, 0, 0, 0.35) !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-msg-text { color: inherit !important; }
+  html.dark-mode-active #live-chat-panel .lc-msg-meta { color: #94a3b8 !important; }
+  html.dark-mode-active #live-chat-panel .lc-msg.user .lc-msg-meta { color: #a7d9cd !important; }
+
+  /* Ticks stay gray (no blue) */
+  html.dark-mode-active #live-chat-panel .lc-status-icon.sending { color: #94a3b8 !important; }
+  html.dark-mode-active #live-chat-panel .lc-status-icon.sent    { color: #a7d9cd !important; }
+  html.dark-mode-active #live-chat-panel .lc-status-icon.error   { color: #f87171 !important; }
+
+  /* System / blocked / suspended messages (JS sets pink inline styles, which glare in dark mode) */
+  html.dark-mode-active #live-chat-panel .lc-msg.system {
+    background-color: #2d2610 !important;
+    border-color: #5c4a16 !important;
+    color: #fcd34d !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-msg[style*="background-color"] {
+    background-color: #3b1d22 !important;
+    border: 1px solid #6b2a33 !important;
+    color: #fca5a5 !important;
+  }
+
+  /* Input bar: matches the Tech-Terrain AI panel */
+  html.dark-mode-active #live-chat-panel .lc-input-area {
+    background-color: #151b2a !important;
+    border-top-color: #253048 !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-input {
+    background-color: #1a2133 !important;
+    border: 1px solid #253048 !important;
+    color: #e2e8f2 !important;
+    box-shadow: none !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-input:focus {
+    border-color: #60a5fa !important;
+  }
+  html.dark-mode-active #live-chat-panel .lc-input::placeholder { color: #8696a0 !important; }
+  html.dark-mode-active #live-chat-panel .lc-send { background-color: #00a884 !important; }
+
+  /* ─── 15. TECH-TERRAIN AI PANEL (#ta-panel) ────────── */
+  html.dark-mode-active #ta-panel {
+    background-color: #0f1420 !important;
+    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.6) !important;
+  }
+  /* Keep the blue gradient header (brand) but darken it slightly */
+  html.dark-mode-active #ta-panel #ta-header {
+    background: linear-gradient(135deg, #1e4fa8 0%, #17397f 100%) !important;
+    color: #ffffff !important;
+  }
+  html.dark-mode-active #ta-panel .ta-clear-btn {
+    background: rgba(255, 255, 255, 0.15) !important;
+    color: #ffffff !important;
+  }
+
+  /* Messages area */
+  html.dark-mode-active #ta-panel #ta-messages {
+    background-color: #0f1420 !important;
+  }
+  /* Bot bubble */
+  html.dark-mode-active #ta-panel .ta-msg-bot {
+    background-color: #1a2133 !important;
+    color: #e2e8f2 !important;
+    border: 1px solid #253048 !important;
+  }
+  html.dark-mode-active #ta-panel .ta-msg-bot .ta-msg-time {
+    color: #8696a0 !important;
+  }
+  /* User bubble keeps brand-blue gradient */
+  html.dark-mode-active #ta-panel .ta-msg-user {
+    background: linear-gradient(135deg, #3973D4 0%, #2a5cb8 100%) !important;
+    color: #ffffff !important;
+  }
+
+  /* Typing dots */
+  html.dark-mode-active #ta-panel .ta-typing span {
+    background: #8696a0 !important;
+  }
+
+  /* Quick-reply chips row */
+  html.dark-mode-active #ta-panel #ta-chips {
+    background-color: #0f1420 !important;
+  }
+  html.dark-mode-active #ta-panel .ta-chip {
+    background-color: #1a2133 !important;
+    border-color: #3973D4 !important;
+    color: #93c5fd !important;
+  }
+  html.dark-mode-active #ta-panel .ta-chip:hover {
+    background: linear-gradient(135deg, #3973D4 0%, #2a5cb8 100%) !important;
+    color: #ffffff !important;
+    border-color: transparent !important;
+  }
+
+  /* Input area */
+  html.dark-mode-active #ta-panel #ta-input-area {
+    background-color: #0f1420 !important;
+    border-top-color: #253048 !important;
+  }
+  html.dark-mode-active #ta-panel #ta-input {
+    background-color: #1a2133 !important;
+    color: #e2e8f2 !important;
+    border-color: #253048 !important;
+  }
+  html.dark-mode-active #ta-panel #ta-input::placeholder {
+    color: #8696a0 !important;
+  }
+  html.dark-mode-active #ta-panel #ta-input:focus {
+    border-color: #60a5fa !important;
+  }
+  /* Footer disclaimer */
+  html.dark-mode-active #ta-panel #ta-footer {
+    background-color: #0f1420 !important;
+    color: #64748b !important;
+  }
+
+  /* ─── 16. ADVERTISEMENT / AD BOX (Exact target) ──────
+     This overrides the inline styles in your ad HTML. */
+  html.dark-mode-active #terrain-toggle-img {
+    /* Just keep the image visible, no opacity fade */
+    opacity: 1 !important;
+  }
+
+  /* The main ad container */
+  html.dark-mode-active div[style*="background-color: #f4f5f7"] {
+    background-color: #1a2133 !important;
+    border: 1px solid #253048 !important;
+  }
+
+  /* The ad headline ("Need a professional website?") */
+  html.dark-mode-active div[style*="background-color: #f4f5f7"] h4 {
+    color: #f1f5fb !important;
+  }
+
+  /* The ad body text ("We build hyper-fast...") */
+  html.dark-mode-active div[style*="background-color: #f4f5f7"] p {
+    color: #d7dde8 !important;
+    opacity: 1 !important;
+  }
+
+  /* The "Get a Quote" button */
+  html.dark-mode-active div[style*="background-color: #f4f5f7"] a {
+    color: #ffffff !important;
+    opacity: 1 !important;
+  }
+
+  /* ─── 17. SOCIAL BUTTONS (Facebook / Twitter / X) ────
+     Forces the button text to pure white */
+  html.dark-mode-active .social-button,
+  html.dark-mode-active .social-btn,
+  html.dark-mode-active .social-link,
+  html.dark-mode-active .follow-button,
+  html.dark-mode-active .follow-btn,
+  html.dark-mode-active a[class*="social"],
+  html.dark-mode-active a[class*="follow"],
+  html.dark-mode-active a[class*="facebook"],
+  html.dark-mode-active a[class*="twitter"],
+  html.dark-mode-active a[class*="facebook"] span,
+  html.dark-mode-active a[class*="twitter"] span,
+  html.dark-mode-active a[class*="facebook"] *,
+  html.dark-mode-active a[class*="twitter"] * {
+    color: #ffffff !important;
+  }
+  html.dark-mode-active a[class*="social"]:hover,
+  html.dark-mode-active a[class*="follow"]:hover,
+  html.dark-mode-active a[class*="facebook"]:hover,
+  html.dark-mode-active a[class*="twitter"]:hover {
+    color: #ffffff !important;
+    opacity: 0.92;
+  }
+  /* Specifically targets text inside the social buttons */
+  html.dark-mode-active .social-button *,
+  html.dark-mode-active .social-btn *,
+  html.dark-mode-active .follow-button *,
+  html.dark-mode-active .follow-btn * {
+    color: #ffffff !important;
+  }
+
+  /* ─── 18. WRITER PORTAL (#wp-overlay, #wp-*, .wp-*) ─────
+     Applies dark mode to the injected Writer Portal. */
+  html.dark-mode-active #wp-overlay {
+    background: rgba(0, 0, 0, 0.85) !important;
+  }
+  html.dark-mode-active #wp-box {
+    background-color: #0f1420 !important;
+    border-color: #253048 !important;
+  }
+  
+  /* Sidebar & Navigation */
+  html.dark-mode-active .wp-sidebar {
+    background-color: #151b2a !important;
+    border-right-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-sidebar-logo {
+    color: #f1f5fb !important;
+    border-bottom-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-nav-item {
+    color: #94a3b8 !important;
+  }
+  html.dark-mode-active .wp-nav-item:hover {
+    background-color: #1e293b !important;
+    color: #60a5fa !important;
+  }
+  html.dark-mode-active .wp-nav-item.active {
+    background-color: #1e3a5f !important;
+    color: #60a5fa !important;
+    box-shadow: inset 3px 0 0 #60a5fa !important;
+  }
+
+  /* Main Content Area */
+  html.dark-mode-active .wp-main {
+    background-color: #0f1420 !important;
+  }
+  html.dark-mode-active .wp-header h1,
+  html.dark-mode-active .wp-section-title {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-header p {
+    color: #94a3b8 !important;
+  }
+
+  /* Cards & Panels (Stat cards, SEO cards, Tables, Forms) */
+  html.dark-mode-active .wp-stat-card,
+  html.dark-mode-active .wp-seo-card,
+  html.dark-mode-active .wp-table-wrap,
+  html.dark-mode-active .wp-submit-box,
+  html.dark-mode-active .insight-chart-wrap,
+  html.dark-mode-active .task-card {
+    background-color: #1a2133 !important;
+    border-color: #253048 !important;
+    box-shadow: 0 4px 12px rgba(0,0,0,0.3) !important;
+  }
+  html.dark-mode-active .wp-stat-label,
+  html.dark-mode-active .wp-seo-card h4,
+  html.dark-mode-active .insight-chart-wrap h3 {
+    color: #94a3b8 !important;
+  }
+  html.dark-mode-active .wp-stat-value,
+  html.dark-mode-active .wp-seo-value {
+    color: #f1f5fb !important;
+  }
+
+  /* Tables */
+  html.dark-mode-active .wp-table th {
+    background-color: #151b2a !important;
+    color: #94a3b8 !important;
+    border-bottom-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-table td {
+    border-bottom-color: #253048 !important;
+    color: #d7dde8 !important;
+  }
+  html.dark-mode-active .wp-table tbody tr:hover {
+    background-color: #1e293b !important;
+  }
+
+  /* Forms & Inputs */
+  html.dark-mode-active .wp-submit-box input,
+  html.dark-mode-active .wp-submit-box textarea,
+  html.dark-mode-active .thread-input-wrap input,
+  html.dark-mode-active .wp-input {
+    background-color: #0f1420 !important;
+    border-color: #253048 !important;
+    color: #d7dde8 !important;
+  }
+  html.dark-mode-active .wp-submit-box input:focus,
+  html.dark-mode-active .wp-submit-box textarea:focus,
+  html.dark-mode-active .thread-input-wrap input:focus {
+    border-color: #60a5fa !important;
+  }
+
+  /* Login Box */
+  html.dark-mode-active .wp-login-box {
+    background-color: #1a2133 !important;
+    border-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-title, .wp-logo {
+    color: #f1f5fb !important;
+  }
+
+  /* Modals (Article, Ledger, Policy) */
+  html.dark-mode-active .wp-article-inner,
+  html.dark-mode-active .wp-ledger-inner,
+  html.dark-mode-active .wp-policy-inner {
+    background-color: #0f1420 !important;
+    border-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-article-head,
+  html.dark-mode-active .wp-ledger-head,
+  html.dark-mode-active .wp-policy-head {
+    background-color: #151b2a !important;
+    border-bottom-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-article-head h3,
+  html.dark-mode-active .wp-ledger-head h3,
+  html.dark-mode-active .wp-policy-head h3 {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-article-body,
+  html.dark-mode-active .wp-ledger-body,
+  html.dark-mode-active .wp-policy-body {
+    color: #d7dde8 !important;
+  }
+  
+  /* Ledger specific */
+  html.dark-mode-active .wp-ledger-summary {
+    background-color: #151b2a !important;
+    border-bottom-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-ledger-summary-item div {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-ledger-item {
+    border-bottom-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-ledger-title {
+    color: #f1f5fb !important;
+  }
+
+  /* Policy specific */
+  html.dark-mode-active .wp-policy-body h4 {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-policy-footer {
+    background-color: #151b2a !important;
+    border-top-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-policy-check {
+    color: #d7dde8 !important;
+  }
+
+  /* Toasts */
+  html.dark-mode-active .wp-toast {
+    background-color: #1a2133 !important;
+    border-color: #253048 !important;
+  }
+  html.dark-mode-active .wp-toast-title {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-toast-msg {
+    color: #94a3b8 !important;
+  }
+
+  /* Mobile Tabs */
+  @media (max-width: 768px) {
+    html.dark-mode-active .wp-mobile-tabs {
+      background-color: #151b2a !important;
+      border-bottom-color: #253048 !important;
+    }
+    html.dark-mode-active .wp-mobile-tabs button {
+      color: #94a3b8 !important;
+    }
+    html.dark-mode-active .wp-mobile-tabs button.active {
+      color: #60a5fa !important;
+      border-bottom-color: #60a5fa !important;
+    }
+  }
+
+  /* ─── 19. WRITER PORTAL READABILITY FIXES ───────────────
+     Forces faded gray text in the tasks and tables to be
+     crisp and high-contrast. */
+  
+  /* Task Cards */
+  html.dark-mode-active .task-card-desc {
+    color: #e2e8f2 !important;
+  }
+  html.dark-mode-active .task-card-title {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .task-card-footer {
+    border-top-color: #253048 !important;
+  }
+  /* The "No assignments yet" text */
+  html.dark-mode-active #wp-task-list > p {
+    color: #94a3b8 !important;
+  }
+
+  /* Tables in "My Articles" and "Pitches" */
+  html.dark-mode-active .wp-table td {
+    color: #e2e8f2 !important;
+  }
+  html.dark-mode-active .wp-table td strong {
+    color: #f1f5fb !important;
+  }
+  html.dark-mode-active .wp-table td div {
+    color: #e2e8f2 !important;
+  }
+
+  /* Thread/Feedback Bubbles in Modals */
+  html.dark-mode-active .thread-bubble {
+    color: #e2e8f2 !important;
+    background-color: #1a2133 !important;
+    border-left-color: #60a5fa !important;
+  }
+  html.dark-mode-active .thread-bubble small {
+    color: #94a3b8 !important;
+  }
+
+  /* ─── 20. PUBLII INFO BOXES (msg--info, msg--highlight, msg) ──
+     Publii renders these with a light yellow/blue background and
+     dark text. In dark mode we keep the box's semantic color identity
+     (info = blue, highlight = yellow) but swap to dark surfaces so
+     the body text is readable. */
+  html.dark-mode-active .msg,
+  html.dark-mode-active .msg--info,
+  html.dark-mode-active .msg--highlight,
+  html.dark-mode-active .msg--warning,
+  html.dark-mode-active .msg--danger {
+    background-color: #1a2133 !important;
+    color: #e2e8f2 !important;
+    border: 1px solid #253048 !important;
+    border-left: 4px solid #60a5fa !important;
+    border-radius: 6px !important;
+    padding: 14px 16px !important;
+  }
+
+  /* Info boxes get a blue accent (matches brand) */
+  html.dark-mode-active .msg--info {
+    background-color: #141d2e !important;
+    border-left-color: #3973D4 !important;
+  }
+
+  /* Highlight boxes get a yellow/amber accent */
+  html.dark-mode-active .msg--highlight {
+    background-color: #1f1a10 !important;
+    border-left-color: #fbbf24 !important;
+  }
+
+  /* Warning boxes get an orange accent */
+  html.dark-mode-active .msg--warning {
+    background-color: #1f1410 !important;
+    border-left-color: #f97316 !important;
+  }
+
+  /* Danger boxes get a red accent */
+  html.dark-mode-active .msg--danger {
+    background-color: #1f1014 !important;
+    border-left-color: #ef4444 !important;
+  }
+
+  /* Inside any info box: text must inherit the dark-mode readable color,
+     and strong/bold must be bright white to stand out against the dark surface. */
+  html.dark-mode-active .msg p,
+  html.dark-mode-active .msg--info p,
+  html.dark-mode-active .msg--highlight p,
+  html.dark-mode-active .msg--warning p,
+  html.dark-mode-active .msg--danger p {
+    color: #e2e8f2 !important;
+  }
+
+  html.dark-mode-active .msg strong,
+  html.dark-mode-active .msg--info strong,
+  html.dark-mode-active .msg--highlight strong,
+  html.dark-mode-active .msg--warning strong,
+  html.dark-mode-active .msg--danger strong {
+    color: #ffffff !important;
+  }
+
+  /* Links inside info boxes */
+  html.dark-mode-active .msg a,
+  html.dark-mode-active .msg--info a,
+  html.dark-mode-active .msg--highlight a {
+    color: #93c5fd !important;
+  }</style><button id="dark-mode-toggle" aria-label="Toggle Dark Mode"><div class="css-icon css-moon"></div><div class="css-icon css-sun"></div></button><style>/* 1. The Container - Glass treatment */
+  #trending-ticker {
+    position: fixed;
+    top: 0; 
+    left: 0; width: 100%;
+    height: 38px;
+    background: rgba(255, 255, 255, 0.72);
+    backdrop-filter: blur(12px) saturate(180%);
+    -webkit-backdrop-filter: blur(12px) saturate(180%);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.06);
+    z-index: 10;
+    display: flex;
+    align-items: center;
+    overflow: hidden;
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    box-shadow: 0 1px 0 rgba(0,0,0,0.03), 0 8px 24px rgba(0,0,0,0.04);
+    
+    /* 🟢 THE FIX: This slides the ticker down from underneath your header */
+    transform: translateY(68px); 
+    transition: transform 0.3s ease;
+  }
+
+  /* Top accent line */
+  #trending-ticker::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 2px;
+    background: linear-gradient(90deg, transparent, #3973D4, transparent);
+    opacity: 0.6;
+    pointer-events: none;
+  }
+
+  body.scrolled-down #trending-ticker {
+    transform: translateY(68px);
+  }
+
+  /* 2. The Static "Trending" Label - Pill style */
+  #ticker-label {
+    background: linear-gradient(135deg, #3973D4 0%, #2a5cb8 100%);
+    color: #fff;
+    font-size: 10.5px;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+    padding: 0 14px;
+    height: 24px;
+    margin: 0 12px 0 14px;
+    border-radius: 999px;
+    display: flex;
+    align-items: center;
+    gap: 6px;
+    flex-shrink: 0;
+    z-index: 2;
+    box-shadow: inset 0 1px 0 rgba(255,255,255,0.25), 0 2px 8px rgba(57,115,212,0.25);
+  }
+
+  /* Red blinking dot */
+  .ticker-pulse {
+    width: 5px; height: 5px;
+    background: #ff3b30; border-radius: 50%;
+    box-shadow: 0 0 8px rgba(255,59,48,0.6);
+    flex-shrink: 0;
+    animation: ticker-blink 1.5s infinite;
+  }
+  @keyframes ticker-blink {
+    0%, 100% { opacity: 1; transform: scale(1); }
+    50% { opacity: 0.4; transform: scale(0.8); }
+  }
+
+  /* 3. The Scrolling Text Area
+     🟢 CHANGED: text enters from the RIGHT, so the right-edge fade is removed.
+     Only the left edge (where text exits) keeps its soft fade. */
+  #ticker-content {
+    flex: 1;
+    overflow: hidden;
+    white-space: nowrap;
+    position: relative;
+    display: flex;
+    align-items: center;
+    -webkit-mask-image: linear-gradient(to right, transparent, black 32px, black 100%);
+    mask-image: linear-gradient(to right, transparent, black 32px, black 100%);
+  }
+
+  /* 4. The Animated Track */
+  .ticker-track {
+    display: inline-block;
+    padding-left: 100%;
+    animation: ticker-scroll 60s linear infinite; 
+  }
+  .ticker-track:hover { animation-play-state: paused; }
+
+  /* 5. The Links */
+  .ticker-track a {
+    color: #1e293b;
+    text-decoration: none;
+    font-size: 13.5px;
+    font-weight: 500;
+    letter-spacing: 0.01em;
+    margin-right: 56px;
+    transition: color 0.2s ease;
+    -webkit-font-smoothing: antialiased;
+  }
+  .ticker-track a:hover {
+    color: #3973D4;
+    text-decoration: underline;
+    text-underline-offset: 3px;
+    text-decoration-thickness: 1px;
+  }
+  .ticker-track a::after {
+    content: '';
+    display: inline-block;
+    width: 1px;
+    height: 12px;
+    background: rgba(0,0,0,0.15);
+    margin-left: 56px;
+    vertical-align: middle;
+  }
+
+  /* 6. Animation */
+  @keyframes ticker-scroll {
+    0% { transform: translate3d(0, 0, 0); }
+    100% { transform: translate3d(-100%, 0, 0); }
+  }
+
+  /* 7. Dark Mode */
+  html.dark-mode-active #trending-ticker {
+    background: rgba(15, 23, 42, 0.75);
+    border-bottom-color: rgba(255,255,255,0.06);
+  }
+  html.dark-mode-active #ticker-label {
+    background: linear-gradient(135deg, #2a5cb8 0%, #1e4a9e 100%);
+  }
+  html.dark-mode-active .ticker-track a { color: #cbd5e1; }
+  html.dark-mode-active .ticker-track a:hover { color: #93c5fd; }
+  html.dark-mode-active .ticker-track a::after { background: rgba(255,255,255,0.08); }
+
+  /* 8. Mobile Adjustments */
+  @media (max-width: 768px) {
+    #trending-ticker { transform: translateY(60px); }
+    body.scrolled-down #trending-ticker { transform: translateY(60px); }
+    #ticker-label {
+      font-size: 9.5px;
+      padding: 0 10px;
+      height: 22px;
+      margin: 0 8px 0 10px;
+    }
+    .ticker-track a { font-size: 13px; margin-right: 36px; }
+    .ticker-track a::after { margin-left: 36px; }
+    #ticker-content {
+      -webkit-mask-image: linear-gradient(to right, transparent, black 20px, black 100%);
+      mask-image: linear-gradient(to right, transparent, black 20px, black 100%);
+    }
+  }
+
+  /* 9. News overlay (opens on your site, no outside links) */
+  #news-overlay {
+    position: fixed;
+    top: 0; left: 0; width: 100%; height: 100%;
+    z-index: 100000;
+    background: rgba(15, 23, 42, 0.6);
+    display: none;
+    align-items: center;
+    justify-content: center;
+    padding: 16px;
+    box-sizing: border-box;
+    backdrop-filter: blur(4px);
+    -webkit-backdrop-filter: blur(4px);
+  }
+  #news-overlay.open { display: flex; }
+  #news-card {
+    position: relative;
+    background: #ffffff;
+    color: #0f172a;
+    width: 100%;
+    max-width: 480px;
+    max-height: 85vh;
+    overflow-y: auto;
+    border-radius: 16px;
+    padding: 26px;
+    box-sizing: border-box;
+    box-shadow: 0 24px 60px rgba(0,0,0,0.3), 0 0 0 1px rgba(0,0,0,0.04);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    animation: nc-pop 0.25s cubic-bezier(0.2, 0.9, 0.3, 1.2);
+  }
+  @keyframes nc-pop {
+    from { opacity: 0; transform: translateY(8px) scale(0.97); }
+    to { opacity: 1; transform: translateY(0) scale(1); }
+  }
+  #news-card .nc-tag {
+    font-size: 11px; font-weight: 800; letter-spacing: 0.5px;
+    text-transform: uppercase; color: #3973D4;
+  }
+  #news-card h3 {
+    margin: 8px 28px 6px 0; font-size: 19px; line-height: 1.35; color: inherit;
+    letter-spacing: -0.01em;
+  }
+  #news-card .nc-meta { font-size: 12px; color: #64748b; margin-bottom: 14px; }
+  #news-card .nc-body { font-size: 15px; line-height: 1.65; color: #334155; margin: 0; }
+  #news-card .nc-close {
+    position: absolute; top: 10px; right: 14px;
+    background: none; border: 0; font-size: 26px; line-height: 1;
+    cursor: pointer; color: #64748b;
+    width: 32px; height: 32px;
+    border-radius: 8px;
+    display: flex; align-items: center; justify-content: center;
+    transition: background 0.15s ease;
+  }
+  #news-card .nc-close:hover { background: rgba(0,0,0,0.05); }
+  html.dark-mode-active #news-card { background: #1e293b; color: #f1f5f9; }
+  html.dark-mode-active #news-card .nc-body { color: #cbd5e1; }
+  html.dark-mode-active #news-card .nc-meta,
+  html.dark-mode-active #news-card .nc-close { color: #94a3b8; }
+  html.dark-mode-active #news-card .nc-close:hover { background: rgba(255,255,255,0.08); }</style><div id="trending-ticker"><div id="ticker-label"><span class="ticker-pulse"></span> Trending</div><div id="ticker-content"><div class="ticker-track" id="ticker-track"><a href="https://terrain.co.ke/local-ai-just-got-real-for-kenyan-businesses-heres-why-it-matters/">🤖 NEWS: Local AI Just Got Real: Cassava Brings Nvidia to Kenyan Businesses</a> <a href="https://terrain.co.ke/do-you-really-need-an-i7-why-an-8th-gen-i5-is-the-smartest-buy-in-kenya-right-now/">🖥️ OPINION: Why an 8th-Gen i5 Is the Smartest Buy in Kenya</a> <a href="https://terrain.co.ke/the-real-reason-half-of-kenya-is-still-offline-isnt-the-network/">📱 NEWS: The Real Reason Half of Kenya Is Still Offline Isn't the Network</a> <a href="https://terrain.co.ke/the-binance-hack-just-hit-close-to-home-heres-what-it-means-for-kenyan-crypto-traders/">🚨 NEWS: The Binance Hack Just Hit Close to Home for Kenyan Traders</a> <a href="https://terrain.co.ke/best-laptops-for-kenyan-university-students-under-kes-50000-updated-2026/">💻 GUIDE: Best Student Laptops Under KES 50,000 (Updated 2026)</a> <a href="https://terrain.co.ke/kenyas-cyber-threats-surge-29-as-mobile-money-hits-54-million/">🛡️ NEWS: Cyber Threats Surge 29% as Mobile Money Hits 54 Million</a></div></div></div><div id="news-overlay" role="dialog" aria-modal="true" aria-label="News summary"><div id="news-card"><button class="nc-close" type="button" aria-label="Close">&times;</button><div class="nc-tag" id="nc-tag"></div><h3 id="nc-title"></h3><div class="nc-meta" id="nc-meta"></div><p class="nc-body" id="nc-body"></p></div></div><script>(function () {
+  // Your Worker address (the /news part at the end is required)
+  var API = "https://terrain-ai-proxy.inchedenis.workers.dev/news";
+
+  var CACHE_KEY = "tt_news_cache";   // saved news list (per browser tab)
+  var ANIM_KEY  = "tt_anim";         // saved scroll clock (per browser tab)
+  var OWN_KEY   = "tt_own_pick";     // the one article from your site this visitor sees
+  var CACHE_MS  = 10 * 60 * 1000;    // reuse saved news for 10 minutes
+
+  var track = document.getElementById("ticker-track");
+  var overlay = document.getElementById("news-overlay");
+  var ownPick = null;
+  var $ = function (id) { return document.getElementById(id); };
+
+  /* ── tiny safe wrappers around sessionStorage ── */
+  function store(key, value) { try { sessionStorage.setItem(key, value); } catch (e) {} }
+  function load(key) { try { return sessionStorage.getItem(key); } catch (e) { return null; } }
+
+  /* ─────────────────────────────────────────────
+     CONTINUOUS SCROLL ACROSS PAGES
+     The ticker position is calculated from a saved start time, so a new
+     page picks up exactly where the last one left off.
+     ───────────────────────────────────────────── */
+  var anim = null;
+  try { anim = JSON.parse(load(ANIM_KEY)); } catch (e) { anim = null; }
+  if (!anim || !anim.t0 || !anim.dur) anim = { t0: Date.now(), dur: 60 };
+
+  function saveAnim() { store(ANIM_KEY, JSON.stringify(anim)); }
+
+  function applyAnim() {
+    var offset = (((Date.now() - anim.t0) / 1000) % anim.dur);
+    // restart the animation so the new timing is applied from "now"
+    track.style.animation = "none";
+    void track.offsetWidth;
+    track.style.animation = "";
+    track.style.animationDuration = anim.dur + "s";
+    track.style.animationDelay = "-" + offset.toFixed(3) + "s";
+  }
+
+  // Change the scroll duration without making the ticker jump
+  function setDuration(newDur) {
+    if (newDur === anim.dur) return;
+    var progress = (((Date.now() - anim.t0) / 1000) % anim.dur) / anim.dur;
+    anim.t0 = Date.now() - progress * newDur * 1000;
+    anim.dur = newDur;
+    saveAnim();
+    applyAnim();
+  }
+
+  // Hovering pauses the ticker, so pause our clock too
+  var pausedAt = 0;
+  track.addEventListener("mouseenter", function () { pausedAt = Date.now(); });
+  track.addEventListener("mouseleave", function () {
+    if (!pausedAt) return;
+    anim.t0 += Date.now() - pausedAt;
+    pausedAt = 0;
+    saveAnim();
+  });
+  // If the visitor clicks a link while hovering, save the paused time before leaving
+  window.addEventListener("pagehide", function () {
+    if (pausedAt) {
+      anim.t0 += Date.now() - pausedAt;
+      pausedAt = 0;
+    }
+    saveAnim();
+  });
+
+  saveAnim();
+  applyAnim();
+
+  /* ── helpers ── */
+  function shorten(text, max) {
+    text = (text || "").replace(/\s+/g, " ").trim();
+    if (text.length <= max) return text;
+    return text.slice(0, max - 1).replace(/\s+\S*$/, "") + "…";
+  }
+
+  function cleanTitle(it) {
+    var t = it.title || "";
+    // Google News titles end with " - Publisher"; remove that for a cleaner headline
+    var suffix = " - " + it.source;
+    if (it.source && t.slice(-suffix.length) === suffix) t = t.slice(0, -suffix.length);
+    return t;
+  }
+
+  function timeAgo(ts) {
+    if (!ts) return "";
+    var m = Math.floor((Date.now() - ts) / 60000);
+    if (m < 60) return Math.max(m, 1) + " min ago";
+    var h = Math.floor(m / 60);
+    return h < 24 ? h + " hr ago" : Math.floor(h / 24) + " d ago";
+  }
+
+  function openStory(it) {
+    $("nc-tag").textContent = it.emoji + " " + it.label;
+    $("nc-title").textContent = cleanTitle(it);
+    var when = timeAgo(it.ts);
+    $("nc-meta").textContent = it.source + (when ? " · " + when : "");
+    $("nc-body").textContent = it.summary
+      ? shorten(it.summary, 240)
+      : "A short summary isn't available for this story yet. More tech updates are coming up in the ticker.";
+    overlay.classList.add("open");
+  }
+
+  function closeStory() { overlay.classList.remove("open"); }
+
+  overlay.addEventListener("click", function (e) { if (e.target === overlay) closeStory(); });
+  overlay.querySelector(".nc-close").addEventListener("click", closeStory);
+  document.addEventListener("keydown", function (e) { if (e.key === "Escape") closeStory(); });
+
+  /* ── pick ONE article from your own site, and keep it the same on every page ── */
+  function pickOwn(own) {
+    if (!own.length) return null;
+    var pick = ownPick && own.filter(function (o) { return o.link === ownPick.link; })[0];
+    if (!pick) {
+      var saved = load(OWN_KEY);
+      if (saved) pick = own.filter(function (o) { return o.link === saved; })[0];
+    }
+    if (!pick) pick = own[Math.floor(Math.random() * own.length)];
+    ownPick = pick;
+    store(OWN_KEY, pick.link);
+    return pick;
+  }
+
+  /* ── build the ticker from a news payload ── */
+  function render(data) {
+    if (!data) return false;
+    var list = (data.items || []).slice();
+
+    var own = pickOwn(data.own || []);
+    if (own) list.unshift(own);
+
+    if (!list.length) return false; // keep fallback links
+
+    var frag = document.createDocumentFragment();
+    list.forEach(function (it) {
+      var isOwn = it.cat === "terrain";
+      var a = document.createElement("a");
+      a.href = isOwn ? it.link : "#"; // your own article opens its page on your site
+      var label = isOwn ? String(it.label).toUpperCase() : it.label;
+      a.textContent = it.emoji + " " + label + ": " + shorten(cleanTitle(it), 85);
+      if (!isOwn) {
+        a.addEventListener("click", function (e) { e.preventDefault(); openStory(it); });
+      }
+      frag.appendChild(a);
+    });
+    track.replaceChildren(frag);
+
+    // Slower, easier-to-read scroll: about 10 seconds per headline
+    setDuration(Math.max(80, list.length * 10));
+    return true;
+  }
+
+  /* ── load news: use the saved copy if it is fresh, otherwise fetch ── */
+  function loadNews(force) {
+    if (!force) {
+      var cached = null;
+      try { cached = JSON.parse(load(CACHE_KEY)); } catch (e) { cached = null; }
+      if (cached && cached.data && (Date.now() - cached.t) < CACHE_MS) {
+        if (render(cached.data)) return; // instant, no network request
+      }
+    }
+
+    fetch(API)
+      .then(function (res) { return res.ok ? res.json() : null; })
+      .then(function (data) {
+        if (!data) return; // keep whatever is showing
+        if (render(data)) store(CACHE_KEY, JSON.stringify({ t: Date.now(), data: data }));
+      })
+      .catch(function () { /* keep whatever is showing */ });
+  }
+
+  loadNews(false);
+  setInterval(function () { loadNews(true); }, CACHE_MS); // refresh every 10 minutes
+})();</script><script>(function() {
+  try {
+    var saved = localStorage.getItem('theme');
+    var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+    if (saved === 'dark' || (!saved && prefersDark)) {
+      document.documentElement.classList.add('dark-mode-active');
+    }
+  } catch (e) {}
+})();</script><style>#admin-overlay,.adm-modal,#admin-toast-container{--bg:#0b1220;--s1:#111a2e;--s2:#16213a;--bd:#24304a;--tx:#e6ebf5;--mu:#8b98b3;--ac:#3973D4;--ac2:#2a5cb8;--ok:#10b981;--warn:#f59e0b;--bad:#ef4444;font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif}
 #admin-overlay *,.adm-modal *{box-sizing:border-box}
 #admin-overlay button,.adm-modal button{font-family:inherit;text-transform:none;letter-spacing:normal;box-shadow:none;-webkit-tap-highlight-color:transparent}
 
@@ -186,7 +1348,7 @@
   .meta-grid{grid-template-columns:1fr 1fr}
   .quick-stats{flex-wrap:wrap}
   .modal-header{flex-wrap:wrap}
-}</style><div id="admin-overlay"><div id="admin-box"><button id="admin-close" aria-label="Close">&times;</button><div id="admin-content"><div id="admin-login-view"><div class="admin-title">?? Admin Access</div><div id="admin-error" class="admin-error"></div><input type="password" id="admin-password" class="admin-input" placeholder="Enter Secret Key" autocomplete="off"><br><button class="admin-btn" id="admin-login-btn" onclick="adminLogin()">Unlock Panel</button></div><div id="admin-dashboard-view"><div class="admin-header"><h2>??? Control Panel</h2><div class="admin-header-right"><span id="admin-bell" class="bell">?? <span id="bell-count">0</span> new</span> <button class="wa-btn" id="admin-refresh">? Refresh</button></div></div><div id="system-health-bar"><div class="health-item" id="health-worker">?? Worker: <span style="color:#f59e0b;">Checking...</span></div><div class="health-item" id="health-resend">?? Resend: <span style="color:#f59e0b;">Checking...</span></div><div class="health-item" id="health-gemini">?? Gemini: <span style="color:#f59e0b;">Checking...</span></div><div class="health-stats" id="health-stats">Loading stats...</div></div><div class="admin-tabs"><button id="tab-writers" class="admin-tab active" onclick="switchAdminTab('writers')">?? Writers</button> <button id="tab-pitches" class="admin-tab" onclick="switchAdminTab('pitches')">?? Pitches<span id="badge-pitches" class="tab-badge"></span></button> <button id="tab-payouts" class="admin-tab" onclick="switchAdminTab('payouts')">?? Payouts<span id="badge-payouts" class="tab-badge"></span></button></div><div class="admin-tab-content"><div id="admin-writers-container"><div class="writers-layout"><div class="writers-list-panel"><div class="writers-search-wrap"><input type="text" id="writers-search" class="writers-search" placeholder="Search name or email..."></div><div id="writers-list" class="writers-list"><p style="color:#8b98b3;text-align:center;padding:20px;">Loading...</p></div></div><div id="writer-detail" class="writer-detail"><div class="writer-detail-empty"><div class="icon">??</div><div>Select a writer to view their profile, articles, assignments and payouts.</div></div></div></div></div><div id="admin-pitches-container" style="display:none;"></div><div id="admin-payouts-container" style="display:none;"></div></div></div></div></div></div><div id="full-article-modal" class="adm-modal"><div class="modal-inner"><div class="modal-header"><h3 id="full-article-title"></h3><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="modal-close-btn" id="link-publii-btn" style="background:#f59e0b;" onclick="linkPubliiSlug()">?? Link Publii URL</button> <button class="modal-close-btn" id="copy-article-btn" style="background:#10b981;" onclick="copyArticle()">?? Copy</button> <button class="modal-close-btn" id="print-article-btn" style="background:#3973D4;" onclick="window.print()">?? PDF</button> <button class="modal-close-btn" onclick="closeFullArticle()">? Close</button></div></div><div id="full-article-body" class="modal-body"></div></div></div><div id="thread-modal" class="adm-modal"><div class="modal-inner" style="max-width:700px;"><div class="modal-header"><h3 id="thread-title">Feedback Thread</h3><button class="modal-close-btn" onclick="closeThread()">? Close</button></div><div style="padding:18px 20px;border-bottom:1px solid #24304a;background:#0f1829;flex-shrink:0;"><label style="display:block;font-size:12px;font-weight:700;color:#8b98b3;text-transform:uppercase;margin-bottom:8px;">Internal Editor Notes (Visible to Writer)</label> <textarea id="thread-editor-notes" style="width:100%;height:70px;padding:12px;border-radius:8px;border:1px solid #24304a;background:#0b1220;color:#fff;font-size:14px;resize:vertical;font-family:inherit;margin-bottom:10px;"></textarea> <button onclick="saveThreadNotes(this)" style="background:#3973D4;color:#fff;border:none;padding:8px 16px;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer;">?? Save Notes</button></div><div id="thread-body" class="modal-body" style="white-space:normal;background:#0b1220;flex:1;min-height:150px;"></div><div style="padding:14px;border-top:1px solid #24304a;background:#111a2e;display:flex;gap:10px;flex-shrink:0;"><input type="text" id="admin-reply-input" placeholder="Type your reply to the writer..." style="flex:1;padding:12px;border-radius:8px;border:1px solid #24304a;background:#0b1220;color:#fff;font-size:14px;outline:none;"> <button onclick="sendAdminReply(this)" style="background:#3973D4;color:#fff;border:none;padding:12px 22px;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer;">Send</button></div></div></div><div id="assign-modal" class="adm-modal"><div class="modal-inner"><div class="modal-header"><h3 id="assign-title">Assign Task</h3><button class="modal-close-btn" onclick="closeAssignModal()">? Close</button></div><div class="assign-form"><div class="assign-hint">?? The writer will be emailed immediately. <strong>They have 24 hours to click "Accept", then 72 hours to submit the article.</strong> If they don't accept within 24h, the task expires.</div><div><label>Task Title</label><input type="text" id="assign-title-input" placeholder="e.g. Review the new iPhone 16 launch"></div><div><label>Description / Brief</label><textarea id="assign-desc-input" placeholder="What should the writer cover? Word count, angle, key points..."></textarea></div><div><label>Idea Deadline (Due Date)</label><input type="datetime-local" id="assign-due-input"></div><button id="assign-submit-btn" onclick="submitAssignment()">?? Assign Task &amp; Notify Writer</button></div></div></div><div id="admin-toast-container"></div><script>(function () {
+}</style><div id="admin-overlay"><div id="admin-box"><button id="admin-close" aria-label="Close">&times;</button><div id="admin-content"><div id="admin-login-view"><div class="admin-title">🔒 Admin Access</div><div id="admin-error" class="admin-error"></div><input type="password" id="admin-password" class="admin-input" placeholder="Enter Secret Key" autocomplete="off"><br><button class="admin-btn" id="admin-login-btn" onclick="adminLogin()">Unlock Panel</button></div><div id="admin-dashboard-view"><div class="admin-header"><h2>🛠️ Control Panel</h2><div class="admin-header-right"><span id="admin-bell" class="bell">🔔 <span id="bell-count">0</span> new</span> <button class="wa-btn" id="admin-refresh">↻ Refresh</button></div></div><div id="system-health-bar"><div class="health-item" id="health-worker">⚙️ Worker: <span style="color:#f59e0b;">Checking...</span></div><div class="health-item" id="health-resend">📧 Resend: <span style="color:#f59e0b;">Checking...</span></div><div class="health-item" id="health-gemini">🤖 Gemini: <span style="color:#f59e0b;">Checking...</span></div><div class="health-stats" id="health-stats">Loading stats...</div></div><div class="admin-tabs"><button id="tab-writers" class="admin-tab active" onclick="switchAdminTab('writers')">👥 Writers</button> <button id="tab-pitches" class="admin-tab" onclick="switchAdminTab('pitches')">💡 Pitches<span id="badge-pitches" class="tab-badge"></span></button> <button id="tab-payouts" class="admin-tab" onclick="switchAdminTab('payouts')">💰 Payouts<span id="badge-payouts" class="tab-badge"></span></button></div><div class="admin-tab-content"><div id="admin-writers-container"><div class="writers-layout"><div class="writers-list-panel"><div class="writers-search-wrap"><input type="text" id="writers-search" class="writers-search" placeholder="Search name or email..."></div><div id="writers-list" class="writers-list"><p style="color:#8b98b3;text-align:center;padding:20px;">Loading...</p></div></div><div id="writer-detail" class="writer-detail"><div class="writer-detail-empty"><div class="icon">👥</div><div>Select a writer to view their profile, articles, assignments and payouts.</div></div></div></div></div><div id="admin-pitches-container" style="display:none;"></div><div id="admin-payouts-container" style="display:none;"></div></div></div></div></div></div><div id="full-article-modal" class="adm-modal"><div class="modal-inner"><div class="modal-header"><h3 id="full-article-title"></h3><div style="display:flex;gap:8px;flex-wrap:wrap;"><button class="modal-close-btn" id="link-publii-btn" style="background:#f59e0b;" onclick="linkPubliiSlug()">🔗 Link Publii URL</button> <button class="modal-close-btn" id="copy-article-btn" style="background:#10b981;" onclick="copyArticle()">📋 Copy</button> <button class="modal-close-btn" id="print-article-btn" style="background:#3973D4;" onclick="window.print()">📄 PDF</button> <button class="modal-close-btn" onclick="closeFullArticle()">✕ Close</button></div></div><div id="full-article-body" class="modal-body"></div></div></div><div id="thread-modal" class="adm-modal"><div class="modal-inner" style="max-width:700px;"><div class="modal-header"><h3 id="thread-title">Feedback Thread</h3><button class="modal-close-btn" onclick="closeThread()">✕ Close</button></div><div style="padding:18px 20px;border-bottom:1px solid #24304a;background:#0f1829;flex-shrink:0;"><label style="display:block;font-size:12px;font-weight:700;color:#8b98b3;text-transform:uppercase;margin-bottom:8px;">Internal Editor Notes (Visible to Writer)</label> <textarea id="thread-editor-notes" style="width:100%;height:70px;padding:12px;border-radius:8px;border:1px solid #24304a;background:#0b1220;color:#fff;font-size:14px;resize:vertical;font-family:inherit;margin-bottom:10px;"></textarea> <button onclick="saveThreadNotes(this)" style="background:#3973D4;color:#fff;border:none;padding:8px 16px;border-radius:6px;font-size:12px;font-weight:700;cursor:pointer;">💾 Save Notes</button></div><div id="thread-body" class="modal-body" style="white-space:normal;background:#0b1220;flex:1;min-height:150px;"></div><div style="padding:14px;border-top:1px solid #24304a;background:#111a2e;display:flex;gap:10px;flex-shrink:0;"><input type="text" id="admin-reply-input" placeholder="Type your reply to the writer..." style="flex:1;padding:12px;border-radius:8px;border:1px solid #24304a;background:#0b1220;color:#fff;font-size:14px;outline:none;"> <button onclick="sendAdminReply(this)" style="background:#3973D4;color:#fff;border:none;padding:12px 22px;border-radius:8px;font-weight:700;font-size:14px;cursor:pointer;">Send</button></div></div></div><div id="assign-modal" class="adm-modal"><div class="modal-inner"><div class="modal-header"><h3 id="assign-title">Assign Task</h3><button class="modal-close-btn" onclick="closeAssignModal()">✕ Close</button></div><div class="assign-form"><div class="assign-hint">📧 The writer will be emailed immediately. <strong>They have 24 hours to click "Accept", then 72 hours to submit the article.</strong> If they don't accept within 24h, the task expires.</div><div><label>Task Title</label><input type="text" id="assign-title-input" placeholder="e.g. Review the new iPhone 16 launch"></div><div><label>Description / Brief</label><textarea id="assign-desc-input" placeholder="What should the writer cover? Word count, angle, key points..."></textarea></div><div><label>Idea Deadline (Due Date)</label><input type="datetime-local" id="assign-due-input"></div><button id="assign-submit-btn" onclick="submitAssignment()">📤 Assign Task &amp; Notify Writer</button></div></div></div><div id="admin-toast-container"></div><script>(function () {
   'use strict';
 
   var WORKER_URL = 'https://terrain-ai-proxy.inchedenis.workers.dev';
@@ -202,7 +1364,7 @@
     sig: '', timer: null
   };
 
-  /* --------- helpers --------- */
+  /* ───────── helpers ───────── */
   function $(id) { return document.getElementById(id); }
   function esc(s) {
     return String(s == null ? '' : s).replace(/[&<>"']/g, function (c) {
@@ -243,8 +1405,8 @@
     var box = $('admin-toast-container');
     var el = document.createElement('div');
     el.className = 'admin-toast ' + type;
-    var icons = { success: '?', error: '?', warning: '??' };
-    el.innerHTML = '<div>' + (icons[type] || '??') + '</div><div><div class="admin-toast-title"></div><div class="admin-toast-msg"></div></div>';
+    var icons = { success: '✅', error: '❌', warning: '⚠️' };
+    el.innerHTML = '<div>' + (icons[type] || 'ℹ️') + '</div><div><div class="admin-toast-title"></div><div class="admin-toast-msg"></div></div>';
     el.querySelector('.admin-toast-title').textContent = title;
     el.querySelector('.admin-toast-msg').textContent = msg || '';
     box.appendChild(el);
@@ -256,7 +1418,7 @@
     }, 4000);
   }
 
-  /* --------- open / close --------- */
+  /* ───────── open / close ───────── */
   var overlay = $('admin-overlay');
   if (window.location.search.indexOf('admin=true') !== -1) {
     setTimeout(function () {
@@ -281,7 +1443,7 @@
     }
   });
 
-  /* --------- login --------- */
+  /* ───────── login ───────── */
   $('admin-password').addEventListener('keydown', function (e) { if (e.key === 'Enter') window.adminLogin(); });
 
   window.adminLogin = async function () {
@@ -311,22 +1473,22 @@
     }, POLL_MS);
   };
 
-  /* --------- health --------- */
+  /* ───────── health ───────── */
   async function loadSystemHealth() {
     var d = await get('/admin/health');
     if (!d.success || !d.services) return;
     function c(s) { return s === 'Online' ? '#10b981' : '#ef4444'; }
-    $('health-worker').innerHTML = '?? Worker: <span style="color:' + c(d.services.worker) + '">' + esc(d.services.worker) + '</span>';
-    $('health-resend').innerHTML = '?? Resend: <span style="color:' + c(d.services.resend) + '">' + esc(d.services.resend) + '</span>';
-    $('health-gemini').innerHTML = '?? Gemini: <span style="color:' + c(d.services.gemini) + '">' + esc(d.services.gemini) + '</span>';
+    $('health-worker').innerHTML = '⚙️ Worker: <span style="color:' + c(d.services.worker) + '">' + esc(d.services.worker) + '</span>';
+    $('health-resend').innerHTML = '📧 Resend: <span style="color:' + c(d.services.resend) + '">' + esc(d.services.resend) + '</span>';
+    $('health-gemini').innerHTML = '🤖 Gemini: <span style="color:' + c(d.services.gemini) + '">' + esc(d.services.gemini) + '</span>';
     var st = d.stats || {};
     $('health-stats').innerHTML =
-      '<span>?? ' + esc(st.totalArticles) + ' Articles</span><span>?? ' + esc(st.totalWriters) + ' Writers</span>' +
-      '<span>?? ' + esc(st.pendingPitches) + ' Pitches</span><span>?? ' + esc(st.pendingPayouts) + ' Payouts</span>' +
-      '<span>?? ' + esc(st.emailsSent30Days) + ' Emails (30d)</span>';
+      '<span>📚 ' + esc(st.totalArticles) + ' Articles</span><span>👥 ' + esc(st.totalWriters) + ' Writers</span>' +
+      '<span>💡 ' + esc(st.pendingPitches) + ' Pitches</span><span>💰 ' + esc(st.pendingPayouts) + ' Payouts</span>' +
+      '<span>✉️ ' + esc(st.emailsSent30Days) + ' Emails (30d)</span>';
   }
 
-  /* --------- data + notifications --------- */
+  /* ───────── data + notifications ───────── */
   async function refreshData() {
     var r = await Promise.all([get('/admin/writers'), get('/admin/articles'), get('/admin/pitches'), get('/admin/payouts')]);
     if (r[0].success) S.writers = r[0].writers || [];
@@ -396,7 +1558,7 @@
   }
   $('admin-refresh').addEventListener('click', function () { tick(false).then(function () { toast('success', 'Refreshed', 'Data is up to date.'); }); });
 
-  /* --------- main tabs --------- */
+  /* ───────── main tabs ───────── */
   window.switchAdminTab = function (tab) {
     ['writers', 'pitches', 'payouts'].forEach(function (t) {
       $('tab-' + t).classList.toggle('active', t === tab);
@@ -406,7 +1568,7 @@
     if (tab === 'payouts') { renderPayouts(); get('/admin/payouts').then(function (d) { if (d.success) { S.payouts = d.payouts || []; renderPayouts(); updateBadges(); } }); }
   };
 
-  /* --------- writers list --------- */
+  /* ───────── writers list ───────── */
   function renderWriterList() {
     var el = $('writers-list');
     var q = $('writers-search').value.trim().toLowerCase();
@@ -469,11 +1631,11 @@
     renderWriterDetail();
   }
 
-  /* --------- writer detail --------- */
+  /* ───────── writer detail ───────── */
   function renderWriterDetail() {
     var det = $('writer-detail');
     if (!S.cur) {
-      det.innerHTML = '<div class="writer-detail-empty"><div class="icon">??</div><div>Select a writer to view their profile, articles, assignments and payouts.</div></div>';
+      det.innerHTML = '<div class="writer-detail-empty"><div class="icon">👥</div><div>Select a writer to view their profile, articles, assignments and payouts.</div></div>';
       return;
     }
     var st = det.scrollTop;
@@ -485,18 +1647,18 @@
       '<div class="writer-detail-head">' +
         '<div class="writer-detail-title"><h3>' + esc(w.name) + '</h3><div style="display:flex;gap:6px;flex-wrap:wrap;">' +
         '<span class="grade-chip grade-' + esc(grade) + '">Grade ' + esc(grade) + '</span><span class="status-chip ' + esc(status) + '">' + esc(status) + '</span></div></div>' +
-        '<div class="writer-detail-meta">?? <span>' + esc(w.email) + '</span><br>?? M-Pesa: <span>' + esc(w.mpesa_number || 'Not provided') + '</span><br>?? Joined: <span>' + fmtD(w.created_at) + '</span></div>' +
+        '<div class="writer-detail-meta">✉️ <span>' + esc(w.email) + '</span><br>📱 M-Pesa: <span>' + esc(w.mpesa_number || 'Not provided') + '</span><br>📅 Joined: <span>' + fmtD(w.created_at) + '</span></div>' +
         '<div class="quick-stats">' +
           '<div><div class="l">Articles</div><div class="v">' + S.cArts.length + '</div></div>' +
           '<div><div class="l">Pending</div><div class="v" style="color:#f59e0b;">' + pend + '</div></div>' +
           '<div><div class="l">Paid Out</div><div class="v" style="color:#10b981;">KES ' + earned.toLocaleString() + '</div></div>' +
         '</div>' +
         '<div class="writer-actions">' +
-          '<button class="wa-btn primary" data-act="assign">?? Assign Task</button>' +
-          '<button class="wa-btn" data-act="grade">??? Change Grade</button>' +
-          '<button class="wa-btn" data-act="resetseo">?? Reset SEO</button>' +
-          '<button class="wa-btn ' + (susp ? 'success' : 'danger') + '" data-act="suspend">' + (susp ? '? Reactivate Account' : '?? Suspend Account') + '</button>' +
-          '<button class="wa-btn danger" data-act="deletewriter">??? Delete Account</button>' +
+          '<button class="wa-btn primary" data-act="assign">📤 Assign Task</button>' +
+          '<button class="wa-btn" data-act="grade">🎖️ Change Grade</button>' +
+          '<button class="wa-btn" data-act="resetseo">🔄 Reset SEO</button>' +
+          '<button class="wa-btn ' + (susp ? 'success' : 'danger') + '" data-act="suspend">' + (susp ? '✅ Reactivate Account' : '🚫 Suspend Account') + '</button>' +
+          '<button class="wa-btn danger" data-act="deletewriter">🗑️ Delete Account</button>' +
         '</div>' +
       '</div>' +
       '<div class="detail-tabs">' +
@@ -527,7 +1689,7 @@
         var reactions = 'Not linked';
         if (a.publii_slug) {
           var r = a.reactions || {};
-          reactions = '?? ' + (r.thumbs || 0) + ' &nbsp; ?? ' + (r.love || 0) + ' &nbsp; ?? ' + (r.fire || 0);
+          reactions = '👍 ' + (r.thumbs || 0) + ' &nbsp; ❤️ ' + (r.love || 0) + ' &nbsp; 🔥 ' + (r.fire || 0);
         }
         var seo = +a.seo_score || 0, ai = +a.ai_score || 0;
         return '<tr>' +
@@ -544,7 +1706,7 @@
             '<div><div class="meta-label">Live Reactions</div><div class="meta-value">' + reactions + '</div></div>' +
             '<div><div class="meta-label">Payment</div><div class="meta-value">' + (a.payment_amount ? 'KES ' + esc(a.payment_amount) : '—') + '</div></div>' +
             '<div><div class="meta-label">Submitted</div><div class="meta-value">' + fmtD(a.submitted_at) + '</div></div>' +
-            '<div><div class="meta-label">Danger Zone</div><div class="meta-value"><button class="mini-btn red" style="margin-left:0" data-act="delete" data-id="' + esc(a.id) + '">??? Delete Article</button></div></div>' +
+            '<div><div class="meta-label">Danger Zone</div><div class="meta-value"><button class="mini-btn red" style="margin-left:0" data-act="delete" data-id="' + esc(a.id) + '">🗑️ Delete Article</button></div></div>' +
           '</div></td></tr>';
       }).join('');
       body.innerHTML = '<div class="tbl-wrap"><table class="mini-table"><thead><tr><th>Title</th><th>Status</th><th></th></tr></thead><tbody>' + rows + '</tbody></table></div>';
@@ -603,7 +1765,7 @@
     else if (act === 'deletewriter') deleteWriter();
   });
 
-  /* --------- actions --------- */
+  /* ───────── actions ───────── */
   async function approveWriterArticle(articleId) {
     var amount = prompt('Payment amount (KES):', '500');
     if (amount === null) return;
@@ -674,7 +1836,7 @@
     else toast('error', 'Error', d.error || 'Could not delete article.');
   }
 
-  /* --------- assign modal --------- */
+  /* ───────── assign modal ───────── */
   window.openAssignModal = function (writerId, writerName) {
     S.assignWriterId = writerId;
     if (S.pendingPitch) {
@@ -687,7 +1849,7 @@
       $('assign-desc-input').value = '';
     }
     $('assign-due-input').value = '';
-    var b = $('assign-submit-btn'); b.disabled = false; b.textContent = '?? Assign Task & Notify Writer';
+    var b = $('assign-submit-btn'); b.disabled = false; b.textContent = '📤 Assign Task & Notify Writer';
     $('assign-modal').style.display = 'flex';
   };
   window.closeAssignModal = function () {
@@ -711,11 +1873,11 @@
       if ($('admin-pitches-container').style.display !== 'none') window.switchAdminTab('pitches');
     } else {
       toast('error', 'Error', d.error || 'Could not assign task.');
-      btn.disabled = false; btn.textContent = '?? Assign Task & Notify Writer';
+      btn.disabled = false; btn.textContent = '📤 Assign Task & Notify Writer';
     }
   };
 
-  /* --------- pitches tab --------- */
+  /* ───────── pitches tab ───────── */
   function renderPitches() {
     var c = $('admin-pitches-container');
     if (!S.pitches.length) { c.innerHTML = '<p style="color:#8b98b3;text-align:center;padding:40px;">No pitches submitted yet.</p>'; return; }
@@ -724,9 +1886,9 @@
         : p.status === 'approved' ? '<span class="status-badge status-approved">Converted to Task</span>'
         : '<span class="status-badge status-rejected">Rejected</span>';
       var btns = p.status === 'pending'
-        ? '<button class="mini-btn green" style="margin-left:0" data-act="convert" data-id="' + esc(p.id) + '">?? Convert to Task</button><button class="mini-btn red" data-act="rejectpitch" data-id="' + esc(p.id) + '">? Reject</button>' : '';
+        ? '<button class="mini-btn green" style="margin-left:0" data-act="convert" data-id="' + esc(p.id) + '">📤 Convert to Task</button><button class="mini-btn red" data-act="rejectpitch" data-id="' + esc(p.id) + '">❌ Reject</button>' : '';
       return '<div class="pitch-card"><div class="pitch-header"><h3 class="pitch-title">' + esc(p.title) + '</h3>' + badge + '</div>' +
-        '<div class="pitch-meta">?? By <strong>' + esc(p.writer_name) + '</strong> • ' + fmtD(p.created_at) + '</div>' +
+        '<div class="pitch-meta">👤 By <strong>' + esc(p.writer_name) + '</strong> • ' + fmtD(p.created_at) + '</div>' +
         '<div class="pitch-desc">' + esc(p.description) + '</div><div>' + btns + '</div></div>';
     }).join('');
   }
@@ -751,7 +1913,7 @@
     } else toast('error', 'Error', d.error || 'Could not reject pitch.');
   }
 
-  /* --------- payouts tab --------- */
+  /* ───────── payouts tab ───────── */
   function renderPayouts() {
     var c = $('admin-payouts-container');
     if (!S.payouts.length) { c.innerHTML = '<p style="color:#8b98b3;text-align:center;padding:40px;">No payout requests yet.</p>'; return; }
@@ -769,7 +1931,7 @@
     if (el) approvePayout(el.getAttribute('data-id'));
   });
 
-  /* --------- thread & notes --------- */
+  /* ───────── thread & notes ───────── */
   async function loadReplies(articleId) {
     var body = $('thread-body');
     body.innerHTML = '<p style="text-align:center;color:#8b98b3;">Loading replies...</p>';
@@ -803,13 +1965,13 @@
     var d = await post('/admin/editor-notes', { articleId: S.threadId, notes: notes });
     if (d.success) {
       toast('success', 'Notes saved', 'The writer can see these notes.');
-      btn.textContent = '? Saved!'; btn.style.background = '#10b981';
+      btn.textContent = '✅ Saved!'; btn.style.background = '#10b981';
       var art = S.articles.find(function (a) { return same(a.id, S.threadId); });
       if (art) art.editor_notes = notes;
-      setTimeout(function () { btn.textContent = '?? Save Notes'; btn.style.background = '#3973D4'; btn.disabled = false; }, 1800);
+      setTimeout(function () { btn.textContent = '💾 Save Notes'; btn.style.background = '#3973D4'; btn.disabled = false; }, 1800);
     } else {
       toast('error', 'Error', d.error || 'Could not save notes.');
-      btn.textContent = '?? Save Notes'; btn.disabled = false;
+      btn.textContent = '💾 Save Notes'; btn.disabled = false;
     }
   };
 
@@ -827,7 +1989,7 @@
     if (e.key === 'Enter') window.sendAdminReply(this.nextElementSibling);
   });
 
-  /* --------- full article / copy / publii --------- */
+  /* ───────── full article / copy / publii ───────── */
   function openFullArticle(title, content, art) {
     $('full-article-title').textContent = title;
     $('full-article-body').textContent = content;
@@ -840,7 +2002,7 @@
     var text = $('full-article-title').textContent + '\n\n' + $('full-article-body').textContent;
     navigator.clipboard.writeText(text).then(function () {
       var b = $('copy-article-btn'), o = b.innerHTML;
-      b.innerHTML = '? Copied!';
+      b.innerHTML = '✅ Copied!';
       setTimeout(function () { b.innerHTML = o; }, 1800);
     }).catch(function () { toast('error', 'Copy failed', 'Please try again.'); });
   };
@@ -853,7 +2015,7 @@
     if (!slug) { toast('error', 'Invalid URL', 'Could not extract a slug from that URL.'); return; }
     var btn = $('link-publii-btn'); btn.textContent = 'Linking...'; btn.disabled = true;
     var d = await post('/admin/link-publii', { articleId: S.fullArt.id, slug: slug });
-    btn.textContent = '?? Link Publii URL'; btn.disabled = false;
+    btn.textContent = '🔗 Link Publii URL'; btn.disabled = false;
     if (d.success) {
       toast('success', 'Linked!', 'Reactions will now sync automatically.');
       closeFullArticle();
@@ -2263,7 +3425,7 @@
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else if (mq.addListener) mq.addListener(onChange);
   }
-})();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-07T10:57">December 7, 2026</time></div></div><main class="main page page--tags"><div class="page__header"><h1 class="page__title box__title">Collection of all 5 tags</h1></div><div class="l-grid l-grid--2col-4-1"><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/buying-guides/">Buying Guides</a></h2><div class="u-header__meta u-small">8 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/comparisons/">Comparisons</a></h2><div class="u-header__meta u-small">5 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/news/">News &amp; Blog</a></h2><div class="u-header__meta u-small">15 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/opinion/">Opinion</a></h2><div class="u-header__meta u-small">9 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/phones/">Reviews</a></h2><div class="u-header__meta u-small">4 Posts</div></header></div><div class="u-ads u-ads--mt"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.png" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.2s ease;"></a></div><div style="flex: 2; min-width: 200px; font-family: Arial, sans-serif;"><h4 style="margin: 0 0 5px 0; font-size: 16px; color: #333;">Need a professional website?</h4><p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">We build hyper-fast, mobile-friendly sites for Kenyan businesses.</p><a href="javascript:void(0);" onclick="openQuoteChat();" style="display: inline-block; background-color: #3b6fd4; color: #ffffff; text-decoration: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: bold; transition: all 0.2s ease; animation: blue-pulse-glow 2.5s infinite; cursor: pointer;">Get a Quote</a></div></div><style>@keyframes blue-pulse-glow {
+})();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-07T11:14">December 7, 2026</time></div></div><main class="main page page--tags"><div class="page__header"><h1 class="page__title box__title">Collection of all 5 tags</h1></div><div class="l-grid l-grid--2col-4-1"><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/buying-guides/">Buying Guides</a></h2><div class="u-header__meta u-small">8 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/comparisons/">Comparisons</a></h2><div class="u-header__meta u-small">5 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/news/">News &amp; Blog</a></h2><div class="u-header__meta u-small">15 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/opinion/">Opinion</a></h2><div class="u-header__meta u-small">9 Posts</div></header></div></article><article class="c-card"><div class="c-card__wrapper"><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/tags/phones/">Reviews</a></h2><div class="u-header__meta u-small">4 Posts</div></header></div><div class="u-ads u-ads--mt"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.png" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.2s ease;"></a></div><div style="flex: 2; min-width: 200px; font-family: Arial, sans-serif;"><h4 style="margin: 0 0 5px 0; font-size: 16px; color: #333;">Need a professional website?</h4><p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">We build hyper-fast, mobile-friendly sites for Kenyan businesses.</p><a href="javascript:void(0);" onclick="openQuoteChat();" style="display: inline-block; background-color: #3b6fd4; color: #ffffff; text-decoration: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: bold; transition: all 0.2s ease; animation: blue-pulse-glow 2.5s infinite; cursor: pointer;">Get a Quote</a></div></div><style>@keyframes blue-pulse-glow {
     0% {
       transform: scale(1);
       box-shadow: 0 0 0 0 rgba(59, 111, 212, 0.4);
@@ -2402,7 +3564,7 @@
     }
   }, 1000);
 
-})();</script></section><section class="box"><h3 class="box__title">Follow us</h3><div class="follow"><a href="www.facebook.com" class="facebook" aria-label="Facebook"><svg class="u-icon"><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#facebook"/></svg> Facebook </a><a href="https://x.com/" class="twitter" aria-label="Twitter"><svg class="u-icon"><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#twitter"/></svg> Twitter</a></div></section><section class="box authors"><h3 class="box__title">Authors</h3><ul class="authors__cotainer"><li class="authors__item"><a href="https://terrain.co.ke/authors/dennis-n/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" alt="00 - Editorial" height="668" width="668"></a><div><a href="https://terrain.co.ke/authors/dennis-n/" class="authors__title">00 - Editorial</a> <span class="u-small">Post: 25</span></div></li><li class="authors__item"><a href="https://terrain.co.ke/authors/ben-awino/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/Author.jpg" loading="lazy" alt="Ben Owino" height="512" width="512"></a><div><a href="https://terrain.co.ke/authors/ben-awino/" class="authors__title">Ben Owino</a> <span class="u-small">Post: 2</span></div></li><li class="authors__item"><a href="https://terrain.co.ke/authors/fred-hill/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/Author-F..jpg" loading="lazy" alt="Fred Hill" height="1024" width="1024"></a><div><a href="https://terrain.co.ke/authors/fred-hill/" class="authors__title">Fred Hill</a> <span class="u-small">Post: 1</span></div></li></ul></section><section class="newsletter box box--gray"><h3 class="box__title">Newsletter</h3><p class="newsletter__description">Sign up to receive email updates and to hear what's going on with us!</p><style>#kes-wraper {
+})();</script></section><section class="box"><h3 class="box__title">Follow us</h3><div class="follow"><a href="www.facebook.com" class="facebook" aria-label="Facebook"><svg class="u-icon"><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#facebook"/></svg> Facebook </a><a href="https://x.com/" class="twitter" aria-label="Twitter"><svg class="u-icon"><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#twitter"/></svg> Twitter</a></div></section><section class="box authors"><h3 class="box__title">Authors</h3><ul class="authors__cotainer"><li class="authors__item"><a href="https://terrain.co.ke/authors/dennis-n/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" alt="00 - Editorial" height="668" width="668"></a><div><a href="https://terrain.co.ke/authors/dennis-n/" class="authors__title">00 - Editorial</a> <span class="u-small">Post: 24</span></div></li><li class="authors__item"><a href="https://terrain.co.ke/authors/ben-awino/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/Author.jpg" loading="lazy" alt="Ben Owino" height="512" width="512"></a><div><a href="https://terrain.co.ke/authors/ben-awino/" class="authors__title">Ben Owino</a> <span class="u-small">Post: 2</span></div></li><li class="authors__item"><a href="https://terrain.co.ke/authors/fred-hill/" class="authors__image-link"><img src="https://terrain.co.ke/media/website/Author-F..jpg" loading="lazy" alt="Fred Hill" height="1024" width="1024"></a><div><a href="https://terrain.co.ke/authors/fred-hill/" class="authors__title">Fred Hill</a> <span class="u-small">Post: 1</span></div></li></ul></section><section class="newsletter box box--gray"><h3 class="box__title">Newsletter</h3><p class="newsletter__description">Sign up to receive email updates and to hear what's going on with us!</p><style>#kes-wraper {
     font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif !important;
     max-width: 100% !important;
     padding: 10px 0 !important;
