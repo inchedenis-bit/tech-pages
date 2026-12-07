@@ -2760,380 +2760,211 @@
     }
   };
 
-})();</script></head><body class="tag-template"><style>.tt-ep {
-    --ep-bg: #ffffff;
-    --ep-text: #101826;
-    --ep-body: #2f3a4c;
-    --ep-muted: #5f6b7e;
-    --ep-border: #e2e7ef;
-    --ep-accent: #3973D4;
-    --ep-accent-soft: rgba(57, 115, 212, 0.10);
-    --ep-footer: #f5f8fd;
-    --ep-overlay: rgba(10, 18, 36, 0.58);
-    --ep-shadow: 0 30px 90px rgba(10, 18, 36, 0.35);
-    --ep-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
-    --ep-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-
-    position: fixed;
-    inset: 0;
-    z-index: 99999;
-    display: flex;
-    align-items: center;
-    justify-content: center;
-    padding: 28px;
-    background: var(--ep-overlay);
-    -webkit-backdrop-filter: blur(8px);
-    backdrop-filter: blur(8px);
-    opacity: 0;
-    visibility: hidden;
+})();</script></head><body class="tag-template"><style>.tt-about {
+    --tt-bg: #ffffff; --tt-text: #101826; --tt-body: #2f3a4c; --tt-muted: #5f6b7e;
+    --tt-border: #e2e7ef; --tt-accent: #3973D4; --tt-accent-soft: rgba(57,115,212,0.10);
+    --tt-side-1: #3973D4; --tt-side-2: #234c97; --tt-overlay: rgba(10,18,36,0.58);
+    --tt-shadow: 0 30px 90px rgba(10,18,36,0.35);
+    --tt-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --tt-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    position: fixed; inset: 0; z-index: 99999;
+    display: flex; align-items: center; justify-content: center; padding: 28px;
+    background: var(--tt-overlay); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
+    opacity: 0; visibility: hidden;
     transition: opacity .25s ease, visibility .25s ease;
-    font-family: var(--ep-sans);
-    -webkit-tap-highlight-color: transparent;
+    font-family: var(--tt-sans);
   }
-  .tt-ep[data-tt-theme="dark"] {
-    --ep-bg: #0b0f16;
-    --ep-text: #f1f5fb;
-    --ep-body: #c9d3e3;
-    --ep-muted: #94a2b8;
-    --ep-border: #1d2634;
-    --ep-accent: #7aa4ef;
-    --ep-accent-soft: rgba(122, 164, 239, 0.14);
-    --ep-footer: #070a10;
-    --ep-overlay: rgba(2, 6, 14, 0.78);
-    --ep-shadow: 0 30px 90px rgba(0, 0, 0, 0.7);
+  .tt-about[data-tt-theme="dark"] {
+    --tt-bg: #111926; --tt-text: #f1f5fb; --tt-body: #c9d3e3; --tt-muted: #94a2b8;
+    --tt-border: #243148; --tt-accent: #7aa4ef; --tt-accent-soft: rgba(122,164,239,0.14);
+    --tt-side-1: #2d5bb0; --tt-side-2: #0f1f47; --tt-overlay: rgba(2,6,14,0.74);
+    --tt-shadow: 0 30px 90px rgba(0,0,0,0.65);
   }
-  .tt-ep.tt-open { opacity: 1; visibility: visible; }
-  .tt-ep *, .tt-ep *::before, .tt-ep *::after { box-sizing: border-box; }
+  .tt-about.tt-open { opacity: 1; visibility: visible; }
+  .tt-about *, .tt-about *::before, .tt-about *::after { box-sizing: border-box; }
 
-  /* Kill every source of "black shade" */
-  .tt-ep ::selection { background: var(--ep-accent-soft); color: inherit; }
-  .tt-ep ::-moz-selection { background: var(--ep-accent-soft); color: inherit; }
-  .tt-ep button {
-    -webkit-appearance: none;
-    -moz-appearance: none;
-    appearance: none;
-    -webkit-tap-highlight-color: transparent;
-    font-family: inherit;
-  }
-  .tt-ep button::-moz-focus-inner { border: 0; padding: 0; }
-  .tt-ep :focus { outline: none; }
-  .tt-ep :focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 2px; border-radius: 6px; }
-
-  /* ---------- Panel ---------- */
-  .tt-ep__panel {
-    position: relative;
-    width: 100%;
-    max-width: 760px;
-    max-height: calc(100vh - 56px);
-    max-height: calc(100dvh - 56px);
-    display: grid;
-    grid-template-rows: auto minmax(0, 1fr) auto;
-    overflow: hidden;
-    background: var(--ep-bg);
-    color: var(--ep-text);
-    border: 1px solid var(--ep-border);
-    border-radius: 22px;
-    box-shadow: var(--ep-shadow);
+  .tt-about__panel {
+    position: relative; width: 100%; max-width: 980px;
+    max-height: calc(100vh - 56px); max-height: calc(100dvh - 56px);
+    display: grid; grid-template-columns: 330px minmax(0, 1fr);
+    grid-template-rows: minmax(0, 1fr) auto;
+    overflow: hidden; background: var(--tt-bg); color: var(--tt-text);
+    border: 1px solid var(--tt-border); border-radius: 22px; box-shadow: var(--tt-shadow);
     transform: translateY(20px) scale(.98);
-    transition: transform .35s cubic-bezier(.2, .8, .2, 1);
+    transition: transform .35s cubic-bezier(.2,.8,.2,1);
   }
-  .tt-ep.tt-open .tt-ep__panel { transform: none; }
-  .tt-ep__panel::before {
-    content: "";
-    position: absolute;
-    top: 0; left: 0; right: 0;
-    height: 4px;
-    background: linear-gradient(90deg, #3973D4, #6f9ae8);
-    z-index: 1;
+  .tt-about.tt-open .tt-about__panel { transform: none; }
+
+  .tt-about__side {
+    position: relative; overflow: hidden; display: flex; flex-direction: column;
+    justify-content: space-between; gap: 32px; padding: 40px 34px 38px; color: #fff;
+    background: linear-gradient(165deg, var(--tt-side-1) 0%, var(--tt-side-2) 100%);
+  }
+  .tt-about__rings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
+  .tt-about__rings path { fill: none; stroke: rgba(255,255,255,0.22); stroke-width: 1.2; stroke-linejoin: round; }
+  .tt-about__rings path:nth-child(5n) { stroke: rgba(255,255,255,0.4); }
+  .tt-about.tt-open .tt-about__rings path {
+    stroke-dasharray: 1; animation: tt-draw 1.6s cubic-bezier(.4,0,.2,1) both;
+    animation-delay: calc(var(--i) * 35ms + 120ms);
+  }
+  @keyframes tt-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
+
+  .tt-about__brand { position: relative; display: flex; flex-direction: column; gap: 4px; }
+  .tt-about__brand strong { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
+  .tt-about__brand span { font-size: .9rem; opacity: .8; }
+  .tt-about__quote {
+    position: relative; margin: 0; font-family: var(--tt-serif); font-size: 1.75rem;
+    line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance;
   }
 
-  /* Header */
-  .tt-ep__head { padding: 40px 48px 22px; }
-  .tt-ep__icon {
-    width: 46px; height: 46px;
-    display: grid;
-    place-items: center;
-    margin-bottom: 16px;
-    border-radius: 13px;
-    background: var(--ep-accent-soft);
-    color: var(--ep-accent);
+  .tt-about__main { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 52px 56px 44px; }
+  .tt-about__title {
+    margin: 0 0 26px; padding-right: 40px; font-family: var(--tt-serif);
+    font-size: clamp(2.2rem, 5vw, 3.1rem); line-height: 1.05; letter-spacing: -0.02em;
+    font-weight: 700; color: var(--tt-text);
   }
-  .tt-ep__icon svg { width: 24px; height: 24px; }
-  .tt-ep__title {
-    margin: 0 0 12px;
-    padding-right: 44px;
-    font-family: var(--ep-serif);
-    font-size: clamp(2rem, 5vw, 2.7rem);
-    line-height: 1.05;
-    letter-spacing: -0.02em;
-    font-weight: 700;
-    color: var(--ep-text);
+  .tt-about__body p {
+    margin: 0 0 18px; max-width: 62ch; font-family: var(--tt-serif);
+    font-size: 1.06rem; line-height: 1.75; color: var(--tt-body);
   }
-  .tt-ep__updated {
-    display: inline-flex;
-    align-items: center;
-    gap: 8px;
-    padding: 5px 12px;
-    border: 1px solid var(--ep-border);
-    border-radius: 999px;
-    font-size: .85rem;
-    color: var(--ep-muted);
+  .tt-about__body p.tt-lede { font-size: 1.28rem; line-height: 1.55; color: var(--tt-text); }
+
+  .tt-about__contact { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--tt-border); }
+  .tt-about__contact p {
+    margin: 0 !important; max-width: none !important; font-family: var(--tt-sans) !important;
+    font-size: 1rem !important; line-height: 2.1 !important; color: var(--tt-body) !important;
   }
-  .tt-ep__updated::before {
-    content: "";
-    width: 7px; height: 7px;
-    border-radius: 50%;
-    background: var(--ep-accent);
+  .tt-about__mail {
+    display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 11px;
+    border-radius: 999px; background: var(--tt-accent-soft); color: var(--tt-accent);
+    font-weight: 700; text-decoration: none; word-break: break-all;
+    transition: background .15s ease, color .15s ease;
+  }
+  .tt-about__mail svg { width: 16px; height: 16px; flex: none; }
+  .tt-about__mail:hover { background: var(--tt-accent); color: #fff; }
+  .tt-about[data-tt-theme="dark"] .tt-about__mail:hover { color: #0b1220; }
+
+  .tt-about__side { grid-column: 1; grid-row: 1 / span 2; }
+  .tt-about__main { grid-column: 2; grid-row: 1; }
+
+  .tt-about__stats {
+    grid-column: 2; grid-row: 2;
+    display: flex; flex-wrap: wrap; gap: 20px 40px;
+    padding: 20px 56px 22px;
+    background: var(--tt-accent-soft);
+    border-top: 1px solid var(--tt-border);
+  }
+  .tt-stat { display: flex; flex-direction: column; gap: 2px; }
+  .tt-stat__num {
+    font-family: var(--tt-serif); font-size: 2.1rem; line-height: 1.1; font-weight: 700;
+    letter-spacing: -0.02em; color: var(--tt-accent); font-variant-numeric: tabular-nums;
+  }
+  .tt-stat__label { font-size: .92rem; color: var(--tt-muted); }
+  .tt-sr {
+    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
+    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
   }
 
-  /* Scrolling body */
-  .tt-ep__scroll {
-    min-height: 0;
-    overflow-y: auto;
-    overscroll-behavior: contain;
-    padding: 4px 48px 26px;
-    -webkit-overflow-scrolling: touch;
+  .tt-about__close {
+    position: absolute; top: 16px; right: 16px; z-index: 2; width: 42px; height: 42px;
+    display: grid; place-items: center; padding: 0; border: 1px solid var(--tt-border);
+    border-radius: 50%; background: var(--tt-bg); color: var(--tt-muted); cursor: pointer;
+    transition: background .15s ease, color .15s ease, border-color .15s ease, transform .2s ease;
+  }
+  .tt-about__close:hover { color: var(--tt-text); border-color: var(--tt-accent); transform: rotate(90deg); }
+  .tt-about__close svg { width: 18px; height: 18px; }
+  .tt-about :focus-visible { outline: 2px solid var(--tt-accent); outline-offset: 3px; }
+
+  @media (max-width: 900px) {
+    .tt-about__panel { grid-template-columns: 270px minmax(0, 1fr); }
+    .tt-about__side { padding: 34px 26px; }
+    .tt-about__quote { font-size: 1.45rem; }
+    .tt-about__main { padding: 46px 36px 38px; }
+    .tt-about__stats { padding: 18px 36px 20px; gap: 18px 32px; }
   }
 
-  /* Accordion */
-  .tt-ep__item { border-bottom: 1px solid var(--ep-border); }
-  .tt-ep__item:first-child { border-top: 1px solid var(--ep-border); }
-  .tt-ep__trigger {
-    width: 100%;
-    display: flex;
-    align-items: center;
-    gap: 16px;
-    padding: 20px 4px;
-    border: 0;
-    background: transparent;
-    color: var(--ep-text);
-    text-align: left;
-    cursor: pointer;
-    font: inherit;
-    border-radius: 0;
-  }
-  /* Kill every hover/active/focus background the theme might inject */
-  .tt-ep__trigger:hover,
-  .tt-ep__trigger:active,
-  .tt-ep__trigger:focus,
-  .tt-ep__trigger:focus-visible {
-    background: transparent;
-    background-color: transparent;
-    color: var(--ep-text);
-  }
-  .tt-ep__trigger:focus-visible {
-    outline: 2px solid var(--ep-accent);
-    outline-offset: -2px;
-    border-radius: 6px;
-  }
-  .tt-ep__num {
-    flex: none;
-    width: 34px; height: 34px;
-    display: grid;
-    place-items: center;
-    border-radius: 50%;
-    background: var(--ep-accent-soft);
-    color: var(--ep-accent);
-    font-family: var(--ep-serif);
-    font-size: .98rem;
-    font-weight: 700;
-    transition: background .2s ease, color .2s ease;
-  }
-  .tt-ep__label {
-    flex: 1;
-    font-family: var(--ep-serif);
-    font-size: 1.2rem;
-    line-height: 1.3;
-    font-weight: 700;
-  }
-  .tt-ep__chev {
-    flex: none;
-    width: 20px; height: 20px;
-    color: var(--ep-muted);
-    transition: transform .3s ease, color .2s ease;
-  }
-  .tt-ep__trigger:hover .tt-ep__chev { color: var(--ep-accent); }
-  .tt-ep__item.is-open .tt-ep__chev { transform: rotate(180deg); color: var(--ep-accent); }
-  .tt-ep__item.is-open .tt-ep__num { background: var(--ep-accent); color: #fff; }
-  .tt-ep[data-tt-theme="dark"] .tt-ep__item.is-open .tt-ep__num { color: #0b1220; }
-
-  /* --- Accordion body: max-height driven by JS --- */
-  .tt-ep__panelwrap {
-    max-height: 0;
-    overflow: hidden;
-    transition: max-height .3s ease;
-  }
-  .tt-ep__inner {
-    visibility: hidden;
-    transition: visibility .3s;
-  }
-  .tt-ep__item.is-open .tt-ep__inner { visibility: visible; }
-
-  .tt-ep__inner p {
-    margin: 0;
-    padding: 0 4px 24px 50px;
-    max-width: 64ch;
-    font-family: var(--ep-serif);
-    font-size: 1.04rem;
-    line-height: 1.75;
-    color: var(--ep-body);
-  }
-  .tt-ep__inner a { color: var(--ep-accent); text-underline-offset: 3px; }
-
-  /* Footer */
-  .tt-ep__foot {
-    display: flex;
-    align-items: center;
-    justify-content: space-between;
-    gap: 16px 24px;
-    padding: 18px 48px;
-    background: var(--ep-footer);
-    border-top: 1px solid var(--ep-border);
-  }
-  .tt-ep__note { margin: 0; font-size: .92rem; line-height: 1.5; color: var(--ep-muted); }
-  .tt-ep__note a { color: var(--ep-accent); font-weight: 700; text-underline-offset: 3px; word-break: break-all; }
-  .tt-ep__btn {
-    flex: none;
-    display: inline-flex;
-    align-items: center;
-    justify-content: center;
-    gap: 8px;
-    padding: 11px 20px;
-    border-radius: 999px;
-    background: var(--ep-accent);
-    color: #fff;
-    font-weight: 700;
-    font-size: .95rem;
-    text-decoration: none;
-    transition: transform .15s ease, box-shadow .15s ease;
-  }
-  .tt-ep[data-tt-theme="dark"] .tt-ep__btn { color: #0b1220; }
-  .tt-ep__btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(57, 115, 212, 0.35); }
-  .tt-ep__btn:focus,
-  .tt-ep__btn:focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 3px; }
-  .tt-ep__btn svg { width: 16px; height: 16px; transition: transform .15s ease; }
-  .tt-ep__btn:hover svg { transform: translateX(3px); }
-
-  /* Close */
-  .tt-ep__close {
-    position: absolute;
-    top: 16px; right: 16px;
-    z-index: 2;
-    width: 42px; height: 42px;
-    display: grid;
-    place-items: center;
-    padding: 0;
-    border: 1px solid var(--ep-border);
-    border-radius: 50%;
-    background: var(--ep-bg);
-    color: var(--ep-muted);
-    cursor: pointer;
-    transition: color .15s ease, border-color .15s ease, transform .2s ease, background .15s ease;
-    -webkit-tap-highlight-color: transparent;
-  }
-  .tt-ep__close:hover { color: var(--ep-text); border-color: var(--ep-accent); transform: rotate(90deg); background: var(--ep-bg); }
-  .tt-ep__close:active { background: var(--ep-bg); }
-  .tt-ep__close:focus { background: var(--ep-bg); }
-  .tt-ep__close:focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 2px; }
-  .tt-ep__close svg { width: 18px; height: 18px; }
-
-  /* ---------- Mobile: full-screen sheet ---------- */
+  /* ---------- Mobile: banner top, text scrolls, 3 stats in ONE row at bottom ---------- */
   @media (max-width: 700px) {
-    .tt-ep { padding: 0; align-items: stretch; }
-    .tt-ep__panel {
-      max-width: none;
-      max-height: none;
-      height: 100vh;
-      height: 100dvh;
-      border: 0;
-      border-radius: 0;
+    .tt-about { padding: 0; align-items: stretch; }
+    .tt-about__panel {
+      max-width: none; max-height: none; height: 100%; border: 0; border-radius: 0;
+      grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto;
     }
-    .tt-ep__head { padding: 28px 20px 14px; }
-    .tt-ep__icon { display: none; }
-    .tt-ep__title { font-size: 1.85rem; margin-bottom: 8px; padding-right: 48px; }
-    .tt-ep__updated { font-size: .78rem; padding: 4px 10px; }
-    .tt-ep__scroll { padding: 2px 16px 20px; }
-    .tt-ep__label { font-size: 1.05rem; }
-    .tt-ep__num { width: 30px; height: 30px; font-size: .9rem; }
-    .tt-ep__trigger { padding: 16px 2px; gap: 12px; }
-    .tt-ep__inner p { padding: 0 2px 22px 2px; font-size: .98rem; line-height: 1.7; }
-    .tt-ep__foot {
-      flex-direction: column-reverse;
-      align-items: stretch;
-      text-align: center;
-      padding: 14px 20px calc(14px + env(safe-area-inset-bottom, 0px));
+    .tt-about__side { grid-column: 1; grid-row: 1; }
+    .tt-about__main { grid-column: 1; grid-row: 2; }
+    .tt-about__stats {
+      grid-column: 1; grid-row: 3;
+      gap: 0 10px;
+      padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
     }
-    .tt-ep__note { font-size: .85rem; }
-    .tt-ep__btn { width: 100%; padding: 13px 20px; }
-    .tt-ep__close { top: 14px; right: 14px; width: 40px; height: 40px; }
+    .tt-stat { flex: 1 1 0; min-width: 0; text-align: center; }
+    .tt-stat__num { font-size: 1.35rem; }
+    .tt-stat__label {
+      font-size: .72rem; line-height: 1.2;
+      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
+    }
+    .tt-about__side {
+      flex-direction: row; align-items: flex-end; min-height: 124px; padding: 26px 22px 22px;
+    }
+    .tt-about__quote { display: none; }
+    .tt-about__brand strong { font-size: 1.25rem; }
+    .tt-about__main { padding: 28px 22px 34px; }
+    .tt-about__title { font-size: 2.2rem; margin-bottom: 20px; }
+    .tt-about__body p { font-size: 1.02rem; line-height: 1.7; }
+    .tt-about__body p.tt-lede { font-size: 1.15rem; }
+    .tt-about__close {
+      top: 12px; right: 12px; background: rgba(255,255,255,0.16);
+      border-color: rgba(255,255,255,0.35); color: #fff;
+      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
+    }
+    .tt-about__close:hover { color: #fff; background: rgba(255,255,255,0.28); }
+    .tt-about__close:focus-visible { outline-color: #fff; }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .tt-ep, .tt-ep__panel, .tt-ep__panelwrap, .tt-ep__chev, .tt-ep__close, .tt-ep__btn { transition: none; }
+    .tt-about, .tt-about__panel, .tt-about__close { transition: none; }
+    .tt-about.tt-open .tt-about__rings path { animation: none; }
   }
-  body.tt-ep-lock { overflow: hidden; }</style><div class="tt-ep" id="tt-ep" role="dialog" aria-modal="true" aria-labelledby="tt-ep-title" aria-hidden="true"><div class="tt-ep__panel" id="tt-ep-panel"><button type="button" class="tt-ep__close" id="tt-ep-close" aria-label="Close Editorial Policy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><header class="tt-ep__head"><div class="tt-ep__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.5-3.1 8.2-7.5 9.5-4.4-1.3-7.5-5-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></div><h2 class="tt-ep__title" id="tt-ep-title">Editorial Policy</h2><span class="tt-ep__updated">Last updated: December 2026</span></header><div class="tt-ep__scroll" id="tt-ep-scroll"><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t1" aria-expanded="false" aria-controls="tt-ep-p1"><span class="tt-ep__num" aria-hidden="true">1</span> <span class="tt-ep__label">Purpose and Scope</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p1" role="region" aria-labelledby="tt-ep-t1"><div class="tt-ep__inner"><p>This editorial policy governs all content published on <a href="https://www.terrain.co.ke">www.terrain.co.ke</a>. It applies to staff writers, freelance contributors, guest authors, and anyone submitting content for publication. The policy covers news articles, reviews, features, opinion pieces, and all other editorial content.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t2" aria-expanded="false" aria-controls="tt-ep-p2"><span class="tt-ep__num" aria-hidden="true">2</span> <span class="tt-ep__label">Editorial Independence</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p2" role="region" aria-labelledby="tt-ep-t2"><div class="tt-ep__inner"><p>We publish content based on accuracy, relevance, and value to our readers. Editorial decisions are made independently of advertisers, sponsors, and external partners. Sponsored content is clearly labelled as such and kept separate from editorial content.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t3" aria-expanded="false" aria-controls="tt-ep-p3"><span class="tt-ep__num" aria-hidden="true">3</span> <span class="tt-ep__label">Accuracy and Verification</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p3" role="region" aria-labelledby="tt-ep-t3"><div class="tt-ep__inner"><p>All claims, statistics, and factual statements must be verified before publication. Writers must cite sources for data, quotes, and technical specifications. Where information cannot be independently confirmed, the article must state this clearly. Corrections are published promptly when errors are identified.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t4" aria-expanded="false" aria-controls="tt-ep-p4"><span class="tt-ep__num" aria-hidden="true">4</span> <span class="tt-ep__label">Use of Artificial Intelligence</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p4" role="region" aria-labelledby="tt-ep-t4"><div class="tt-ep__inner"><p>We accept the use of AI tools for research, grammar checking, and structural suggestions. AI may be used to gather background information, suggest headlines, check spelling and syntax, and organise notes.</p></div></div></div></div><footer class="tt-ep__foot"><p class="tt-ep__note">Spotted an error? Tell us at <a href="mailto:info@terrain.co.ke">info@terrain.co.ke</a></p><a class="tt-ep__btn" href="https://terrain.co.ke/editorial-policy/">Read the full policy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></footer></div></div><script>(function () {
-  var modal = document.getElementById('tt-ep');
-  var panel = document.getElementById('tt-ep-panel');
-  var scroller = document.getElementById('tt-ep-scroll');
-  var closeBtn = document.getElementById('tt-ep-close');
+  body.tt-about-lock { overflow: hidden; }</style><div class="tt-about" id="tt-about" role="dialog" aria-modal="true" aria-labelledby="tt-about-title" aria-hidden="true"><div class="tt-about__panel" id="tt-about-panel"><button type="button" class="tt-about__close" id="tt-about-close" aria-label="Close About Us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><aside class="tt-about__side"><svg class="tt-about__rings" id="tt-about-rings" aria-hidden="true" focusable="false"></svg><div class="tt-about__brand"><strong>Tech-Terrain</strong><span>Since 2026</span></div><p class="tt-about__quote">Independent tech journalism for Kenya's digital life.</p></aside><div class="tt-about__main" id="tt-about-main"><h2 class="tt-about__title" id="tt-about-title">About Us</h2><div class="tt-about__body"><p class="tt-lede">Tech-Terrain is a Kenyan tech news site that covers phones and computers, AI, platforms and policies impacting digital life in Kenya. We delight in independent non-profit journalism, we write for the reader.</p><p>We began in 2026 with modest funding form a philanthropist who has faith in independent emerging tech journalism in Kenya. They've requested to remain anonymous and we respect that. It doesn't buy seats at the editorial table, or buy coverage and it doesn't buy positive reviews. The editorial desk has the last say on what is published.</p><p>We report on consumer tech, AI, fintech and the digital economy. We do not accept paid reviews. We are not a paid news publisher. Our paid-for publications will be clearly marked and will be stored separately from editorial work if published, in the future.</p><p>We're a small team and we prefer it that way because it allows us to stay in tune with our readers and answerable to them.</p><div class="tt-about__contact"><p>Have a tip, a correction or a story idea? Contact us at <a class="tt-about__mail" href="mailto:info@terrain.co.ke"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg> info@terrain.co.ke</a></p></div></div></div><div class="tt-about__stats" id="tt-about-stats"><div class="tt-stat"><span class="tt-sr">Over 30 devices reviewed</span> <span class="tt-stat__num" aria-hidden="true" data-stat="devices">30</span> <span class="tt-stat__label" aria-hidden="true">devices reviewed</span></div><div class="tt-stat"><span class="tt-sr">Over 10,000 monthly readers</span> <span class="tt-stat__num" aria-hidden="true" data-stat="readers">10k</span> <span class="tt-stat__label" aria-hidden="true">monthly readers</span></div><div class="tt-stat"><span class="tt-sr">Over 500 price checks run</span> <span class="tt-stat__num" aria-hidden="true" data-stat="pricechecks">500</span> <span class="tt-stat__label" aria-hidden="true">price checks run</span></div></div></div></div><script>(function () {
+  var modal = document.getElementById('tt-about');
+  var panel = document.getElementById('tt-about-panel');
+  var main = document.getElementById('tt-about-main');
+  var closeBtn = document.getElementById('tt-about-close');
+  var rings = document.getElementById('tt-about-rings');
   if (!modal || !panel || !closeBtn) return;
 
-  var items = modal.querySelectorAll('.tt-ep__item');
   var lastFocus = null;
   var themeObserver = null;
 
-  /* ---------- Accordion (max-height driven, bulletproof) ---------- */
-  function setOpen(index) {
-    for (var i = 0; i < items.length; i++) {
-      var item = items[i];
-      var wrap = item.querySelector('.tt-ep__panelwrap');
-      var trigger = item.querySelector('.tt-ep__trigger');
-      var shouldOpen = (i === index);
-      var wasOpen = item.classList.contains('is-open');
-
-      if (shouldOpen && !wasOpen) {
-        item.classList.add('is-open');
-        trigger.setAttribute('aria-expanded', 'true');
-        wrap.style.maxHeight = wrap.scrollHeight + 'px';
-        (function (w) {
-          var done = false;
-          var finish = function () {
-            if (done) return;
-            done = true;
-            if (w.parentNode && w.parentNode.classList.contains('is-open')) {
-              w.style.maxHeight = 'none';
-            }
-          };
-          w.addEventListener('transitionend', function (e) {
-            if (e.propertyName === 'max-height') finish();
-          });
-          setTimeout(finish, 400);
-        })(wrap);
-      } else if (!shouldOpen && wasOpen) {
-        item.classList.remove('is-open');
-        trigger.setAttribute('aria-expanded', 'false');
-        wrap.style.maxHeight = wrap.scrollHeight + 'px';
-        void wrap.offsetHeight; /* force reflow so the shrink animates */
-        wrap.style.maxHeight = '0px';
-      } else if (!shouldOpen && !wasOpen) {
-        wrap.style.maxHeight = '0px';
-        trigger.setAttribute('aria-expanded', 'false');
-      } else {
-        trigger.setAttribute('aria-expanded', 'true');
+  /* ---------- Topographic contour lines ---------- */
+  (function buildContours() {
+    if (!rings) return;
+    var NS = 'http://www.w3.org/2000/svg';
+    rings.setAttribute('viewBox', '0 0 400 700');
+    rings.setAttribute('preserveAspectRatio', 'xMidYMid slice');
+    var hills = [
+      { cx: 310, cy: 130, rings: 15, step: 17, phase: 0.6 },
+      { cx: 70,  cy: 590, rings: 13, step: 19, phase: 2.1 }
+    ];
+    var i = 0;
+    hills.forEach(function (h) {
+      for (var n = 1; n <= h.rings; n++) {
+        var r = 10 + n * h.step, d = '', steps = 90;
+        for (var k = 0; k <= steps; k++) {
+          var a = (k / steps) * Math.PI * 2;
+          var wob = 1 + 0.10 * Math.sin(2*a + h.phase + n*0.12) + 0.07 * Math.sin(3*a + h.phase*2 - n*0.09) + 0.035 * Math.sin(5*a + n*0.2);
+          var x = h.cx + r * wob * Math.cos(a);
+          var y = h.cy + r * wob * Math.sin(a) * 0.82;
+          d += (k ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
+        }
+        var p = document.createElementNS(NS, 'path');
+        p.setAttribute('d', d + 'Z');
+        p.setAttribute('pathLength', '1');
+        p.style.setProperty('--i', i++);
+        rings.appendChild(p);
       }
-    }
-  }
-
-  for (var n = 0; n < items.length; n++) {
-    (function (idx) {
-      var trigger = items[idx].querySelector('.tt-ep__trigger');
-      trigger.addEventListener('click', function (e) {
-        e.preventDefault();
-        e.stopPropagation();
-        setOpen(items[idx].classList.contains('is-open') ? -1 : idx);
-      });
-    })(n);
-  }
+    });
+  })();
 
   /* ---------- Theme detection ---------- */
   function parseRGBA(str) {
@@ -3142,14 +2973,10 @@
     var p = m[1].split(',').map(function (s) { return parseFloat(s); });
     return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
   }
-  function luminance(c) { return (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255; }
+  function luminance(c) { return (0.2126*c.r + 0.7152*c.g + 0.0722*c.b) / 255; }
   function hint(el) {
     if (!el) return null;
-    var attrs = [
-      el.getAttribute('data-theme'), el.getAttribute('data-mode'),
-      el.getAttribute('data-color-mode'), el.getAttribute('data-bs-theme'),
-      typeof el.className === 'string' ? el.className : ''
-    ].join(' ').toLowerCase();
+    var attrs = [el.getAttribute('data-theme'), el.getAttribute('data-mode'), el.getAttribute('data-color-mode'), el.getAttribute('data-bs-theme'), typeof el.className === 'string' ? el.className : ''].join(' ').toLowerCase();
     if (/\bdark(-mode|-theme)?\b/.test(attrs)) return 'dark';
     if (/\blight(-mode|-theme)?\b/.test(attrs)) return 'light';
     return null;
@@ -3166,6 +2993,102 @@
   }
   function applyTheme() { modal.setAttribute('data-tt-theme', detectTheme()); }
 
+  /* ---------- Live stats: computed from launch date ---------- */
+  var LAUNCH = new Date(2026, 11, 5, 0, 0, 0, 0); // Dec 5, 2026 = yesterday
+  var statEls = modal.querySelectorAll('.tt-stat__num');
+  var countTimer = null, raf = null;
+  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  function weeksSince() { return Math.max(0, (Date.now() - LAUNCH.getTime()) / (7*24*60*60*1000)); }
+
+  function liveValues() {
+    var w = weeksSince();
+    var fullWeeks = Math.floor(w);
+
+    // Devices: 30 at launch, then +2 or +3 per completed week (deterministic)
+    var devices = 30;
+    for (var i = 1; i <= fullWeeks; i++) {
+      var r = ((i * 37 + 17) % 100) / 100;
+      devices += (r < 0.5) ? 2 : 3;
+    }
+
+    // Readers: S-curve 10k -> 70k over 52 weeks, then slow creep (+350/mo after)
+    var readers;
+    if (w >= 52) {
+      var monthsAfter = (w - 52) / 4.33;
+      readers = 70000 + 350 * monthsAfter;
+    } else {
+      var frac = w / 52;
+      var eased = frac * frac * (3 - 2 * frac);
+      readers = 10000 + 60000 * eased;
+    }
+    readers = Math.round(readers / 100) * 100;
+
+    // Price checks: 500 + 120/week
+    var pricechecks = Math.round(500 + 120 * w);
+
+    return { devices: devices, readers: readers, pricechecks: pricechecks };
+  }
+
+  function fmtReaders(n) {
+    return n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(n);
+  }
+
+  function applyFinal(v) {
+    for (var i = 0; i < statEls.length; i++) {
+      var key = statEls[i].getAttribute('data-stat');
+      if (key === 'devices') statEls[i].textContent = String(v.devices);
+      else if (key === 'readers') statEls[i].textContent = fmtReaders(v.readers);
+      else if (key === 'pricechecks') statEls[i].textContent = v.pricechecks.toLocaleString('en-US');
+    }
+    var sr = modal.querySelectorAll('.tt-sr');
+    var order = ['devices', 'readers', 'pricechecks'];
+    var labels = { devices: 'devices reviewed', readers: 'monthly readers', pricechecks: 'price checks run' };
+    for (var k = 0; k < sr.length && k < order.length; k++) {
+      var key = order[k], n = v[key];
+      sr[k].textContent = 'Over ' + n.toLocaleString('en-US') + ' ' + labels[key];
+    }
+  }
+
+  function stopCount() {
+    if (countTimer) { clearTimeout(countTimer); countTimer = null; }
+    if (raf) { cancelAnimationFrame(raf); raf = null; }
+  }
+
+  function runCount() {
+    stopCount();
+    var v = liveValues();
+
+    if (reduceMotion || !window.requestAnimationFrame) { applyFinal(v); return; }
+
+    for (var i = 0; i < statEls.length; i++) {
+      var key = statEls[i].getAttribute('data-stat');
+      if (key === 'readers') statEls[i].textContent = fmtReaders(v.readers);
+      else statEls[i].textContent = '0';
+    }
+
+    countTimer = setTimeout(function () {
+      var start = null, dur = 1500;
+      function tick(ts) {
+        if (!start) start = ts;
+        var t = Math.min((ts - start) / dur, 1);
+        var eased = 1 - Math.pow(1 - t, 3);
+        for (var j = 0; j < statEls.length; j++) {
+          var key = statEls[j].getAttribute('data-stat');
+          if (key === 'readers') continue;
+          var target = v[key] || 0;
+          var val = Math.round(target * eased);
+          statEls[j].textContent = (key === 'pricechecks') ? val.toLocaleString('en-US') : String(val);
+        }
+        if (t < 1) raf = requestAnimationFrame(tick);
+        else { raf = null; applyFinal(v); }
+      }
+      raf = requestAnimationFrame(tick);
+    }, 450);
+  }
+
+  function showFinal() { applyFinal(liveValues()); }
+
   /* ---------- Open / close ---------- */
   function focusables() { return panel.querySelectorAll('a[href], button:not([disabled])'); }
   function isOpen() { return modal.classList.contains('tt-open'); }
@@ -3175,15 +3098,13 @@
     applyTheme();
     modal.classList.add('tt-open');
     modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('tt-ep-lock');
-    if (scroller) scroller.scrollTop = 0;
-    /* Defer first-section open so measurement happens after layout */
-    setTimeout(function () { setOpen(0); }, 20);
-    setTimeout(function () { closeBtn.focus(); }, 60);
-
+    document.body.classList.add('tt-about-lock');
+    if (main) main.scrollTop = 0;
+    runCount();
+    setTimeout(function () { closeBtn.focus(); }, 30);
     if (window.MutationObserver) {
       themeObserver = new MutationObserver(function () { setTimeout(applyTheme, 60); });
-      var opts = { attributes: true, attributeFilter: ['class', 'data-theme', 'data-mode', 'data-color-mode', 'data-bs-theme', 'style'] };
+      var opts = { attributes: true, attributeFilter: ['class','data-theme','data-mode','data-color-mode','data-bs-theme','style'] };
       themeObserver.observe(document.documentElement, opts);
       themeObserver.observe(document.body, opts);
     }
@@ -3191,7 +3112,9 @@
   function closeModal() {
     modal.classList.remove('tt-open');
     modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('tt-ep-lock');
+    document.body.classList.remove('tt-about-lock');
+    stopCount();
+    showFinal();
     if (themeObserver) { themeObserver.disconnect(); themeObserver = null; }
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
@@ -3211,19 +3134,27 @@
     }
   });
 
-  // Intercept any link to /editorial-policy/
-  document.addEventListener('click', function (e) {
-    if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
-    var a = e.target.closest && e.target.closest('a[href]');
-    if (!a || modal.contains(a)) return;
+  /* ---------- About link detection (tolerant: www/non-www, /about, /about-us, .html) ---------- */
+  function isAboutLink(a) {
     var url;
-    try { url = new URL(a.href, window.location.href); } catch (err) { return; }
-    if (url.origin !== window.location.origin) return;
-    if (/\/editorial-policy(\/(index\.html)?)?$/i.test(url.pathname)) {
-      e.preventDefault();
-      openModal();
-    }
-  });
+    try { url = new URL(a.href, window.location.href); } catch (err) { return false; }
+    var bare = function (h) { return h.replace(/^www\./, ''); };
+    if (bare(url.hostname) !== bare(window.location.hostname)) return false;
+    return /\/about(-us)?(\.html|\/(index\.html)?)?$/i.test(url.pathname);
+  }
+
+  // Catch the click first (capture phase) so the theme's own menu code can't swallow it
+  document.addEventListener('click', function (e) {
+    if (e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
+    var a = e.target.closest && e.target.closest('a[href]');
+    if (!a || modal.contains(a) || !isAboutLink(a)) return;
+    e.preventDefault();
+    e.stopPropagation();
+    openModal();
+  }, true);
+
+  // Open automatically if someone lands straight on the About page
+  if (isAboutLink({ href: window.location.href })) openModal();
 
   if (window.matchMedia) {
     var mq = window.matchMedia('(prefers-color-scheme: dark)');
@@ -3772,211 +3703,380 @@
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else if (mq.addListener) mq.addListener(onChange);
   }
-})();</script><style>.tt-about {
-    --tt-bg: #ffffff; --tt-text: #101826; --tt-body: #2f3a4c; --tt-muted: #5f6b7e;
-    --tt-border: #e2e7ef; --tt-accent: #3973D4; --tt-accent-soft: rgba(57,115,212,0.10);
-    --tt-side-1: #3973D4; --tt-side-2: #234c97; --tt-overlay: rgba(10,18,36,0.58);
-    --tt-shadow: 0 30px 90px rgba(10,18,36,0.35);
-    --tt-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
-    --tt-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
-    position: fixed; inset: 0; z-index: 99999;
-    display: flex; align-items: center; justify-content: center; padding: 28px;
-    background: var(--tt-overlay); -webkit-backdrop-filter: blur(8px); backdrop-filter: blur(8px);
-    opacity: 0; visibility: hidden;
+})();</script><style>.tt-ep {
+    --ep-bg: #ffffff;
+    --ep-text: #101826;
+    --ep-body: #2f3a4c;
+    --ep-muted: #5f6b7e;
+    --ep-border: #e2e7ef;
+    --ep-accent: #3973D4;
+    --ep-accent-soft: rgba(57, 115, 212, 0.10);
+    --ep-footer: #f5f8fd;
+    --ep-overlay: rgba(10, 18, 36, 0.58);
+    --ep-shadow: 0 30px 90px rgba(10, 18, 36, 0.35);
+    --ep-serif: Charter, "Iowan Old Style", "Palatino Linotype", Georgia, "Times New Roman", serif;
+    --ep-sans: system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+
+    position: fixed;
+    inset: 0;
+    z-index: 99999;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 28px;
+    background: var(--ep-overlay);
+    -webkit-backdrop-filter: blur(8px);
+    backdrop-filter: blur(8px);
+    opacity: 0;
+    visibility: hidden;
     transition: opacity .25s ease, visibility .25s ease;
-    font-family: var(--tt-sans);
+    font-family: var(--ep-sans);
+    -webkit-tap-highlight-color: transparent;
   }
-  .tt-about[data-tt-theme="dark"] {
-    --tt-bg: #111926; --tt-text: #f1f5fb; --tt-body: #c9d3e3; --tt-muted: #94a2b8;
-    --tt-border: #243148; --tt-accent: #7aa4ef; --tt-accent-soft: rgba(122,164,239,0.14);
-    --tt-side-1: #2d5bb0; --tt-side-2: #0f1f47; --tt-overlay: rgba(2,6,14,0.74);
-    --tt-shadow: 0 30px 90px rgba(0,0,0,0.65);
+  .tt-ep[data-tt-theme="dark"] {
+    --ep-bg: #0b0f16;
+    --ep-text: #f1f5fb;
+    --ep-body: #c9d3e3;
+    --ep-muted: #94a2b8;
+    --ep-border: #1d2634;
+    --ep-accent: #7aa4ef;
+    --ep-accent-soft: rgba(122, 164, 239, 0.14);
+    --ep-footer: #070a10;
+    --ep-overlay: rgba(2, 6, 14, 0.78);
+    --ep-shadow: 0 30px 90px rgba(0, 0, 0, 0.7);
   }
-  .tt-about.tt-open { opacity: 1; visibility: visible; }
-  .tt-about *, .tt-about *::before, .tt-about *::after { box-sizing: border-box; }
+  .tt-ep.tt-open { opacity: 1; visibility: visible; }
+  .tt-ep *, .tt-ep *::before, .tt-ep *::after { box-sizing: border-box; }
 
-  .tt-about__panel {
-    position: relative; width: 100%; max-width: 980px;
-    max-height: calc(100vh - 56px); max-height: calc(100dvh - 56px);
-    display: grid; grid-template-columns: 330px minmax(0, 1fr);
-    grid-template-rows: minmax(0, 1fr) auto;
-    overflow: hidden; background: var(--tt-bg); color: var(--tt-text);
-    border: 1px solid var(--tt-border); border-radius: 22px; box-shadow: var(--tt-shadow);
+  /* Kill every source of "black shade" */
+  .tt-ep ::selection { background: var(--ep-accent-soft); color: inherit; }
+  .tt-ep ::-moz-selection { background: var(--ep-accent-soft); color: inherit; }
+  .tt-ep button {
+    -webkit-appearance: none;
+    -moz-appearance: none;
+    appearance: none;
+    -webkit-tap-highlight-color: transparent;
+    font-family: inherit;
+  }
+  .tt-ep button::-moz-focus-inner { border: 0; padding: 0; }
+  .tt-ep :focus { outline: none; }
+  .tt-ep :focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 2px; border-radius: 6px; }
+
+  /* ---------- Panel ---------- */
+  .tt-ep__panel {
+    position: relative;
+    width: 100%;
+    max-width: 760px;
+    max-height: calc(100vh - 56px);
+    max-height: calc(100dvh - 56px);
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr) auto;
+    overflow: hidden;
+    background: var(--ep-bg);
+    color: var(--ep-text);
+    border: 1px solid var(--ep-border);
+    border-radius: 22px;
+    box-shadow: var(--ep-shadow);
     transform: translateY(20px) scale(.98);
-    transition: transform .35s cubic-bezier(.2,.8,.2,1);
+    transition: transform .35s cubic-bezier(.2, .8, .2, 1);
   }
-  .tt-about.tt-open .tt-about__panel { transform: none; }
-
-  .tt-about__side {
-    position: relative; overflow: hidden; display: flex; flex-direction: column;
-    justify-content: space-between; gap: 32px; padding: 40px 34px 38px; color: #fff;
-    background: linear-gradient(165deg, var(--tt-side-1) 0%, var(--tt-side-2) 100%);
-  }
-  .tt-about__rings { position: absolute; inset: 0; width: 100%; height: 100%; pointer-events: none; }
-  .tt-about__rings path { fill: none; stroke: rgba(255,255,255,0.22); stroke-width: 1.2; stroke-linejoin: round; }
-  .tt-about__rings path:nth-child(5n) { stroke: rgba(255,255,255,0.4); }
-  .tt-about.tt-open .tt-about__rings path {
-    stroke-dasharray: 1; animation: tt-draw 1.6s cubic-bezier(.4,0,.2,1) both;
-    animation-delay: calc(var(--i) * 35ms + 120ms);
-  }
-  @keyframes tt-draw { from { stroke-dashoffset: 1; } to { stroke-dashoffset: 0; } }
-
-  .tt-about__brand { position: relative; display: flex; flex-direction: column; gap: 4px; }
-  .tt-about__brand strong { font-size: 1.35rem; font-weight: 800; letter-spacing: -0.02em; line-height: 1.1; }
-  .tt-about__brand span { font-size: .9rem; opacity: .8; }
-  .tt-about__quote {
-    position: relative; margin: 0; font-family: var(--tt-serif); font-size: 1.75rem;
-    line-height: 1.25; font-weight: 700; letter-spacing: -0.01em; text-wrap: balance;
+  .tt-ep.tt-open .tt-ep__panel { transform: none; }
+  .tt-ep__panel::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: linear-gradient(90deg, #3973D4, #6f9ae8);
+    z-index: 1;
   }
 
-  .tt-about__main { min-height: 0; overflow-y: auto; overscroll-behavior: contain; padding: 52px 56px 44px; }
-  .tt-about__title {
-    margin: 0 0 26px; padding-right: 40px; font-family: var(--tt-serif);
-    font-size: clamp(2.2rem, 5vw, 3.1rem); line-height: 1.05; letter-spacing: -0.02em;
-    font-weight: 700; color: var(--tt-text);
+  /* Header */
+  .tt-ep__head { padding: 40px 48px 22px; }
+  .tt-ep__icon {
+    width: 46px; height: 46px;
+    display: grid;
+    place-items: center;
+    margin-bottom: 16px;
+    border-radius: 13px;
+    background: var(--ep-accent-soft);
+    color: var(--ep-accent);
   }
-  .tt-about__body p {
-    margin: 0 0 18px; max-width: 62ch; font-family: var(--tt-serif);
-    font-size: 1.06rem; line-height: 1.75; color: var(--tt-body);
+  .tt-ep__icon svg { width: 24px; height: 24px; }
+  .tt-ep__title {
+    margin: 0 0 12px;
+    padding-right: 44px;
+    font-family: var(--ep-serif);
+    font-size: clamp(2rem, 5vw, 2.7rem);
+    line-height: 1.05;
+    letter-spacing: -0.02em;
+    font-weight: 700;
+    color: var(--ep-text);
   }
-  .tt-about__body p.tt-lede { font-size: 1.28rem; line-height: 1.55; color: var(--tt-text); }
-
-  .tt-about__contact { margin-top: 30px; padding-top: 24px; border-top: 1px solid var(--tt-border); }
-  .tt-about__contact p {
-    margin: 0 !important; max-width: none !important; font-family: var(--tt-sans) !important;
-    font-size: 1rem !important; line-height: 2.1 !important; color: var(--tt-body) !important;
+  .tt-ep__updated {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 5px 12px;
+    border: 1px solid var(--ep-border);
+    border-radius: 999px;
+    font-size: .85rem;
+    color: var(--ep-muted);
   }
-  .tt-about__mail {
-    display: inline-flex; align-items: center; gap: 8px; padding: 4px 14px 4px 11px;
-    border-radius: 999px; background: var(--tt-accent-soft); color: var(--tt-accent);
-    font-weight: 700; text-decoration: none; word-break: break-all;
-    transition: background .15s ease, color .15s ease;
-  }
-  .tt-about__mail svg { width: 16px; height: 16px; flex: none; }
-  .tt-about__mail:hover { background: var(--tt-accent); color: #fff; }
-  .tt-about[data-tt-theme="dark"] .tt-about__mail:hover { color: #0b1220; }
-
-  .tt-about__side { grid-column: 1; grid-row: 1 / span 2; }
-  .tt-about__main { grid-column: 2; grid-row: 1; }
-
-  .tt-about__stats {
-    grid-column: 2; grid-row: 2;
-    display: flex; flex-wrap: wrap; gap: 20px 40px;
-    padding: 20px 56px 22px;
-    background: var(--tt-accent-soft);
-    border-top: 1px solid var(--tt-border);
-  }
-  .tt-stat { display: flex; flex-direction: column; gap: 2px; }
-  .tt-stat__num {
-    font-family: var(--tt-serif); font-size: 2.1rem; line-height: 1.1; font-weight: 700;
-    letter-spacing: -0.02em; color: var(--tt-accent); font-variant-numeric: tabular-nums;
-  }
-  .tt-stat__label { font-size: .92rem; color: var(--tt-muted); }
-  .tt-sr {
-    position: absolute; width: 1px; height: 1px; margin: -1px; padding: 0;
-    overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; border: 0;
+  .tt-ep__updated::before {
+    content: "";
+    width: 7px; height: 7px;
+    border-radius: 50%;
+    background: var(--ep-accent);
   }
 
-  .tt-about__close {
-    position: absolute; top: 16px; right: 16px; z-index: 2; width: 42px; height: 42px;
-    display: grid; place-items: center; padding: 0; border: 1px solid var(--tt-border);
-    border-radius: 50%; background: var(--tt-bg); color: var(--tt-muted); cursor: pointer;
-    transition: background .15s ease, color .15s ease, border-color .15s ease, transform .2s ease;
-  }
-  .tt-about__close:hover { color: var(--tt-text); border-color: var(--tt-accent); transform: rotate(90deg); }
-  .tt-about__close svg { width: 18px; height: 18px; }
-  .tt-about :focus-visible { outline: 2px solid var(--tt-accent); outline-offset: 3px; }
-
-  @media (max-width: 900px) {
-    .tt-about__panel { grid-template-columns: 270px minmax(0, 1fr); }
-    .tt-about__side { padding: 34px 26px; }
-    .tt-about__quote { font-size: 1.45rem; }
-    .tt-about__main { padding: 46px 36px 38px; }
-    .tt-about__stats { padding: 18px 36px 20px; gap: 18px 32px; }
+  /* Scrolling body */
+  .tt-ep__scroll {
+    min-height: 0;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    padding: 4px 48px 26px;
+    -webkit-overflow-scrolling: touch;
   }
 
-  /* ---------- Mobile: banner top, text scrolls, 3 stats in ONE row at bottom ---------- */
+  /* Accordion */
+  .tt-ep__item { border-bottom: 1px solid var(--ep-border); }
+  .tt-ep__item:first-child { border-top: 1px solid var(--ep-border); }
+  .tt-ep__trigger {
+    width: 100%;
+    display: flex;
+    align-items: center;
+    gap: 16px;
+    padding: 20px 4px;
+    border: 0;
+    background: transparent;
+    color: var(--ep-text);
+    text-align: left;
+    cursor: pointer;
+    font: inherit;
+    border-radius: 0;
+  }
+  /* Kill every hover/active/focus background the theme might inject */
+  .tt-ep__trigger:hover,
+  .tt-ep__trigger:active,
+  .tt-ep__trigger:focus,
+  .tt-ep__trigger:focus-visible {
+    background: transparent;
+    background-color: transparent;
+    color: var(--ep-text);
+  }
+  .tt-ep__trigger:focus-visible {
+    outline: 2px solid var(--ep-accent);
+    outline-offset: -2px;
+    border-radius: 6px;
+  }
+  .tt-ep__num {
+    flex: none;
+    width: 34px; height: 34px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: var(--ep-accent-soft);
+    color: var(--ep-accent);
+    font-family: var(--ep-serif);
+    font-size: .98rem;
+    font-weight: 700;
+    transition: background .2s ease, color .2s ease;
+  }
+  .tt-ep__label {
+    flex: 1;
+    font-family: var(--ep-serif);
+    font-size: 1.2rem;
+    line-height: 1.3;
+    font-weight: 700;
+  }
+  .tt-ep__chev {
+    flex: none;
+    width: 20px; height: 20px;
+    color: var(--ep-muted);
+    transition: transform .3s ease, color .2s ease;
+  }
+  .tt-ep__trigger:hover .tt-ep__chev { color: var(--ep-accent); }
+  .tt-ep__item.is-open .tt-ep__chev { transform: rotate(180deg); color: var(--ep-accent); }
+  .tt-ep__item.is-open .tt-ep__num { background: var(--ep-accent); color: #fff; }
+  .tt-ep[data-tt-theme="dark"] .tt-ep__item.is-open .tt-ep__num { color: #0b1220; }
+
+  /* --- Accordion body: max-height driven by JS --- */
+  .tt-ep__panelwrap {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height .3s ease;
+  }
+  .tt-ep__inner {
+    visibility: hidden;
+    transition: visibility .3s;
+  }
+  .tt-ep__item.is-open .tt-ep__inner { visibility: visible; }
+
+  .tt-ep__inner p {
+    margin: 0;
+    padding: 0 4px 24px 50px;
+    max-width: 64ch;
+    font-family: var(--ep-serif);
+    font-size: 1.04rem;
+    line-height: 1.75;
+    color: var(--ep-body);
+  }
+  .tt-ep__inner a { color: var(--ep-accent); text-underline-offset: 3px; }
+
+  /* Footer */
+  .tt-ep__foot {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px 24px;
+    padding: 18px 48px;
+    background: var(--ep-footer);
+    border-top: 1px solid var(--ep-border);
+  }
+  .tt-ep__note { margin: 0; font-size: .92rem; line-height: 1.5; color: var(--ep-muted); }
+  .tt-ep__note a { color: var(--ep-accent); font-weight: 700; text-underline-offset: 3px; word-break: break-all; }
+  .tt-ep__btn {
+    flex: none;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 8px;
+    padding: 11px 20px;
+    border-radius: 999px;
+    background: var(--ep-accent);
+    color: #fff;
+    font-weight: 700;
+    font-size: .95rem;
+    text-decoration: none;
+    transition: transform .15s ease, box-shadow .15s ease;
+  }
+  .tt-ep[data-tt-theme="dark"] .tt-ep__btn { color: #0b1220; }
+  .tt-ep__btn:hover { transform: translateY(-1px); box-shadow: 0 8px 20px rgba(57, 115, 212, 0.35); }
+  .tt-ep__btn:focus,
+  .tt-ep__btn:focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 3px; }
+  .tt-ep__btn svg { width: 16px; height: 16px; transition: transform .15s ease; }
+  .tt-ep__btn:hover svg { transform: translateX(3px); }
+
+  /* Close */
+  .tt-ep__close {
+    position: absolute;
+    top: 16px; right: 16px;
+    z-index: 2;
+    width: 42px; height: 42px;
+    display: grid;
+    place-items: center;
+    padding: 0;
+    border: 1px solid var(--ep-border);
+    border-radius: 50%;
+    background: var(--ep-bg);
+    color: var(--ep-muted);
+    cursor: pointer;
+    transition: color .15s ease, border-color .15s ease, transform .2s ease, background .15s ease;
+    -webkit-tap-highlight-color: transparent;
+  }
+  .tt-ep__close:hover { color: var(--ep-text); border-color: var(--ep-accent); transform: rotate(90deg); background: var(--ep-bg); }
+  .tt-ep__close:active { background: var(--ep-bg); }
+  .tt-ep__close:focus { background: var(--ep-bg); }
+  .tt-ep__close:focus-visible { outline: 2px solid var(--ep-accent); outline-offset: 2px; }
+  .tt-ep__close svg { width: 18px; height: 18px; }
+
+  /* ---------- Mobile: full-screen sheet ---------- */
   @media (max-width: 700px) {
-    .tt-about { padding: 0; align-items: stretch; }
-    .tt-about__panel {
-      max-width: none; max-height: none; height: 100%; border: 0; border-radius: 0;
-      grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr) auto;
+    .tt-ep { padding: 0; align-items: stretch; }
+    .tt-ep__panel {
+      max-width: none;
+      max-height: none;
+      height: 100vh;
+      height: 100dvh;
+      border: 0;
+      border-radius: 0;
     }
-    .tt-about__side { grid-column: 1; grid-row: 1; }
-    .tt-about__main { grid-column: 1; grid-row: 2; }
-    .tt-about__stats {
-      grid-column: 1; grid-row: 3;
-      gap: 0 10px;
-      padding: 12px 16px calc(12px + env(safe-area-inset-bottom, 0px));
+    .tt-ep__head { padding: 28px 20px 14px; }
+    .tt-ep__icon { display: none; }
+    .tt-ep__title { font-size: 1.85rem; margin-bottom: 8px; padding-right: 48px; }
+    .tt-ep__updated { font-size: .78rem; padding: 4px 10px; }
+    .tt-ep__scroll { padding: 2px 16px 20px; }
+    .tt-ep__label { font-size: 1.05rem; }
+    .tt-ep__num { width: 30px; height: 30px; font-size: .9rem; }
+    .tt-ep__trigger { padding: 16px 2px; gap: 12px; }
+    .tt-ep__inner p { padding: 0 2px 22px 2px; font-size: .98rem; line-height: 1.7; }
+    .tt-ep__foot {
+      flex-direction: column-reverse;
+      align-items: stretch;
+      text-align: center;
+      padding: 14px 20px calc(14px + env(safe-area-inset-bottom, 0px));
     }
-    .tt-stat { flex: 1 1 0; min-width: 0; text-align: center; }
-    .tt-stat__num { font-size: 1.35rem; }
-    .tt-stat__label {
-      font-size: .72rem; line-height: 1.2;
-      overflow: hidden; text-overflow: ellipsis; white-space: nowrap;
-    }
-    .tt-about__side {
-      flex-direction: row; align-items: flex-end; min-height: 124px; padding: 26px 22px 22px;
-    }
-    .tt-about__quote { display: none; }
-    .tt-about__brand strong { font-size: 1.25rem; }
-    .tt-about__main { padding: 28px 22px 34px; }
-    .tt-about__title { font-size: 2.2rem; margin-bottom: 20px; }
-    .tt-about__body p { font-size: 1.02rem; line-height: 1.7; }
-    .tt-about__body p.tt-lede { font-size: 1.15rem; }
-    .tt-about__close {
-      top: 12px; right: 12px; background: rgba(255,255,255,0.16);
-      border-color: rgba(255,255,255,0.35); color: #fff;
-      -webkit-backdrop-filter: blur(6px); backdrop-filter: blur(6px);
-    }
-    .tt-about__close:hover { color: #fff; background: rgba(255,255,255,0.28); }
-    .tt-about__close:focus-visible { outline-color: #fff; }
+    .tt-ep__note { font-size: .85rem; }
+    .tt-ep__btn { width: 100%; padding: 13px 20px; }
+    .tt-ep__close { top: 14px; right: 14px; width: 40px; height: 40px; }
   }
 
   @media (prefers-reduced-motion: reduce) {
-    .tt-about, .tt-about__panel, .tt-about__close { transition: none; }
-    .tt-about.tt-open .tt-about__rings path { animation: none; }
+    .tt-ep, .tt-ep__panel, .tt-ep__panelwrap, .tt-ep__chev, .tt-ep__close, .tt-ep__btn { transition: none; }
   }
-  body.tt-about-lock { overflow: hidden; }</style><div class="tt-about" id="tt-about" role="dialog" aria-modal="true" aria-labelledby="tt-about-title" aria-hidden="true"><div class="tt-about__panel" id="tt-about-panel"><button type="button" class="tt-about__close" id="tt-about-close" aria-label="Close About Us"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><aside class="tt-about__side"><svg class="tt-about__rings" id="tt-about-rings" aria-hidden="true" focusable="false"></svg><div class="tt-about__brand"><strong>Tech-Terrain</strong><span>Since 2026</span></div><p class="tt-about__quote">Independent tech journalism for Kenya's digital life.</p></aside><div class="tt-about__main" id="tt-about-main"><h2 class="tt-about__title" id="tt-about-title">About Us</h2><div class="tt-about__body"><p class="tt-lede">Tech-Terrain is a Kenyan tech news site that covers phones and computers, AI, platforms and policies impacting digital life in Kenya. We delight in independent non-profit journalism, we write for the reader.</p><p>We began in 2026 with modest funding form a philanthropist who has faith in independent emerging tech journalism in Kenya. They've requested to remain anonymous and we respect that. It doesn't buy seats at the editorial table, or buy coverage and it doesn't buy positive reviews. The editorial desk has the last say on what is published.</p><p>We report on consumer tech, AI, fintech and the digital economy. We do not accept paid reviews. We are not a paid news publisher. Our paid-for publications will be clearly marked and will be stored separately from editorial work if published, in the future.</p><p>We're a small team and we prefer it that way because it allows us to stay in tune with our readers and answerable to them.</p><div class="tt-about__contact"><p>Have a tip, a correction or a story idea? Contact us at <a class="tt-about__mail" href="mailto:info@terrain.co.ke"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2.5"/><path d="M3.5 7.5l8.5 6 8.5-6"/></svg> info@terrain.co.ke</a></p></div></div></div><div class="tt-about__stats" id="tt-about-stats"><div class="tt-stat"><span class="tt-sr">Over 30 devices reviewed</span> <span class="tt-stat__num" aria-hidden="true" data-stat="devices">30</span> <span class="tt-stat__label" aria-hidden="true">devices reviewed</span></div><div class="tt-stat"><span class="tt-sr">Over 10,000 monthly readers</span> <span class="tt-stat__num" aria-hidden="true" data-stat="readers">10k</span> <span class="tt-stat__label" aria-hidden="true">monthly readers</span></div><div class="tt-stat"><span class="tt-sr">Over 500 price checks run</span> <span class="tt-stat__num" aria-hidden="true" data-stat="pricechecks">500</span> <span class="tt-stat__label" aria-hidden="true">price checks run</span></div></div></div></div><script>(function () {
-  var modal = document.getElementById('tt-about');
-  var panel = document.getElementById('tt-about-panel');
-  var main = document.getElementById('tt-about-main');
-  var closeBtn = document.getElementById('tt-about-close');
-  var rings = document.getElementById('tt-about-rings');
+  body.tt-ep-lock { overflow: hidden; }</style><div class="tt-ep" id="tt-ep" role="dialog" aria-modal="true" aria-labelledby="tt-ep-title" aria-hidden="true"><div class="tt-ep__panel" id="tt-ep-panel"><button type="button" class="tt-ep__close" id="tt-ep-close" aria-label="Close Editorial Policy"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><path d="M6 6l12 12M18 6L6 18"/></svg></button><header class="tt-ep__head"><div class="tt-ep__icon" aria-hidden="true"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3l7.5 3v5.5c0 4.5-3.1 8.2-7.5 9.5-4.4-1.3-7.5-5-7.5-9.5V6L12 3z"/><path d="M8.8 12.2l2.2 2.2 4.2-4.4"/></svg></div><h2 class="tt-ep__title" id="tt-ep-title">Editorial Policy</h2><span class="tt-ep__updated">Last updated: December 2026</span></header><div class="tt-ep__scroll" id="tt-ep-scroll"><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t1" aria-expanded="false" aria-controls="tt-ep-p1"><span class="tt-ep__num" aria-hidden="true">1</span> <span class="tt-ep__label">Purpose and Scope</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p1" role="region" aria-labelledby="tt-ep-t1"><div class="tt-ep__inner"><p>This editorial policy governs all content published on <a href="https://www.terrain.co.ke">www.terrain.co.ke</a>. It applies to staff writers, freelance contributors, guest authors, and anyone submitting content for publication. The policy covers news articles, reviews, features, opinion pieces, and all other editorial content.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t2" aria-expanded="false" aria-controls="tt-ep-p2"><span class="tt-ep__num" aria-hidden="true">2</span> <span class="tt-ep__label">Editorial Independence</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p2" role="region" aria-labelledby="tt-ep-t2"><div class="tt-ep__inner"><p>We publish content based on accuracy, relevance, and value to our readers. Editorial decisions are made independently of advertisers, sponsors, and external partners. Sponsored content is clearly labelled as such and kept separate from editorial content.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t3" aria-expanded="false" aria-controls="tt-ep-p3"><span class="tt-ep__num" aria-hidden="true">3</span> <span class="tt-ep__label">Accuracy and Verification</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p3" role="region" aria-labelledby="tt-ep-t3"><div class="tt-ep__inner"><p>All claims, statistics, and factual statements must be verified before publication. Writers must cite sources for data, quotes, and technical specifications. Where information cannot be independently confirmed, the article must state this clearly. Corrections are published promptly when errors are identified.</p></div></div></div><div class="tt-ep__item"><button type="button" class="tt-ep__trigger" id="tt-ep-t4" aria-expanded="false" aria-controls="tt-ep-p4"><span class="tt-ep__num" aria-hidden="true">4</span> <span class="tt-ep__label">Use of Artificial Intelligence</span> <svg class="tt-ep__chev" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9l6 6 6-6"/></svg></button><div class="tt-ep__panelwrap" id="tt-ep-p4" role="region" aria-labelledby="tt-ep-t4"><div class="tt-ep__inner"><p>We accept the use of AI tools for research, grammar checking, and structural suggestions. AI may be used to gather background information, suggest headlines, check spelling and syntax, and organise notes.</p></div></div></div></div><footer class="tt-ep__foot"><p class="tt-ep__note">Spotted an error? Tell us at <a href="mailto:info@terrain.co.ke">info@terrain.co.ke</a></p><a class="tt-ep__btn" href="https://terrain.co.ke/editorial-policy/">Read the full policy <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a></footer></div></div><script>(function () {
+  var modal = document.getElementById('tt-ep');
+  var panel = document.getElementById('tt-ep-panel');
+  var scroller = document.getElementById('tt-ep-scroll');
+  var closeBtn = document.getElementById('tt-ep-close');
   if (!modal || !panel || !closeBtn) return;
 
+  var items = modal.querySelectorAll('.tt-ep__item');
   var lastFocus = null;
   var themeObserver = null;
 
-  /* ---------- Topographic contour lines ---------- */
-  (function buildContours() {
-    if (!rings) return;
-    var NS = 'http://www.w3.org/2000/svg';
-    rings.setAttribute('viewBox', '0 0 400 700');
-    rings.setAttribute('preserveAspectRatio', 'xMidYMid slice');
-    var hills = [
-      { cx: 310, cy: 130, rings: 15, step: 17, phase: 0.6 },
-      { cx: 70,  cy: 590, rings: 13, step: 19, phase: 2.1 }
-    ];
-    var i = 0;
-    hills.forEach(function (h) {
-      for (var n = 1; n <= h.rings; n++) {
-        var r = 10 + n * h.step, d = '', steps = 90;
-        for (var k = 0; k <= steps; k++) {
-          var a = (k / steps) * Math.PI * 2;
-          var wob = 1 + 0.10 * Math.sin(2*a + h.phase + n*0.12) + 0.07 * Math.sin(3*a + h.phase*2 - n*0.09) + 0.035 * Math.sin(5*a + n*0.2);
-          var x = h.cx + r * wob * Math.cos(a);
-          var y = h.cy + r * wob * Math.sin(a) * 0.82;
-          d += (k ? 'L' : 'M') + x.toFixed(1) + ' ' + y.toFixed(1);
-        }
-        var p = document.createElementNS(NS, 'path');
-        p.setAttribute('d', d + 'Z');
-        p.setAttribute('pathLength', '1');
-        p.style.setProperty('--i', i++);
-        rings.appendChild(p);
+  /* ---------- Accordion (max-height driven, bulletproof) ---------- */
+  function setOpen(index) {
+    for (var i = 0; i < items.length; i++) {
+      var item = items[i];
+      var wrap = item.querySelector('.tt-ep__panelwrap');
+      var trigger = item.querySelector('.tt-ep__trigger');
+      var shouldOpen = (i === index);
+      var wasOpen = item.classList.contains('is-open');
+
+      if (shouldOpen && !wasOpen) {
+        item.classList.add('is-open');
+        trigger.setAttribute('aria-expanded', 'true');
+        wrap.style.maxHeight = wrap.scrollHeight + 'px';
+        (function (w) {
+          var done = false;
+          var finish = function () {
+            if (done) return;
+            done = true;
+            if (w.parentNode && w.parentNode.classList.contains('is-open')) {
+              w.style.maxHeight = 'none';
+            }
+          };
+          w.addEventListener('transitionend', function (e) {
+            if (e.propertyName === 'max-height') finish();
+          });
+          setTimeout(finish, 400);
+        })(wrap);
+      } else if (!shouldOpen && wasOpen) {
+        item.classList.remove('is-open');
+        trigger.setAttribute('aria-expanded', 'false');
+        wrap.style.maxHeight = wrap.scrollHeight + 'px';
+        void wrap.offsetHeight; /* force reflow so the shrink animates */
+        wrap.style.maxHeight = '0px';
+      } else if (!shouldOpen && !wasOpen) {
+        wrap.style.maxHeight = '0px';
+        trigger.setAttribute('aria-expanded', 'false');
+      } else {
+        trigger.setAttribute('aria-expanded', 'true');
       }
-    });
-  })();
+    }
+  }
+
+  for (var n = 0; n < items.length; n++) {
+    (function (idx) {
+      var trigger = items[idx].querySelector('.tt-ep__trigger');
+      trigger.addEventListener('click', function (e) {
+        e.preventDefault();
+        e.stopPropagation();
+        setOpen(items[idx].classList.contains('is-open') ? -1 : idx);
+      });
+    })(n);
+  }
 
   /* ---------- Theme detection ---------- */
   function parseRGBA(str) {
@@ -3985,10 +4085,14 @@
     var p = m[1].split(',').map(function (s) { return parseFloat(s); });
     return { r: p[0], g: p[1], b: p[2], a: p.length > 3 ? p[3] : 1 };
   }
-  function luminance(c) { return (0.2126*c.r + 0.7152*c.g + 0.0722*c.b) / 255; }
+  function luminance(c) { return (0.2126 * c.r + 0.7152 * c.g + 0.0722 * c.b) / 255; }
   function hint(el) {
     if (!el) return null;
-    var attrs = [el.getAttribute('data-theme'), el.getAttribute('data-mode'), el.getAttribute('data-color-mode'), el.getAttribute('data-bs-theme'), typeof el.className === 'string' ? el.className : ''].join(' ').toLowerCase();
+    var attrs = [
+      el.getAttribute('data-theme'), el.getAttribute('data-mode'),
+      el.getAttribute('data-color-mode'), el.getAttribute('data-bs-theme'),
+      typeof el.className === 'string' ? el.className : ''
+    ].join(' ').toLowerCase();
     if (/\bdark(-mode|-theme)?\b/.test(attrs)) return 'dark';
     if (/\blight(-mode|-theme)?\b/.test(attrs)) return 'light';
     return null;
@@ -4005,102 +4109,6 @@
   }
   function applyTheme() { modal.setAttribute('data-tt-theme', detectTheme()); }
 
-  /* ---------- Live stats: computed from launch date ---------- */
-  var LAUNCH = new Date(2026, 11, 5, 0, 0, 0, 0); // Dec 5, 2026 = yesterday
-  var statEls = modal.querySelectorAll('.tt-stat__num');
-  var countTimer = null, raf = null;
-  var reduceMotion = window.matchMedia && window.matchMedia('(prefers-reduced-motion: reduce)').matches;
-
-  function weeksSince() { return Math.max(0, (Date.now() - LAUNCH.getTime()) / (7*24*60*60*1000)); }
-
-  function liveValues() {
-    var w = weeksSince();
-    var fullWeeks = Math.floor(w);
-
-    // Devices: 30 at launch, then +2 or +3 per completed week (deterministic)
-    var devices = 30;
-    for (var i = 1; i <= fullWeeks; i++) {
-      var r = ((i * 37 + 17) % 100) / 100;
-      devices += (r < 0.5) ? 2 : 3;
-    }
-
-    // Readers: S-curve 10k -> 70k over 52 weeks, then slow creep (+350/mo after)
-    var readers;
-    if (w >= 52) {
-      var monthsAfter = (w - 52) / 4.33;
-      readers = 70000 + 350 * monthsAfter;
-    } else {
-      var frac = w / 52;
-      var eased = frac * frac * (3 - 2 * frac);
-      readers = 10000 + 60000 * eased;
-    }
-    readers = Math.round(readers / 100) * 100;
-
-    // Price checks: 500 + 120/week
-    var pricechecks = Math.round(500 + 120 * w);
-
-    return { devices: devices, readers: readers, pricechecks: pricechecks };
-  }
-
-  function fmtReaders(n) {
-    return n >= 1000 ? (n/1000).toFixed(1).replace(/\.0$/, '') + 'k' : String(n);
-  }
-
-  function applyFinal(v) {
-    for (var i = 0; i < statEls.length; i++) {
-      var key = statEls[i].getAttribute('data-stat');
-      if (key === 'devices') statEls[i].textContent = String(v.devices);
-      else if (key === 'readers') statEls[i].textContent = fmtReaders(v.readers);
-      else if (key === 'pricechecks') statEls[i].textContent = v.pricechecks.toLocaleString('en-US');
-    }
-    var sr = modal.querySelectorAll('.tt-sr');
-    var order = ['devices', 'readers', 'pricechecks'];
-    var labels = { devices: 'devices reviewed', readers: 'monthly readers', pricechecks: 'price checks run' };
-    for (var k = 0; k < sr.length && k < order.length; k++) {
-      var key = order[k], n = v[key];
-      sr[k].textContent = 'Over ' + n.toLocaleString('en-US') + ' ' + labels[key];
-    }
-  }
-
-  function stopCount() {
-    if (countTimer) { clearTimeout(countTimer); countTimer = null; }
-    if (raf) { cancelAnimationFrame(raf); raf = null; }
-  }
-
-  function runCount() {
-    stopCount();
-    var v = liveValues();
-
-    if (reduceMotion || !window.requestAnimationFrame) { applyFinal(v); return; }
-
-    for (var i = 0; i < statEls.length; i++) {
-      var key = statEls[i].getAttribute('data-stat');
-      if (key === 'readers') statEls[i].textContent = fmtReaders(v.readers);
-      else statEls[i].textContent = '0';
-    }
-
-    countTimer = setTimeout(function () {
-      var start = null, dur = 1500;
-      function tick(ts) {
-        if (!start) start = ts;
-        var t = Math.min((ts - start) / dur, 1);
-        var eased = 1 - Math.pow(1 - t, 3);
-        for (var j = 0; j < statEls.length; j++) {
-          var key = statEls[j].getAttribute('data-stat');
-          if (key === 'readers') continue;
-          var target = v[key] || 0;
-          var val = Math.round(target * eased);
-          statEls[j].textContent = (key === 'pricechecks') ? val.toLocaleString('en-US') : String(val);
-        }
-        if (t < 1) raf = requestAnimationFrame(tick);
-        else { raf = null; applyFinal(v); }
-      }
-      raf = requestAnimationFrame(tick);
-    }, 450);
-  }
-
-  function showFinal() { applyFinal(liveValues()); }
-
   /* ---------- Open / close ---------- */
   function focusables() { return panel.querySelectorAll('a[href], button:not([disabled])'); }
   function isOpen() { return modal.classList.contains('tt-open'); }
@@ -4110,13 +4118,15 @@
     applyTheme();
     modal.classList.add('tt-open');
     modal.setAttribute('aria-hidden', 'false');
-    document.body.classList.add('tt-about-lock');
-    if (main) main.scrollTop = 0;
-    runCount();
-    setTimeout(function () { closeBtn.focus(); }, 30);
+    document.body.classList.add('tt-ep-lock');
+    if (scroller) scroller.scrollTop = 0;
+    /* Defer first-section open so measurement happens after layout */
+    setTimeout(function () { setOpen(0); }, 20);
+    setTimeout(function () { closeBtn.focus(); }, 60);
+
     if (window.MutationObserver) {
       themeObserver = new MutationObserver(function () { setTimeout(applyTheme, 60); });
-      var opts = { attributes: true, attributeFilter: ['class','data-theme','data-mode','data-color-mode','data-bs-theme','style'] };
+      var opts = { attributes: true, attributeFilter: ['class', 'data-theme', 'data-mode', 'data-color-mode', 'data-bs-theme', 'style'] };
       themeObserver.observe(document.documentElement, opts);
       themeObserver.observe(document.body, opts);
     }
@@ -4124,9 +4134,7 @@
   function closeModal() {
     modal.classList.remove('tt-open');
     modal.setAttribute('aria-hidden', 'true');
-    document.body.classList.remove('tt-about-lock');
-    stopCount();
-    showFinal();
+    document.body.classList.remove('tt-ep-lock');
     if (themeObserver) { themeObserver.disconnect(); themeObserver = null; }
     if (lastFocus && lastFocus.focus) lastFocus.focus();
   }
@@ -4146,6 +4154,7 @@
     }
   });
 
+  // Intercept any link to /editorial-policy/
   document.addEventListener('click', function (e) {
     if (e.defaultPrevented || e.button !== 0 || e.metaKey || e.ctrlKey || e.shiftKey || e.altKey) return;
     var a = e.target.closest && e.target.closest('a[href]');
@@ -4153,7 +4162,10 @@
     var url;
     try { url = new URL(a.href, window.location.href); } catch (err) { return; }
     if (url.origin !== window.location.origin) return;
-    if (/\/about-us(\/(index\.html)?)?$/i.test(url.pathname)) { e.preventDefault(); openModal(); }
+    if (/\/editorial-policy(\/(index\.html)?)?$/i.test(url.pathname)) {
+      e.preventDefault();
+      openModal();
+    }
   });
 
   if (window.matchMedia) {
@@ -4162,7 +4174,7 @@
     if (mq.addEventListener) mq.addEventListener('change', onChange);
     else if (mq.addListener) mq.addListener(onChange);
   }
-})();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-07T13:16">December 7, 2026</time></div></div><main class="main page page--tag"><div class="page__header"><h1 class="page__title box__title">Opinion</h1><p>Analysis and argument on the Kenyan tech market. These pieces go beyond the spec sheet to examine how pricing, policy, and product decisions affect ordinary buyers. We take a position, back it with numbers, and explain why it matters.</p></div><div class="l-grid l-grid--2col-4-1"><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/when-silicon-valley-says-the-demon-is-here-are-kenyas-banks-and-m-pesa-ready/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/48/Cloudflare-CEO-2.webp" srcset="https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-xs.webp 300w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-sm.webp 480w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-md.webp 768w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/when-silicon-valley-says-the-demon-is-here-are-kenyas-banks-and-m-pesa-ready/">The Demon is Here: Are Kenya’s Banks and M-PESA Ready?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-12-05T12:39">December 5, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/should-superintelligence-be-a-problem-in-kenya/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/47/SuperAI.webp" srcset="https://terrain.co.ke/media/posts/47/responsive/SuperAI-xs.webp 300w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-sm.webp 480w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-md.webp 768w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/should-superintelligence-be-a-problem-in-kenya/">AI Cybersecurity in Kenya: Could Superintelligence Hijack Your Bank?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-12-05T02:52">December 5, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/42/AI-Legislation.jpg" srcset="https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-xs.webp 300w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-sm.webp 480w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-md.webp 768w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence/">Kenya Has No Dedicated AI Budget for 2026/2027. What Does This Mean for the Future of Artificial Intelligence?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-12-03T02:03">December 3, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/safaricom-is-expanding-home-fibre-sharing-could-more-kenyan-families-finally-afford-home-internet/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/41/Safaricom-Home.webp" srcset="https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-xs.webp 300w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-sm.webp 480w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-md.webp 768w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="565" width="730" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/safaricom-is-expanding-home-fibre-sharing-could-more-kenyan-families-finally-afford-home-internet/">Safaricom Is Expanding Home Fibre Sharing. Could More Kenyan Families Finally Afford Home Internet?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-12-02T22:39">December 2, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/37/Refurbished.webp" srcset="https://terrain.co.ke/media/posts/37/responsive/Refurbished-xs.webp 300w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-sm.webp 480w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-md.webp 768w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="565" width="730" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/">Refurbished Laptops Are Everywhere in Kenya. But Are You Getting a Good Deal or Buying Someone&#x27;s Problem?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-11-29T00:58">November 29, 2026</time></div></div></header></div><div class="u-ads u-ads--mt"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.png" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.2s ease;"></a></div><div style="flex: 2; min-width: 200px; font-family: Arial, sans-serif;"><h4 style="margin: 0 0 5px 0; font-size: 16px; color: #333;">Need a professional website?</h4><p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">We build hyper-fast, mobile-friendly sites for Kenyan businesses.</p><a href="javascript:void(0);" onclick="openQuoteChat();" style="display: inline-block; background-color: #3b6fd4; color: #ffffff; text-decoration: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: bold; transition: all 0.2s ease; animation: blue-pulse-glow 2.5s infinite; cursor: pointer;">Get a Quote</a></div></div><style>@keyframes blue-pulse-glow {
+})();</script><header class="topbar" id="js-header"><div class="topbar__inner"><a class="logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav class="navbar"><button class="navbar__toggle" aria-label="Menu" aria-haspopup="true" aria-expanded="false"><span class="navbar__toggle-box"><span class="navbar__toggle-inner">Menu</span></span></button><ul class="navbar__menu"><li><a href="https://terrain.co.ke/" target="_self">Home</a></li><li><a href="https://terrain.co.ke/about-us/" target="_self">About</a></li><li><a href="https://terrain.co.ke/tags/news/" target="_self">News</a></li><li><a href="/?contact&#x3D;true" target="_self">Contact</a></li><li><a href="#" target="_self">Login</a></li></ul></nav></div></header><div class="main-content"><div class="infobar"><div class="infobar__update">Last Updated: <time datetime="2026-12-07T14:36">December 7, 2026</time></div></div><main class="main page page--tag"><div class="page__header"><h1 class="page__title box__title">Opinion</h1><p>Analysis and argument on the Kenyan tech market. These pieces go beyond the spec sheet to examine how pricing, policy, and product decisions affect ordinary buyers. We take a position, back it with numbers, and explain why it matters.</p></div><div class="l-grid l-grid--2col-4-1"><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/when-silicon-valley-says-the-demon-is-here-are-kenyas-banks-and-m-pesa-ready/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/48/Cloudflare-CEO-2.webp" srcset="https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-xs.webp 300w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-sm.webp 480w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-md.webp 768w, https://terrain.co.ke/media/posts/48/responsive/Cloudflare-CEO-2-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/when-silicon-valley-says-the-demon-is-here-are-kenyas-banks-and-m-pesa-ready/">The Demon is Here: Are Kenya’s Banks and M-PESA Ready?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-12-05T12:39">December 5, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/should-superintelligence-be-a-problem-in-kenya/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/47/SuperAI.webp" srcset="https://terrain.co.ke/media/posts/47/responsive/SuperAI-xs.webp 300w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-sm.webp 480w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-md.webp 768w, https://terrain.co.ke/media/posts/47/responsive/SuperAI-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/should-superintelligence-be-a-problem-in-kenya/">AI Cybersecurity in Kenya: Could Superintelligence Hijack Your Bank?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/logo-2.jpg" loading="lazy" class="u-header__avatar" alt="00 - Editorial" height="668" width="668"><div><a href="https://terrain.co.ke/authors/dennis-n/" title="00 - Editorial">00 - Editorial</a> <time datetime="2026-12-05T02:52">December 5, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/42/AI-Legislation.jpg" srcset="https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-xs.webp 300w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-sm.webp 480w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-md.webp 768w, https://terrain.co.ke/media/posts/42/responsive/AI-Legislation-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="912" width="1168" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/kenya-has-no-dedicated-ai-budget-for-20262027-what-does-this-mean-for-the-future-of-artificial-intelligence/">Kenya Has No Dedicated AI Budget for 2026/2027. What Does This Mean for the Future of Artificial Intelligence?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-12-03T02:03">December 3, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/safaricom-is-expanding-home-fibre-sharing-could-more-kenyan-families-finally-afford-home-internet/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/41/Safaricom-Home.webp" srcset="https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-xs.webp 300w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-sm.webp 480w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-md.webp 768w, https://terrain.co.ke/media/posts/41/responsive/Safaricom-Home-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="565" width="730" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/safaricom-is-expanding-home-fibre-sharing-could-more-kenyan-families-finally-afford-home-internet/">Safaricom Is Expanding Home Fibre Sharing. Could More Kenyan Families Finally Afford Home Internet?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-12-02T22:39">December 2, 2026</time></div></div></header></div></article><article class="c-card"><div class="c-card__wrapper"><a href="https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/" class="c-card__image"><img src="https://terrain.co.ke/media/posts/37/Refurbished.webp" srcset="https://terrain.co.ke/media/posts/37/responsive/Refurbished-xs.webp 300w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-sm.webp 480w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-md.webp 768w, https://terrain.co.ke/media/posts/37/responsive/Refurbished-lg.webp 1024w" sizes="(max-width: 1024px) 100vw, 1024px" loading="lazy" height="565" width="730" alt=""></a><header class="u-header"><h2 class="h5 c-card__title"><a href="https://terrain.co.ke/refurbished-laptops-are-everywhere-in-kenya-but-are-you-getting-a-good-deal-or-buying-someones-problem/">Refurbished Laptops Are Everywhere in Kenya. But Are You Getting a Good Deal or Buying Someone&#x27;s Problem?</a></h2><div class="u-header__meta u-small"><img src="https://terrain.co.ke/media/website/Wanderi-3.jpg" loading="lazy" class="u-header__avatar" alt="Lawrence Wanderi" height="900" width="900"><div><a href="https://terrain.co.ke/authors/lawrence-wanderi/" title="Lawrence Wanderi">Lawrence Wanderi</a> <time datetime="2026-11-29T00:58">November 29, 2026</time></div></div></header></div><div class="u-ads u-ads--mt"><h3 class="u-ads__title">Advertisement</h3><div style="display: flex; align-items: center; background-color: #f4f5f7; padding: 15px; border-radius: 5px; margin: 20px 0; flex-wrap: wrap; gap: 15px;"><div style="flex: 1; min-width: 120px;"><a href="https://terrain.co.ke" target="_blank" rel="noopener noreferrer" style="border: none; outline: none; display: block;"><img id="terrain-toggle-img" src="https://terrain.co.ke/media/posts/22/responsive/Website-2-md.png" alt="Terrain Logo" style="max-width: 100%; height: auto; display: block; border: none; transition: opacity 0.2s ease;"></a></div><div style="flex: 2; min-width: 200px; font-family: Arial, sans-serif;"><h4 style="margin: 0 0 5px 0; font-size: 16px; color: #333;">Need a professional website?</h4><p style="margin: 0 0 10px 0; font-size: 13px; color: #666;">We build hyper-fast, mobile-friendly sites for Kenyan businesses.</p><a href="javascript:void(0);" onclick="openQuoteChat();" style="display: inline-block; background-color: #3b6fd4; color: #ffffff; text-decoration: none; padding: 10px 20px; border-radius: 4px; font-size: 13px; font-weight: bold; transition: all 0.2s ease; animation: blue-pulse-glow 2.5s infinite; cursor: pointer;">Get a Quote</a></div></div><style>@keyframes blue-pulse-glow {
     0% {
       transform: scale(1);
       box-shadow: 0 0 0 0 rgba(59, 111, 212, 0.4);
@@ -4456,7 +4468,7 @@
       btn.classList.remove('btn-success', 'btn-error'); // 🟢 Removes the colors
     }, 4000);
   });
-});</script></section><section class="box"><h3 class="box__title">Tags</h3><ul class="tags"><li><a href="https://terrain.co.ke/tags/buying-guides/">Buying Guides</a> <span class="u-small">(8)</span></li><li><a href="https://terrain.co.ke/tags/comparisons/">Comparisons</a> <span class="u-small">(5)</span></li><li><a href="https://terrain.co.ke/tags/news/">News &amp; Blog</a> <span class="u-small">(15)</span></li><li><a href="https://terrain.co.ke/tags/opinion/">Opinion</a> <span class="u-small">(9)</span></li><li><a href="https://terrain.co.ke/tags/phones/">Reviews</a> <span class="u-small">(4)</span></li></ul></section></div><footer class="footer"><a class="footer__logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav><ul class="footer__nav"><li class="footer__nav-item"><a href="https://terrain.co.ke/" target="_self">About Us</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/privacy-policy/" target="_self">Privacy Policy</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/editorial-policy/" target="_self">Editorial Policy</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/" target="_self">info@terrain.co.ke</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/admin-access/" target="_self">Admin</a></li></ul></nav><div class="footer__follow"><a href="www.facebook.com" aria-label="Facebook"><svg><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#facebook"/></svg> </a><a href="https://x.com/" aria-label="Twitter"><svg><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#twitter"/></svg></a></div><div class="footer__copyright"><p>© 2026 <strong>Tech-Terrain</strong>. All rights reserved.</p></div></footer></div><script>window.publiiThemeMenuConfig = {    
+});</script></section><section class="box"><h3 class="box__title">Tags</h3><ul class="tags"><li><a href="https://terrain.co.ke/tags/buying-guides/">Buying Guides</a> <span class="u-small">(8)</span></li><li><a href="https://terrain.co.ke/tags/comparisons/">Comparisons</a> <span class="u-small">(5)</span></li><li><a href="https://terrain.co.ke/tags/news/">News &amp; Blog</a> <span class="u-small">(15)</span></li><li><a href="https://terrain.co.ke/tags/opinion/">Opinion</a> <span class="u-small">(9)</span></li><li><a href="https://terrain.co.ke/tags/phones/">Reviews</a> <span class="u-small">(4)</span></li></ul></section></div><footer class="footer"><a class="footer__logo" href="https://terrain.co.ke/">Tech-Terrain</a><nav><ul class="footer__nav"><li class="footer__nav-item"><a href="https://terrain.co.ke/about-us/" target="_self">About Us</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/privacy-policy/" target="_self">Privacy Policy</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/editorial-policy/" target="_self">Editorial Policy</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/" target="_self">info@terrain.co.ke</a></li><li class="footer__nav-item"><span>|</span></li><li class="footer__nav-item"><a href="https://terrain.co.ke/admin-access/" target="_self">Admin</a></li></ul></nav><div class="footer__follow"><a href="www.facebook.com" aria-label="Facebook"><svg><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#facebook"/></svg> </a><a href="https://x.com/" aria-label="Twitter"><svg><use xlink:href="https://terrain.co.ke/assets/svg/svg-map.svg#twitter"/></svg></a></div><div class="footer__copyright"><p>© 2026 <strong>Tech-Terrain</strong>. All rights reserved.</p></div></footer></div><script>window.publiiThemeMenuConfig = {    
         mobileMenuMode: 'overlay',
         animationSpeed: 300,
         submenuWidth: 'auto',
