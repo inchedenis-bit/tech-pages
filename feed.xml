@@ -3,13 +3,18 @@
     <title>Tech-Terrain</title>
     <link href="https://terrain.co.ke/feed.xml" rel="self" />
     <link href="https://terrain.co.ke" />
+<<<<<<< HEAD
     <updated>2026-12-09T23:10:26+03:00</updated>
+=======
+    <updated>2026-12-07T23:46:52+03:00</updated>
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
     <author>
         <name>00 - Editorial</name>
     </author>
     <id>https://terrain.co.ke</id>
 
     <entry>
+<<<<<<< HEAD
         <title>Itel Enters Kenya&#x27;s Portable Solar Market: A Better Backup Option?</title>
         <author>
             <name>Lawrence Wanderi</name>
@@ -24,133 +29,7 @@
                 <![CDATA[
                         <img src="https://terrain.co.ke/media/posts/64/Itel-Solar-System.webp" alt="" />
                     TL;DR: Itel Energy has launched two portable solar stations in Kenya: Power Go (100,000mAh, for phones, laptops, routers, and lights) and Power Tank (1KWh, 500W output, for TVs, fans, and more). Solar charging cuts reliance on petrol and sockets, and for small loads they beat&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/64/Itel-Solar-System.webp" class="type:primaryImage" alt="" /></p>
-                <p class="msg msg--info"><strong>TL;DR:</strong> Itel Energy has launched two portable solar stations in Kenya: Power Go (100,000mAh, for phones, laptops, routers, and lights) and Power Tank (1KWh, 500W output, for TVs, fans, and more). Solar charging cuts reliance on petrol and sockets, and for small loads they beat generators on fumes, fuel, and portability, though they cannot replace high-power backup systems. Itel has over 100 distributors and 7 service centers. Buyers should confirm wattage, capacity, charging time, warranty, and whether panels are included before buying.</p>
-<p class="dropcap">Power outages have become a common phenomenon in Kenya. The bad news is that power cuts or blackouts affect work, study, and businesses, more so, if the issue lasts for many hours. Thankfully, Itel Energy has now entered Kenya’s portable solar market with 2 battery-powered stations known as Power Tank and Power Go. With this launch, buyers now have another choice alongside the conventional power banks, fixed inverter systems and petrol generators.</p>
-<p>That said, most people still ask: Is portable solar really a better choice? The answer to that question depends on what you need to keep running, how long the outages last and what you can actually afford. The following are 4 things that Kenyan buyers need to know before choosing one.</p>
-<h3>1. Two Models, Different Jobs</h3>
-<p>Power Go is the smaller option. It is designed for laptops, phones, Wi-Fi routers, CCTV cameras and LED lights. Notably, it has a 100000mAh battery and accepts up to 100W of solar input. Locally, this product is listed as a 320Wh unit. Despite this, buyers need to confirm the exact model and output rating with sellers before going ahead to purchase it.</p>
-<p>On the other hand, Power Tank is designed for bigger needs. It comes with a 1KWh battery, a 500W AC output and supports up to 400W of solar charging. The model can run a television, router, fan, LED lights and a laptop together, as long as their combined power demand is below 500W. Its runtime depends largely on what is connected and how much electricity each device uses.</p>
-<h3>2. Solar Charging Is the Big Advantage</h3>
-<p>With compatible solar panels, it is possible to recharge both stations. This greatly helps to reduce reliance on petrol or wall sockets. As such, homes, small shops and remote workers that need internet during outages can readily take advantage of them.</p>
-<p>Kenya already has a sizable solar market. The Energy and Petroleum Regulatory Authority reported 587.43MW of installed solar capacity by June 2026, including utility-scale, captive and off-grid systems. Separately, the World Bank's 2026 off-grid solar report recorded about 2.4 million off-grid solar product sales in Kenya in 2025.</p>
-<p>Before buying any of these battery-powered stations, check whether a solar panel is included in the package. The stated 100W and 400W figures are maximum solar input, not a promise that the battery will recharge at that speed all day. Sunlight, panel size, weather and charging losses affect the time required.</p>
-<h3>3. It May Beat a Generator for Small Loads</h3>
-<p>Unlike a petrol generator, a battery station does not produce exhaust fumes whenever it is in use. Also, it helps avoid scenarios where one needs to buy fuel. On top of this, the battery station is very portable. Compared with a fixed inverter installation, the battery station is easy to set up and does not need household wiring changes for basic use.</p>
-<p>Despite having all those amazing features, it cannot replace every backup system. For instance, if you have appliances that draw too much power, you’ll need to have a backup system. However, for those devices that use little power, a battery station is a good option.</p>
-<h3>4. Check the Cost and Your Real Needs</h3>
-<p>Itel Energy says that it has more than 100 distributors in over 20 towns and 7 service centers including Nairobi, Mombasa, Kiambu, Nakuru, Meru, Uasin Gishu and Kisumu. With that network in place, access and after-sales support will no longer be an issue. However, buyers need to confirm the following</p>
-<ul>
-<li>Warranty terms</li>
-<li>Repair arrangements</li>
-<li>Replacement battery availability</li>
-</ul>
-<p>Before you go ahead and buy a battery-powered station from Itel Energy, list the devices that you want to power. Also, check their wattage and estimate how long you'll need them running. If possible, ask the station’s continuous output, usable battery capacity, charging time and whether solar panels and cables are included. Compare the full package price with competing portable stations and a properly sized inverter. Once you do this, you’ll be able to make a wise decision on whether to purchase the solar-powered station from Itel Energy or consider other better alternatives.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Is the MacBook Neo Finally Worth It at KES 99,000?</title>
-        <author>
-            <name>Lawrence Wanderi</name>
-        </author>
-        <link href="https://terrain.co.ke/is-the-macbook-neo-finally-worth-it-at-kes-99000/"/>
-        <id>https://terrain.co.ke/is-the-macbook-neo-finally-worth-it-at-kes-99000/</id>
-        <media:content url="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" medium="image" />
-            <category term="Opinion"/>
-            <category term="News &amp; Blog"/>
-
-        <updated>2026-12-09T12:58:23+03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" alt="" />
-                    TL;DR: The MacBook Neo is now KSh 99,000 (256GB) and KSh 113,000 (512GB), down from about KSh 130,000. Before buying, check whether 8GB non-upgradeable RAM and 256GB storage fit your work, confirm your essential apps run on macOS, and weigh the missing backlit keyboard and&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" class="type:primaryImage" alt="" /></p>
-                <p class="msg msg--info"><strong>TL;DR:</strong> The MacBook Neo is now KSh 99,000 (256GB) and KSh 113,000 (512GB), down from about KSh 130,000. Before buying, check whether 8GB non-upgradeable RAM and 256GB storage fit your work, confirm your essential apps run on macOS, and weigh the missing backlit keyboard and Touch ID. A Windows laptop may offer more hardware for the same money, and the MacBook Air is better if you can spend more.</p>
-<p class="dropcap">The moment Apple’s MacBook Neo arrived in Kenya, it was retailing at around KSh 130,000. That price was way too high for a number of customers. However, that is no longer the case. A Black November offer brought the 256GB model down to KSh 99,000. Its 512GB counterpart was going for KSh 113,000. Although the price of MacBook Neo has finally reached KSh 99, 000, there are a number of considerations that you should make before purchasing this model. Some of the considerations worth making include:</p>
-<h3>1. Will 8GB of Memory handle your Daily Work?</h3>
-<p>This is one of the biggest questions most users should ask themselves. The MacBook Neo comes with 8GB of unified memory. Unfortunately, you cannot upgrade it. If you are fond of using Google Docs, Microsoft Office, online research, and video calls, this kind of RAM can handle your work comfortably. However, if you regularly open dozens of browser tabs while running demanding applications, chances are that you’ll experience slowdowns.</p>
-<h3>2. Is 256GB Enough Storage for Your Files?</h3>
-<p>The other consideration worth making is checking if the 256GB fits your storage needs. For instance, if you normally use the laptop to store files that contain office documents or assignments, that storage is enough for you. Also, if you use the laptop for browsing and everyday applications, be assured that the MacBook Neo will meet your needs.</p>
-<p>However, videos, software, and large work projects can end up filling up that space fast. For that reason, you might need to have an external drive or cloud storage. If you take that route, be assured that you’ll need to part with some money. Suppose you expect to keep many files in your laptop, consider spending KSh 14,000 more, and you’ll get the 512GB model.</p>
-<h3>3. Will Your Favorite Applications Work on macOS?</h3>
-<p>One of the worst mistakes that you can make is assuming that every Windows application has a Mac equivalent. Some university courses, accounting systems, engineering tools, and specialized workplace software need certain Windows programs. Therefore, before buying the MacBook Neo that goes for KSh 99,000, check with your school or employer first. In the event your essential applications are compatible with macOS, the Neo becomes an attractive choice.</p>
-<h3>4. Are You Comfortable With Its Everyday Limitations?</h3>
-<p>The MacBook Neo comes with 2 USB-C ports, which offer different transfer speeds. Additionally, the model lacks a backlit keyboard, which is very important for those who work at night. The 256GB version also does not come with Touch ID. To some people, these might seem like small details. However, they can actually affect everyday convenience.</p>
-<h3>5. Would a Windows Laptop or MacBook Air Be Better?</h3>
-<p>Currently, the MacBook Neo that has a storage of 256GB goes for KSh 99,000. Thankfully, this is not the only option available in the market. Besides the MacBook Neo (256GB model), there are other models that use the Windows operating system. If you choose the latter, you’re likely to get a model that offers 16GB of memory and larger storage. Also, you’re likely to get more hardware for your money. Suppose you are capable of digging deeper into your pocket, go for the MacBook Air, as it has better performance and memory for demanding tasks.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
-        <title>Kenya Just Graduated Its First AI Cohort. Now What?</title>
-        <author>
-            <name>Lawrence Wanderi</name>
-        </author>
-        <link href="https://terrain.co.ke/kenya-just-graduated-its-first-ai-cohort-now-what/"/>
-        <id>https://terrain.co.ke/kenya-just-graduated-its-first-ai-cohort-now-what/</id>
-        <media:content url="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" medium="image" />
-            <category term="News &amp; Blog"/>
-
-        <updated>2026-12-09T12:51:26+03:00</updated>
-            <summary type="html">
-                <![CDATA[
-                        <img src="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" alt="" />
-                    TL;DR: Kenya graduated 1,239 public servants from its first UNESCO-Oxford AI course, with a second cohort targeting 9,000 more and a goal of 20,000 trained by 2027. The article says the next steps are turning training into better services with human review of AI output,&hellip;
-                ]]>
-            </summary>
-        <content type="html">
-            <![CDATA[
-                    <p><img src="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" class="type:primaryImage" alt="" /></p>
-                <p class="msg msg--info"><strong>TL;DR:</strong> Kenya graduated 1,239 public servants from its first UNESCO-Oxford AI course, with a second cohort targeting 9,000 more and a goal of 20,000 trained by 2027. The article says the next steps are turning training into better services with human review of AI output, expanding beyond Nairobi to counties, and pairing skills with rules and public trust. It calls for published data on completion and results so taxpayers can judge the investment.</p>
-<p class="dropcap">Kenya wants to become an artificial intelligence (AI) hub. To put this into perspective, on October 8, 2026, 1,239 public servants graduated from the first UNESCO-Oxford course on AI and Digital Transformation in Government, delivered with the Kenya School of Government (KSG).</p>
-<p>This is not a mean achievement. However, graduating is only the start. The biggest test is whether these officers will be able to use the knowledge gained to improve public services, protect citizens’ data and help Kenya adopt AI responsibly. Following that graduation, these are the things that ought to happen next.</p>
-<h3>1. Turning Training into Better Public Services</h3>
-<p>The first cohort attracted 2,730 learners. As we mentioned above, 1,239 managed to complete the AI course and graduate. This represents 45% of the initial group. Although those who graduated got certificates, it does not make them AI engineers automatically. Basically, this course is primarily about understanding AI, governance and its responsible use in everyday government work.</p>
-<p>Notably, the course covered AI ethics, data governance and human-centered digital transformation. These are very important skills for officers who help with designing public policies, managing information or delivering different services.</p>
-<p>For instance, trained officers could help certain departments assess where AI might help with the following activities</p>
-<ul>
-<li>Reduce paperwork</li>
-<li>Summarize documents</li>
-<li>Improve how citizens access information</li>
-</ul>
-<p>That said, AI ought to support public servants and not replace their judgement. Output needs human review, more so when decisions affect access to healthcare, licenses, education or public benefits.</p>
-<p>The graduation also coincided with the launch of KSG's e-Learning and Information Technology Institute (eLITI). It is intended to expand digital learning, research and professional development for public servants. The next step is to connect training to real work: departments should identify suitable tasks, set clear rules and measure whether services become faster, more accessible and accurate.</p>
-<h3>2. Take AI Skills Beyond Nairobi</h3>
-<p>UNESCO and KSG launched a second cohort on October 21, targeting another 9,000 public servants at national and county levels. At the time of the announcement, 2,380 had enrolled.</p>
-<p>DigiKen, the programme behind the training, is using 15 Digital Innovation Hubs across 12 counties to support outreach and encourage county officers to participate. Its wider goal is to strengthen digital and AI skills among 20,000 public servants by 2027.</p>
-<p>This really matters because digital transformation cannot be limited to ministries in Nairobi. It needs to go beyond Nairobi and reach other counties within Kenya. After all, county governments handle services that affect residents directly, including health, agriculture, licensing and local administration. Officers need to understand both the opportunities and risks before introducing AI into these areas.</p>
-<p>However, training numbers alone do not prove that AI is being used effectively. Government should publish clear information on course completion, practical projects, staff trained by county and improvements delivered. With this information at hand, taxpayers can now see if the investment made is making any difference or not.</p>
-<h3>3. Build Skills, Rules and Public Trust Together</h3>
-<p>Kenya’s National AI Strategy 2025–2030 sets out ambitions around</p>
-<ul style="list-style-type: circle;">
-<li>AI infrastructure</li>
-<li>data and governance</li>
-<li>research</li>
-<li>innovation</li>
-<li>Commercialization.</li>
-</ul>
-<p>Additionally, this strategy recognizes the need to develop local talent and support responsible use. However, public servants cannot do this alone. Universities, technical colleges, businesses and community training programmes must help more Kenyans build practical skills in areas such as</p>
-<ul>
-<li>Data analysis,</li>
-<li>Software development,</li>
-<li>Cybersecurity</li>
-<li>Artificial Intelligence.</li>
-</ul>
-<p>Small businesses also need guidance on using AI tools safely and productively. The other thing that matters a lot is trust. To enhance trust. public institutions must protect personal information, check AI-generated answers and explain when automated tools influence decisions. Kenya's Data Protection Act already applies to personal data used in AI systems. As a result, training should include privacy, bias, transparency and accountability, not just how to operate new tools.</p>
-<p>Truly, Kenya’s first AI cohort has created a useful foundation. Now, the country must show what graduates can do with their skills. If training leads to better services, stronger safeguards and more local innovation, the achievement will mean much more than a graduation ceremony.</p>
-            ]]>
-        </content>
-    </entry>
-    <entry>
+=======
         <title>The Real Cost of Free Apps in Kenya</title>
         <author>
             <name>Ben Owino</name>
@@ -259,6 +138,401 @@
 <p>The future farmer in Kenya is not a peasant with a jembe. She’s a technician who uses AI for advice yet falls back on her own hands and judgment to execute. The AI is the advisor but the farmer is the boss.</p>
 <h3>The Real Lesson</h3>
 <p>Let’s not pretend, the AI boom is real but it’s not the end of work. On one hand, jobs that are purely digital, repetitive, and predictable are at risk but on the other hand, jobs that require you to be there physically, to touch, to feel, to decide in real time, and to earn trust, those jobs are not going anywhere.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Kenya&#x27;s Tech Training Push: Are Skills Turning Into Jobs?</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/kenya-is-training-more-young-people-in-technology-but-are-these-skills-leading-to-jobs/"/>
+        <id>https://terrain.co.ke/kenya-is-training-more-young-people-in-technology-but-are-these-skills-leading-to-jobs/</id>
+        <media:content url="https://terrain.co.ke/media/posts/56/President-Ruto.jpg" medium="image" />
+            <category term="Opinion"/>
+
+        <updated>2026-12-07T19:00:33+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/56/President-Ruto.jpg" alt="" />
+                    TL;DR: Kenya is training lots of young people in digital skills through Ajira and Jitume, but training isn't leading to jobs. Only 25% of graduates find work within six months, and employers say they lack practical skills, communication, and problem solving. The fix is measuring&hellip;
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+<<<<<<< HEAD
+                    <p><img src="https://terrain.co.ke/media/posts/64/Itel-Solar-System.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Itel Energy has launched two portable solar stations in Kenya: Power Go (100,000mAh, for phones, laptops, routers, and lights) and Power Tank (1KWh, 500W output, for TVs, fans, and more). Solar charging cuts reliance on petrol and sockets, and for small loads they beat generators on fumes, fuel, and portability, though they cannot replace high-power backup systems. Itel has over 100 distributors and 7 service centers. Buyers should confirm wattage, capacity, charging time, warranty, and whether panels are included before buying.</p>
+<p class="dropcap">Power outages have become a common phenomenon in Kenya. The bad news is that power cuts or blackouts affect work, study, and businesses, more so, if the issue lasts for many hours. Thankfully, Itel Energy has now entered Kenya’s portable solar market with 2 battery-powered stations known as Power Tank and Power Go. With this launch, buyers now have another choice alongside the conventional power banks, fixed inverter systems and petrol generators.</p>
+<p>That said, most people still ask: Is portable solar really a better choice? The answer to that question depends on what you need to keep running, how long the outages last and what you can actually afford. The following are 4 things that Kenyan buyers need to know before choosing one.</p>
+<h3>1. Two Models, Different Jobs</h3>
+<p>Power Go is the smaller option. It is designed for laptops, phones, Wi-Fi routers, CCTV cameras and LED lights. Notably, it has a 100000mAh battery and accepts up to 100W of solar input. Locally, this product is listed as a 320Wh unit. Despite this, buyers need to confirm the exact model and output rating with sellers before going ahead to purchase it.</p>
+<p>On the other hand, Power Tank is designed for bigger needs. It comes with a 1KWh battery, a 500W AC output and supports up to 400W of solar charging. The model can run a television, router, fan, LED lights and a laptop together, as long as their combined power demand is below 500W. Its runtime depends largely on what is connected and how much electricity each device uses.</p>
+<h3>2. Solar Charging Is the Big Advantage</h3>
+<p>With compatible solar panels, it is possible to recharge both stations. This greatly helps to reduce reliance on petrol or wall sockets. As such, homes, small shops and remote workers that need internet during outages can readily take advantage of them.</p>
+<p>Kenya already has a sizable solar market. The Energy and Petroleum Regulatory Authority reported 587.43MW of installed solar capacity by June 2026, including utility-scale, captive and off-grid systems. Separately, the World Bank's 2026 off-grid solar report recorded about 2.4 million off-grid solar product sales in Kenya in 2025.</p>
+<p>Before buying any of these battery-powered stations, check whether a solar panel is included in the package. The stated 100W and 400W figures are maximum solar input, not a promise that the battery will recharge at that speed all day. Sunlight, panel size, weather and charging losses affect the time required.</p>
+<h3>3. It May Beat a Generator for Small Loads</h3>
+<p>Unlike a petrol generator, a battery station does not produce exhaust fumes whenever it is in use. Also, it helps avoid scenarios where one needs to buy fuel. On top of this, the battery station is very portable. Compared with a fixed inverter installation, the battery station is easy to set up and does not need household wiring changes for basic use.</p>
+<p>Despite having all those amazing features, it cannot replace every backup system. For instance, if you have appliances that draw too much power, you’ll need to have a backup system. However, for those devices that use little power, a battery station is a good option.</p>
+<h3>4. Check the Cost and Your Real Needs</h3>
+<p>Itel Energy says that it has more than 100 distributors in over 20 towns and 7 service centers including Nairobi, Mombasa, Kiambu, Nakuru, Meru, Uasin Gishu and Kisumu. With that network in place, access and after-sales support will no longer be an issue. However, buyers need to confirm the following</p>
+<ul>
+<li>Warranty terms</li>
+<li>Repair arrangements</li>
+<li>Replacement battery availability</li>
+</ul>
+<p>Before you go ahead and buy a battery-powered station from Itel Energy, list the devices that you want to power. Also, check their wattage and estimate how long you'll need them running. If possible, ask the station’s continuous output, usable battery capacity, charging time and whether solar panels and cables are included. Compare the full package price with competing portable stations and a properly sized inverter. Once you do this, you’ll be able to make a wise decision on whether to purchase the solar-powered station from Itel Energy or consider other better alternatives.</p>
+=======
+                    <p><img src="https://terrain.co.ke/media/posts/56/President-Ruto.jpg" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Kenya is training lots of young people in digital skills through Ajira and Jitume, but training isn't leading to jobs. Only 25% of graduates find work within six months, and employers say they lack practical skills, communication, and problem solving. The fix is measuring job outcomes, teaching what employers actually need, and adding real work experience, not just certificates.</p>
+<p class="dropcap">As the global economy shifts online, Kenya is investing in digital skills to prepare young people for careers in tech-based sectors. From Jitume hubs to Ajira Digital, training is spreading beyond major towns. Nevertheless, the question many Kenyans are asking is: are these programmes leading to decent jobs?</p>
+<p>Well, government data shows considerable progress. However, employers are still reporting critical practical-skills and workplace readiness gaps. If young people have to get the most out of digital jobs, such gaps need to be addressed. Thankfully, with adequate training, such issues can be a thing of the past.</p>
+<h3>Kenya Is Expanding Digital Skills Training</h3>
+<p>It is no secret that Kenya has made progress in expanding digital skills training. Through the Ajira Digital Programme,466,811 young people have actually received digital skills. That said,72,257 had been linked to digital employment opportunities according to the ICT and Digital Economy sector’s September 2026 report.</p>
+<p>Additionally, the Jitume program is gaining traction through digital hubs. At those hubs, young people can use computers, internet connections and training resources. According to the government’s 2026 Budget Policy Statement, Jitume had enrolled 4,147 trainees and offered specialized digital training to 14,611 people.</p>
+<p>Notably, training covers a wide range of areas beyond coding. Young people are able to learn:</p>
+<ul>
+<li>Digital marketing</li>
+<li>Online writing</li>
+<li>Data-related tasks</li>
+<li>Software development</li>
+</ul>
+<p>The government of Kenya is also investing in fibre connectivity and public digital hubs. The goal of these initiatives is to extend access beyond Nairobi. The good news is that some trainees are earning from the skills learnt. In October 2026, the Kenya News Agency profiled a Jitume beneficiary at the Rift Valley Technical Training Institute who earned more than KSh 25,000 monthly from digital annotation. The hub also reported that 1,600 trainees were actively earning from online work.</p>
+<h3>Why Training Does Not Always Lead to Employment</h3>
+<p>As a Kenyan interested in digital skills, one question that might be lingering in your mind is: why does training not always lead to employment? One thing you need to know is that completing a digital course does not automatically guarantee a job.</p>
+<p>In September 2026, a Commission for University Education study reported that only 25.3% of graduates secured employment within six months of graduation. The average wait for the first job was 11.6 months.</p>
+<p>The reason for this is that employers want more than the usual certificates. The study identified weaknesses in the following:</p>
+<ul>
+<li>Communication</li>
+<li>Critical thinking</li>
+<li>Problem-solving</li>
+<li>Time management</li>
+<li>Practical workplace skills</li>
+</ul>
+<p>A learner might be able to understand a tool during training. However, the same learner might struggle to apply it when solving a client’s problem. Also, the learner might have issues meeting deadlines or working with a team.</p>
+<p>Findings from the Labour Market Indicators Report 2025–2026 show that digital and ICT-related skills comprise 21.2% of the skills demand within advertised ICT sector vacancies. Also. in high demand are skills such as leadership, sales and marketing, communications, and other technical competencies. Employers want professionals who have the right mix of technological, business, and communication skills.</p>
+<p>Access is still a challenge for many trainees. Some lack reliable computers, affordable internet, or enough time to complete online tasks. Notably, international platforms may restrict jobs by location. At the same time, high competition can reduce pay for freelance work. Further, scams and fake job offers put inexperienced workers at serious risk.</p>
+<h3>What Kenya Must Do to Turn Skills Into Jobs</h3>
+<p>If Kenya is to turn skills into jobs, several things need to happen. First, Kenya needs to measure success by employment and earnings, not just the number of people trained. Digital skills programmes need to report the following:</p>
+<ul>
+<li>How many graduates find work</li>
+<li>How long it takes</li>
+<li>How much the graduates earn</li>
+<li>Whether the jobs they get last</li>
+</ul>
+<p>Courses also need to reflect employer demand. Learning through practical projects, internships, apprenticeships, and industry certifications is an excellent way for learners to develop experience and build portfolios. Alongside training in cybersecurity, cloud computing, software engineering, data analysis, and artificial intelligence, learners should enhance their problem-solving and communication skills.</p>
+<p>Businesses can work with universities and colleges to mentor trainees, offer placements, and identify entry-level tasks for young workers. At the same time, government agencies can create transparent procurement opportunities for qualified digital professionals.</p>
+<p>Increasing the pool of tech-skilled youth in Kenya is important, but investment in training programmes will not solve youth unemployment on its own. The real question is whether those skills link young people to sustainable employment, decent digital work, and enterprises they can scale. Without that connection, digital skills training risks becoming just another certificate.</p>
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
+            ]]>
+        </content>
+    </entry>
+    <entry>
+<<<<<<< HEAD
+        <title>Is the MacBook Neo Finally Worth It at KES 99,000?</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/is-the-macbook-neo-finally-worth-it-at-kes-99000/"/>
+        <id>https://terrain.co.ke/is-the-macbook-neo-finally-worth-it-at-kes-99000/</id>
+        <media:content url="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" medium="image" />
+            <category term="Opinion"/>
+            <category term="News &amp; Blog"/>
+
+        <updated>2026-12-09T12:58:23+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" alt="" />
+                    TL;DR: The MacBook Neo is now KSh 99,000 (256GB) and KSh 113,000 (512GB), down from about KSh 130,000. Before buying, check whether 8GB non-upgradeable RAM and 256GB storage fit your work, confirm your essential apps run on macOS, and weigh the missing backlit keyboard and&hellip;
+=======
+        <title>Kenya&#x27;s 2027 ICT Summit: What It Means for Tech  </title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/kenya-is-preparing-to-host-a-major-ict-summit-in-2027-what-could-it-mean-for-the-countrys-tech-industry/"/>
+        <id>https://terrain.co.ke/kenya-is-preparing-to-host-a-major-ict-summit-in-2027-what-could-it-mean-for-the-countrys-tech-industry/</id>
+        <media:content url="https://terrain.co.ke/media/posts/55/Africa-Tech-Summit.jpg" medium="image" />
+            <category term="News &amp; Blog"/>
+
+        <updated>2026-12-07T18:47:59+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/55/Africa-Tech-Summit.jpg" alt="" />
+                    TL;DR: Kenya is hosting two big tech summits in Nairobi in February 2027 to track whether African governments actually deliver on digital promises. The events aim to attract investment and partnerships for local tech firms. But the real test is what happens after: clear budgets,&hellip;
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+<<<<<<< HEAD
+                    <p><img src="https://terrain.co.ke/media/posts/62/Macbook-Neo.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> The MacBook Neo is now KSh 99,000 (256GB) and KSh 113,000 (512GB), down from about KSh 130,000. Before buying, check whether 8GB non-upgradeable RAM and 256GB storage fit your work, confirm your essential apps run on macOS, and weigh the missing backlit keyboard and Touch ID. A Windows laptop may offer more hardware for the same money, and the MacBook Air is better if you can spend more.</p>
+<p class="dropcap">The moment Apple’s MacBook Neo arrived in Kenya, it was retailing at around KSh 130,000. That price was way too high for a number of customers. However, that is no longer the case. A Black November offer brought the 256GB model down to KSh 99,000. Its 512GB counterpart was going for KSh 113,000. Although the price of MacBook Neo has finally reached KSh 99, 000, there are a number of considerations that you should make before purchasing this model. Some of the considerations worth making include:</p>
+<h3>1. Will 8GB of Memory handle your Daily Work?</h3>
+<p>This is one of the biggest questions most users should ask themselves. The MacBook Neo comes with 8GB of unified memory. Unfortunately, you cannot upgrade it. If you are fond of using Google Docs, Microsoft Office, online research, and video calls, this kind of RAM can handle your work comfortably. However, if you regularly open dozens of browser tabs while running demanding applications, chances are that you’ll experience slowdowns.</p>
+<h3>2. Is 256GB Enough Storage for Your Files?</h3>
+<p>The other consideration worth making is checking if the 256GB fits your storage needs. For instance, if you normally use the laptop to store files that contain office documents or assignments, that storage is enough for you. Also, if you use the laptop for browsing and everyday applications, be assured that the MacBook Neo will meet your needs.</p>
+<p>However, videos, software, and large work projects can end up filling up that space fast. For that reason, you might need to have an external drive or cloud storage. If you take that route, be assured that you’ll need to part with some money. Suppose you expect to keep many files in your laptop, consider spending KSh 14,000 more, and you’ll get the 512GB model.</p>
+<h3>3. Will Your Favorite Applications Work on macOS?</h3>
+<p>One of the worst mistakes that you can make is assuming that every Windows application has a Mac equivalent. Some university courses, accounting systems, engineering tools, and specialized workplace software need certain Windows programs. Therefore, before buying the MacBook Neo that goes for KSh 99,000, check with your school or employer first. In the event your essential applications are compatible with macOS, the Neo becomes an attractive choice.</p>
+<h3>4. Are You Comfortable With Its Everyday Limitations?</h3>
+<p>The MacBook Neo comes with 2 USB-C ports, which offer different transfer speeds. Additionally, the model lacks a backlit keyboard, which is very important for those who work at night. The 256GB version also does not come with Touch ID. To some people, these might seem like small details. However, they can actually affect everyday convenience.</p>
+<h3>5. Would a Windows Laptop or MacBook Air Be Better?</h3>
+<p>Currently, the MacBook Neo that has a storage of 256GB goes for KSh 99,000. Thankfully, this is not the only option available in the market. Besides the MacBook Neo (256GB model), there are other models that use the Windows operating system. If you choose the latter, you’re likely to get a model that offers 16GB of memory and larger storage. Also, you’re likely to get more hardware for your money. Suppose you are capable of digging deeper into your pocket, go for the MacBook Air, as it has better performance and memory for demanding tasks.</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>Kenya Just Graduated Its First AI Cohort. Now What?</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/kenya-just-graduated-its-first-ai-cohort-now-what/"/>
+        <id>https://terrain.co.ke/kenya-just-graduated-its-first-ai-cohort-now-what/</id>
+        <media:content url="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" medium="image" />
+            <category term="News &amp; Blog"/>
+
+        <updated>2026-12-09T12:51:26+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" alt="" />
+                    TL;DR: Kenya graduated 1,239 public servants from its first UNESCO-Oxford AI course, with a second cohort targeting 9,000 more and a goal of 20,000 trained by 2027. The article says the next steps are turning training into better services with human review of AI output,&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://terrain.co.ke/media/posts/61/AI-Cohort.jpg" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Kenya graduated 1,239 public servants from its first UNESCO-Oxford AI course, with a second cohort targeting 9,000 more and a goal of 20,000 trained by 2027. The article says the next steps are turning training into better services with human review of AI output, expanding beyond Nairobi to counties, and pairing skills with rules and public trust. It calls for published data on completion and results so taxpayers can judge the investment.</p>
+<p class="dropcap">Kenya wants to become an artificial intelligence (AI) hub. To put this into perspective, on October 8, 2026, 1,239 public servants graduated from the first UNESCO-Oxford course on AI and Digital Transformation in Government, delivered with the Kenya School of Government (KSG).</p>
+<p>This is not a mean achievement. However, graduating is only the start. The biggest test is whether these officers will be able to use the knowledge gained to improve public services, protect citizens’ data and help Kenya adopt AI responsibly. Following that graduation, these are the things that ought to happen next.</p>
+<h3>1. Turning Training into Better Public Services</h3>
+<p>The first cohort attracted 2,730 learners. As we mentioned above, 1,239 managed to complete the AI course and graduate. This represents 45% of the initial group. Although those who graduated got certificates, it does not make them AI engineers automatically. Basically, this course is primarily about understanding AI, governance and its responsible use in everyday government work.</p>
+<p>Notably, the course covered AI ethics, data governance and human-centered digital transformation. These are very important skills for officers who help with designing public policies, managing information or delivering different services.</p>
+<p>For instance, trained officers could help certain departments assess where AI might help with the following activities</p>
+<ul>
+<li>Reduce paperwork</li>
+<li>Summarize documents</li>
+<li>Improve how citizens access information</li>
+</ul>
+<p>That said, AI ought to support public servants and not replace their judgement. Output needs human review, more so when decisions affect access to healthcare, licenses, education or public benefits.</p>
+<p>The graduation also coincided with the launch of KSG's e-Learning and Information Technology Institute (eLITI). It is intended to expand digital learning, research and professional development for public servants. The next step is to connect training to real work: departments should identify suitable tasks, set clear rules and measure whether services become faster, more accessible and accurate.</p>
+<h3>2. Take AI Skills Beyond Nairobi</h3>
+<p>UNESCO and KSG launched a second cohort on October 21, targeting another 9,000 public servants at national and county levels. At the time of the announcement, 2,380 had enrolled.</p>
+<p>DigiKen, the programme behind the training, is using 15 Digital Innovation Hubs across 12 counties to support outreach and encourage county officers to participate. Its wider goal is to strengthen digital and AI skills among 20,000 public servants by 2027.</p>
+<p>This really matters because digital transformation cannot be limited to ministries in Nairobi. It needs to go beyond Nairobi and reach other counties within Kenya. After all, county governments handle services that affect residents directly, including health, agriculture, licensing and local administration. Officers need to understand both the opportunities and risks before introducing AI into these areas.</p>
+<p>However, training numbers alone do not prove that AI is being used effectively. Government should publish clear information on course completion, practical projects, staff trained by county and improvements delivered. With this information at hand, taxpayers can now see if the investment made is making any difference or not.</p>
+<h3>3. Build Skills, Rules and Public Trust Together</h3>
+<p>Kenya’s National AI Strategy 2025–2030 sets out ambitions around</p>
+<ul style="list-style-type: circle;">
+<li>AI infrastructure</li>
+<li>data and governance</li>
+<li>research</li>
+<li>innovation</li>
+<li>Commercialization.</li>
+</ul>
+<p>Additionally, this strategy recognizes the need to develop local talent and support responsible use. However, public servants cannot do this alone. Universities, technical colleges, businesses and community training programmes must help more Kenyans build practical skills in areas such as</p>
+<ul>
+<li>Data analysis,</li>
+<li>Software development,</li>
+<li>Cybersecurity</li>
+<li>Artificial Intelligence.</li>
+</ul>
+<p>Small businesses also need guidance on using AI tools safely and productively. The other thing that matters a lot is trust. To enhance trust. public institutions must protect personal information, check AI-generated answers and explain when automated tools influence decisions. Kenya's Data Protection Act already applies to personal data used in AI systems. As a result, training should include privacy, bias, transparency and accountability, not just how to operate new tools.</p>
+<p>Truly, Kenya’s first AI cohort has created a useful foundation. Now, the country must show what graduates can do with their skills. If training leads to better services, stronger safeguards and more local innovation, the achievement will mean much more than a graduation ceremony.</p>
+=======
+                    <p><img src="https://terrain.co.ke/media/posts/55/Africa-Tech-Summit.jpg" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Kenya is hosting two big tech summits in Nairobi in February 2027 to track whether African governments actually deliver on digital promises. The events aim to attract investment and partnerships for local tech firms. But the real test is what happens after: clear budgets, follow up, and opportunities that reach startups and young workers, not just big companies and officials.</p>
+<p class="dropcap">Kenya is going to bring African Technology leaders, investors and government officials to Nairobi in February 2027 for 2 main digital events. These include the National ICT Summit 2027 and the Connected Africa Summit. These events will take place on February 15-16 and February 17-18, respectively. However, beyond the speeches and networking that will take place, the big question is whether the gathering is going to</p>
+<ul>
+<li>Attract investment</li>
+<li>Create business opportunities</li>
+<li>Turn digital plans into practical results.</li>
+</ul>
+<h3>What Is Planned for the February 2027 ICT Summit?</h3>
+<p>The dates mentioned above were announced by the Ministry of Information, Communication and the Digital Economy on November 30, 2026. Notably, these events will be held under the theme, “The African Digital Transformation Scorecard: From Commitments to Delivery and Impact.”</p>
+<p>The central idea for these events is to measure whether the government of the day is delivering on digital promises. Organizers of these events plan to introduce an African Digital Transformation Scorecard so as to track</p>
+<ul>
+<li>Policy commitments</li>
+<li>Implementation</li>
+<li>Outcomes</li>
+<li>Gaps present.</li>
+</ul>
+<p>In addition, a Nairobi Declaration and Delivery Compact is expected once the summit comes to an end. It sets out the commitments and identifies institutions responsible for follow-up. The government affirms that progress made will be tracked after the event is over. This element makes implementation more crucial than simply hosting a large conference.</p>
+<p>The government has also asked private companies to contribute to investment, technical expertise and other resources.</p>
+<h3>Why the Summit Matters to Kenya's Technology Industry</h3>
+<p>As we speak, Kenya has a sizable digital economy that is likely to benefit from stronger regional partnerships. The Kenya National Bureau of Statistics reported that ICT generated KSh404.7 billion in value added in 2025. That said, the total ICT output reached KSh728.2 billion.</p>
+<p>The government says broadband connections have increased from 800000 in 2022 to 2.8 million. Also, it has connected 500 public institutions, established digital hubs and trained more than 1 million young people for digital work under the wider digital transformation programme.</p>
+<p>Following these developments and initiatives, Kenyan firms in cloud services, software, cybersecurity, artificial intelligence, fintech and digital public infrastructure stand to benefit. The ministry is also positioning the gathering as a platform for African corporations and not just a Kenyan event. This really matters as technical firms mostly need to access customers, payment systems and regulations across several countries before they can scale and compete beyond their home markets.</p>
+<p>The continental gathering is also likely to benefit local companies in a big way. Such companies will be able to meet buyers, investors and partners from other African markets. This can be a door opener for exporting services, forming partnerships and attracting more capital.</p>
+<p>If the investment forums lead to actual deals, firms might be able to secure the much-needed funding, customers or technical support. However, attending the summit does not automatically guarantee investment or create jobs. Such results depend on follow-up, commercial demand and clear rules.</p>
+<h3>What Must Happen After the Delegates Leave?</h3>
+<p>The changes that will take place after February will be the ultimate measure of the Summit. If anything, Kenya needs to make commitments with clear budgets, deadlines and responsible agencies.</p>
+<p>The government needs to make room for start-ups, county innovators, universities and young technology workers. And not just large companies and senior officials. If more Kenyans are to benefit from the digital economy, reliable electricity, affordable internet, digital skills and access to finance are of great importance.</p>
+<p>Data protection and cybersecurity need some attention as well. This is because more public and private services are moving online and, as a result, trust has become part of the infrastructure. Kenya's 2027 ICT Summit offers a chance to strengthen its position as a regional technology hub. But the real achievement will not be the number of delegates or announcements. It will be measurable investment, better digital services, stronger local businesses and opportunities that continue long after the summit ends.</p>
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
+            ]]>
+        </content>
+    </entry>
+    <entry>
+<<<<<<< HEAD
+        <title>The Real Cost of Free Apps in Kenya</title>
+        <author>
+            <name>Ben Owino</name>
+        </author>
+        <link href="https://terrain.co.ke/the-real-cost-of-free-apps-in-kenya/"/>
+        <id>https://terrain.co.ke/the-real-cost-of-free-apps-in-kenya/</id>
+        <media:content url="https://terrain.co.ke/media/posts/58/phone-apps.jpg" medium="image" />
+            <category term="Opinion"/>
+
+        <updated>2026-12-07T19:17:49+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/58/phone-apps.jpg" alt="" />
+                    TL;DR: Free apps in Kenya aren't really free. You pay with your attention, data, or later upgrades. WhatsApp and TikTok track your activity, free VPNs sell your data, and "Accept All" gives apps access to your location, contacts, and even what you type. Check your&hellip;
+=======
+        <title>Africa&#x27;s Mobile Internet Gap: Why Kenya Lags Despite 92% Coverage</title>
+        <author>
+            <name>Lawrence Wanderi</name>
+        </author>
+        <link href="https://terrain.co.ke/only-28-of-africans-use-mobile-internet-despite-92-network-coverage-what-is-holding-kenya-back/"/>
+        <id>https://terrain.co.ke/only-28-of-africans-use-mobile-internet-despite-92-network-coverage-what-is-holding-kenya-back/</id>
+        <media:content url="https://terrain.co.ke/media/posts/54/Connectivity.webp" medium="image" />
+            <category term="News &amp; Blog"/>
+
+        <updated>2026-12-06T22:13:46+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/54/Connectivity.webp" alt="" />
+                    TL;DR: Only 28% of Africans use mobile internet despite 92% network coverage. Kenya has the same problem: coverage is not the issue, but smartphone costs, data prices, and lack of digital skills are. Rural areas lag behind urban ones. Fixing it means cheaper phones, flexible&hellip;
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+<<<<<<< HEAD
+                    <p><img src="https://terrain.co.ke/media/posts/58/phone-apps.jpg" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Free apps in Kenya aren't really free. You pay with your attention, data, or later upgrades. WhatsApp and TikTok track your activity, free VPNs sell your data, and "Accept All" gives apps access to your location, contacts, and even what you type. Check your phone's privacy settings and delete apps you don't use.</p>
+<p class="dropcap">Kenyans love free apps. WhatsApp, TikTok, Truecaller, Chatgpt and even that VPN you just downloaded last week was free.</p>
+<p>But in 2027, have this mindset, nothing’s really free. If you’re not paying with money, you’re paying with something else: perhaps your attention, your data privacy, your time or all of them.</p>
+<p>That’s the real cost of free apps, and for Kenyans, it’s higher than most people realise.</p>
+<h3>How free actually works</h3>
+<p>Every free app in Kenya makes money in one of the following three ways.</p>
+<h4>1. It sells your attention</h4>
+<p>TikTok, Instagram and Facebook don’t sell you a product. Instead, you’re the product. The longer you scroll, the more ads they can display for you to see. That’s why your feed never ends. It’s designed to keep you scrolling for hours without end.</p>
+<h4>2. It sells your data</h4>
+<p>Some free apps collect far more than they need to be functional. Your location, contacts, photos and even battery level. Data brokers then buy and resell that information to advertisers, lenders and political campaigns.</p>
+<p>Truecaller is an excellent example in this category. You download it to know who’s calling you but in return it uploads your entire contact list to its database. That’s how it gets to know everyone.</p>
+<h4>3. It sells you an upgrade later</h4>
+<p>This is called freemium. The game is free but to win faster you must pay some cash to upgrade your gear or unlock some levels. The AI app is free for 5 messages daily but if you want to access unlimited messages, you have to upgrade to a premium version at a cost of 1,179 Kshs per month. It was never free, it was a free trial to get you hooked.</p>
+<h3>The apps Kenyans use daily</h3>
+<p>WhatsApp: You don’t pay for sending and receiving messages but Meta learns who you talk to, when, how often, and where you are. Sure, your messages are encrypted but your metadata is not.</p>
+<p>TikTok/YouTube: It’s free to watch all sorts of video content but expensive for your time. The average Kenyan user spends almost 1 hour a day on TikTok. That’s approximately 30 hours a month you could have used to learn a skill or run a business.</p>
+<p>Free VPNs: This is arguably the most dangerous one. A VPN is supposed to protect your data privacy but many so-called free VPNs do the exact opposite. They log or create a profile related to your online activity and sell it to organisations that want to target specific demographics. If a VPN is free and has no paid plan, ask yourself: how are they paying for servers?</p>
+<h3>What are you giving away when you tap “Accept All”?</h3>
+<p>In most cases, when you download a feee app for the first time you are presented with a prompt to “Accept All”. It often seems like a small inconvenience so most people just tap on it without reading. But when you do that, you are usually agreeing to:</p>
+<ul>
+<li>Access to your location, even when the app is closed</li>
+<li>Access to your contacts, photos, camera and microphone</li>
+<li>Permission to track you across other apps and websites</li>
+<li>Permission to use what you type to train AI models</li>
+</ul>
+<p>That last one matters a lot in 2027. Many AI apps now train on everything you type including your CV, your business ideas, your private chats and so forth.</p>
+<h3>How to check what an app Is collecting</h3>
+<p>You don’t need to be a tech expert to know what any app is getting out of you. Do this now:</p>
+<p>On Android: Go to Settings &gt; Privacy &gt; Permission Manager. You'll be shocked how many apps have your location and contacts.</p>
+<p>On iPhone: Go to Settings &gt; Privacy &amp; Security &gt; App Privacy Report. It shows exactly which app contacted which tracker in the last 7 days.</p>
+<p>Here's the rule of thumb, if a flashlight app needs your contacts, delete it. What does a torch have to do with your contacts? If a game needs your location, turn it off. What does a mere game need your location for?</p>
+<h3>Which free apps are worth it and which to delete?</h3>
+<p>Keep: WhatsApp, M-Pesa, Airtel, Google Maps, and any app where the free version does the job without asking for too much.</p>
+<p>Rethink: Free VPNs with no paid option. “Free” loan apps that ask for almost all your personal details and games that push you to spend real money every 10 minutes.</p>
+<p>Delete today: Any app you haven’t used in 30 days but is still tracking you in the background.</p>
+<p>Free isn’t bad, it’s helpful but it should be a choice, not a trap.</p>
+<p>The next time an app asks you to “Accept All,” pause for 2 seconds and ask: what am I really paying?</p>
+            ]]>
+        </content>
+    </entry>
+    <entry>
+        <title>AI Can&#x27;t Fix a Burst Pipe: Five Kenyan Jobs That Survive the AI Boom</title>
+        <author>
+            <name>Ben Owino</name>
+        </author>
+        <link href="https://terrain.co.ke/ai-cant-fix-a-burst-pipe-the-five-kenyan-jobs-that-survive-the-ai-boom/"/>
+        <id>https://terrain.co.ke/ai-cant-fix-a-burst-pipe-the-five-kenyan-jobs-that-survive-the-ai-boom/</id>
+        <media:content url="https://terrain.co.ke/media/posts/57/Jobs-AI-cannot-replace.jpg" medium="image" />
+            <category term="Opinion"/>
+
+        <updated>2026-12-07T19:06:57+03:00</updated>
+            <summary type="html">
+                <![CDATA[
+                        <img src="https://terrain.co.ke/media/posts/57/Jobs-AI-cannot-replace.jpg" alt="" />
+                    TL;DR: AI won't kill most Kenyan jobs because the real economy runs on physical work and trust. Plumbers, nurses, construction workers, caregivers, and farmers are safe because AI can't show up in person, fix things with hands, or earn human trust. The jobs at risk&hellip;
+                ]]>
+            </summary>
+        <content type="html">
+            <![CDATA[
+                    <p><img src="https://terrain.co.ke/media/posts/57/Jobs-AI-cannot-replace.jpg" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> AI won't kill most Kenyan jobs because the real economy runs on physical work and trust. Plumbers, nurses, construction workers, caregivers, and farmers are safe because AI can't show up in person, fix things with hands, or earn human trust. The jobs at risk are digital and repetitive. So the smart move is learning what AI can't do.</p>
+<p class="dropcap">Kenya is getting serious about artificial intelligence. From government digitisation projects and tech startups to businesses adopting AI-powered customer service, automation is gradually changing how people work. For young Kenyans entering the job market, one question keeps getting louder: Will AI take my job?</p>
+<p>While it’s a fair worry, it’s focused on the wrong part of the economy.</p>
+<p>Kenya's real economy doesn’t run in the cloud. It runs on hands, presence, and trust. It runs on the plumber who shows up at 10pm when a pipe bursts in Umoja, the nurse at KNH who notices a patient is deteriorating before the monitor does, the electrician who can smell a fault in a mabati house down in Kibera. None of those jobs can be downloaded.</p>
+<p>These jobs survive the AI boom because they demand physical presence, real-time judgment in messy environments and human trust.</p>
+<p>As a young Kenyan choosing a career, the smartest bet might not be learning to compete with AI. It might be learning to do what AI cannot do at all.</p>
+<h3>5 jobs that’ll survive AI automation in Kenya</h3>
+<h4>1. Plumber/Water Technician</h4>
+<p>Water is life but water systems fail all the time. From broken county pipes in Kisumu to blocked septic tanks in Kiambu and solar water pumps in Turkana, someone has to physically be present to diagnose and fix issues.</p>
+<p>AI can tell us why the pressure has dropped but It can’t dig, cut, seal, test and guarantee the work. Plumbers also deal with landlords, fundis, caretakers and county water officers which is essentially a web of human negotiation no model can navigate yet.</p>
+<p>The ongoing climate change means boreholes, rainwater harvesting and water recycling are crucial. A plumber who understands modern systems is not just surviving AI, he or she is a crucial part of continued water supply and services.</p>
+<h4>2. Nurse/Community Health Worker</h4>
+<p>Kenya has a chronic shortage of nurses and AI is not about to solve it soon. It might help with prioritization of cases or paperwork but for the most part, care is physical and emotional.</p>
+<p>A nurse lifts, cleans, comforts, observes and intervenes. She notices the slight change in breathing, the fear in a mother's eyes and the patient who has not eaten. A community health worker in Migori or Mandera does something even harder: she builds trust in a village where people are apprehensive of hospitals.</p>
+<p>Patients don’t want a perfect diagnosis from a machine. They want to be seen by a person who will stay with them and reassure them at all times.</p>
+<h4>3. Construction Foreman/Mason/Welder</h4>
+<p>Take a look at Nairobi's skyline today, the new bypasses or the affordable housing projects in every county. It’s clear Kenya is building and some even say it’s a construction site.</p>
+<p>AI can generate architectural renders and optimise building plans but it can’t lay a straight block wall, weld a gate that fits, pour concrete in the rain and manage 20 workers on a site where materials arrived late and the client changed the plan.</p>
+<p>Construction involves judgment under pressure. It’s reading the ground, the weather and the people. A good foreman is a project manager, engineer, mediator, and craftsman all in one. That combination is impossible to automate.</p>
+<h4>4. Early Childhood Teacher/Caregiver</h4>
+<p>This is the most underestimated AI-proof job in Kenya.</p>
+<p>Raising a 3-year-old is not just about information. While a child may enjoy a chatbot reciting the alphabet for some time, eventually she’ll need a patient adult who will hold her when she cries, stop a fight over a toy, notice she’s hungry and teach her how to share.</p>
+<p>Parents are more than willing to pay for trust. They’ll not hand their toddler to an algorithm. As more Kenyan mothers join the workforce and move to towns, demand for good, safe, trained caregivers and ECD teachers is exploding.</p>
+<p>This is not just babysitting, it’s the foundation of all other learning.</p>
+<h3>5. Farmer/Agri-Technician</h3>
+<p>Stats show that agriculture employs about 40% of Kenyans. That’s huge but still has immense potential. While AI apps can predict rain or diagnose a plant disease from a photo, someone still has to walk through the shamba, feel the soil, prune, graft, vaccinate chickens, fix an irrigation pump and decide whether to harvest today or tomorrow.</p>
+<p>The future farmer in Kenya is not a peasant with a jembe. She’s a technician who uses AI for advice yet falls back on her own hands and judgment to execute. The AI is the advisor but the farmer is the boss.</p>
+<h3>The Real Lesson</h3>
+<p>Let’s not pretend, the AI boom is real but it’s not the end of work. On one hand, jobs that are purely digital, repetitive, and predictable are at risk but on the other hand, jobs that require you to be there physically, to touch, to feel, to decide in real time, and to earn trust, those jobs are not going anywhere.</p>
+=======
+                    <p><img src="https://terrain.co.ke/media/posts/54/Connectivity.webp" class="type:primaryImage" alt="" /></p>
+                <p class="msg msg--info"><strong>TL;DR:</strong> Only 28% of Africans use mobile internet despite 92% network coverage. Kenya has the same problem: coverage is not the issue, but smartphone costs, data prices, and lack of digital skills are. Rural areas lag behind urban ones. Fixing it means cheaper phones, flexible data bundles, digital literacy programs, and last-mile connections.</p>
+<p class="dropcap">When it comes to network access, there have been impressive successes in expanding access to mobile network in Africa, yet for many millions of people, access to mobile broadband within their communities hasn't resulted in their use of the internet.</p>
+<p>As the GSMA's 2025 Smartphone Adoption research has shown, only 28% of Africans use the internet on a mobile device of their own, despite mobile broadband network availability covering almost 92% of the continent.</p>
+<p>What is holding Kenya back from meaningful internet access? Kenya is no exception to this trend. While access to mobile connectivity continues to grow, the cost of smartphones, data and lack of skills continue to be a barrier to regular internet use. What then is holding Kenya back from the internet, and what needs to change for the country to access a meaningful internet?</p>
+<h3>Network Coverage Is Growing, but Internet Adoption Remains Low</h3>
+<p>It is crucial to note that mobile coverage is not synonymous with internet adoption. Simply put, a person has mobile coverage if they can connect to a mobile broadband network at their location. However, having access to a network is quite different from being connected to the internet. A good connection needs the following</p>
+<ul>
+<li>An internet-enabled device</li>
+<li>Affordable data</li>
+<li>Ability to navigate online services</li>
+</ul>
+<p>According to GSMA, around 92% of people in Africa are living within the range of mobile broadband. In other words, nearly 9% of the population remain uncovered. Around 64% of the population, however, fall within the mobile internet usage gap. More often, they reside within a covered area, but they aren't mobile internet users. The remainder 28% is mobile internet users.</p>
+<p>What this means is that Africa’s biggest connectivity challenge is no longer simply building more mobile towers. Getting people to use existing networks is becoming equally more important.</p>
+<p>Kenya's scenario is indicative of this problem. According to the Communications Authority's March 2026 sector statistics, active mobile subscriptions reached 84.1 million. That represented a penetration rate of 157.7%.</p>
+<p>These figures represent subscriptions and not unique users since most Kenyans own more than one SIM card. Therefore, subscription figures don't reflect how many individuals have actually adopted the internet.</p>
+<h3>Why Are Many Kenyans Still Struggling to Access Mobile Internet?</h3>
+<p>Accessibility to affordable smartphones is one of the reasons why so many Kenyans remain unconnected. According to a study by GSMA and the Partnership for Digital Access in Africa published in 2026, 68% of adults in urban Kenya use mobile internet, compared to 49% in rural areas.</p>
+<p>However, 27% of urban adults and 38% of rural adults are aware of mobile internet, but do not use it. Meanwhile, 13% of adults in rural areas and 6% in urban areas are not aware of mobile internet at all.</p>
+<p>Based on their study, the authors suggest that affordability of handsets is among the most significant barriers to internet access for Kenyans who are aware of mobile internet but do not use it. Data costs can also be prohibitive to some Kenyan users.</p>
+<p>Others, particularly among the elderly and those with limited levels of formal education, are not digitally literate enough to access online services or identify online scams. This may also be the case for those lacking access to digital government services. Also, access to reliable internet connection and the power grid are significant barriers.</p>
+<h3>What Can Kenya Do to Close the Mobile Internet Gap?</h3>
+<p>Beyond building networks, Kenya needs to work on making the internet affordable and useful for everyone. To make this a reality, several strategies need consideration. These include:</p>
+<ul>
+<li>Making smartphones affordable - This could involve eliminating unnecessary import duties, incentivizing responsible local manufacturing and fostering competitive manufacturers of affordable handsets.</li>
+<li>Making data packages more flexible - Telcos could provide data bundles tailored for low income households, students and rural communities.</li>
+<li>Launching digital literacy programmes – Community organizations, schools and government digital hubs can help people to learn how to use smartphones, access online services and stay safe online.</li>
+<li>Accelerating the rollout of the government's Digital Superhighway plan for 100,000 kilometers of fibre-optic cable – More importantly, fibre deployments should be matched with affordable last-mile solutions and easy-to-access mobile internet.</li>
+</ul>
+>>>>>>> ab9e4241df9e3d3ec4424449ef807c18e247bf98
             ]]>
         </content>
     </entry>
